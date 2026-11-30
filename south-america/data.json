@@ -1,115 +1,170 @@
 {
-  "last_updated": "2026-11-29T14:51:11Z",
+  "last_updated": "2026-11-30T06:00:49Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 68,
-    "security_status_cs": "Jižní čelí rostoucímu bezpečnostnímu napětí, zejména v Kolumbii po vlně pumových útoků a rukojmích v Cartageně, zatímco Argentina oficiálně upadla do recese a neuspěla v mezinárodní arbitráži ohledně ropného projektu u Falkland. Extrémní výkyvy počasí způsobené jevem El Niño navíc devastují infrastrukturu a zemědělství v Peru a Ekvádoru.",
-    "security_status_en": "South America faces mounting security tensions, notably in Colombia following a wave of car bombings and hostage crises in Cartagena, while Argentina has officially entered a recession and failed in its international arbitration over the Falklands oil project. Furthermore, extreme weather events driven by El Niño are devastating infrastructure and agriculture in Peru and Ecuador.",
+    "security_status_cs": "Jižní Amerika čelí komplexním geopolitickým a bezpečnostním výzvám, včetně technické recese v Argentině a eskalace násilí v Kolumbii, kde bezpečnostní síly zasahovaly proti ozbrojeným útokům. V regionu se rovněž projevují dopady klimatických jevů El Niño a geopolitické napětí ohledně obchodních dohod na summitu Mercosuru.",
+    "security_status_en": "South America faces complex geopolitical and security challenges, including a technical recession in Argentina and escalating violence in Colombia, where security forces responded to armed attacks. The region is also experiencing the impacts of El Niño climate events and geopolitical tensions regarding trade agreements at the Mercosur summit.",
     "recommendations": [
       {
         "sector_cs": "Brazilský akciový trh (Bovespa, ETF EWZ)",
         "sector_en": "Brazilian Equities (Bovespa, EWZ ETF)",
         "action": "HOLD",
-        "reason_cs": "Solidní data z Black Friday maloobchodu podporují sentiment, nicméně globální obchodní rizika a spory o vývoz masa do EU brzdí silnější růst.",
-        "reason_en": "Solid Black Friday retail data supports sentiment, but global trade risks and disputes over meat exports to the EU restrain stronger growth."
+        "action_cs": "DRŽET",
+        "reason_cs": "Brazílie prosazuje jednotná jednání v Mercosuru proti snahám Argentiny a Uruguaye, přičemž čelí evropským kritikám vývozu masa, což udržuje trh v nejistotě.",
+        "reason_en": "Brazil is pushing for joint Mercosur negotiations against Argentina and Uruguay's separate deals, while facing European criticism over meat exports, keeping the market uncertain."
       },
       {
         "sector_cs": "Argentina (Merval, YPF, MercadoLibre)",
         "sector_en": "Argentina (Merval, YPF, MercadoLibre)",
         "action": "SELL",
-        "reason_cs": "Vstup země do technické recese spolu s prohrou u mezinárodního tribunálu ve věci ropného projektu Sea Lion zvyšují tlak na vládní reformy Mileiova kabinetu.",
-        "reason_en": "The country entering a technical recession alongside the loss at the international tribunal regarding the SeaLion oil project increases pressure on the Milei administration's reforms."
+        "action_cs": "PRODAT",
+        "reason_cs": "Oficiální data potvrdila vstup Argentiny do technické recese, což komplikuje ekonomické reformy prezidenta Mileie, přičemž neuspěl ani v arbitráži ohledně ropných vrtů u Falkland.",
+        "reason_en": "Official data confirmed Argentina's entry into a technical recession, complicating President Milei's economic reforms, while its arbitration attempt over Falklands oil drilling failed."
       },
       {
         "sector_cs": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
         "sector_en": "Mining: Copper & Lithium (Southern Copper, SQM, Freeport)",
         "action": "HOLD",
-        "reason_cs": "Ačkoliv globální technologická poptávka zůstává silná, logistické komplikace a záplavy v regionech Peru a Ekvádoru představují riziko pro dodavatelské řetězce.",
-        "reason_en": "Although global tech demand remains strong, logistical complications and flooding in parts of Peru and Ecuador pose risks to supply chains."
+        "action_cs": "DRŽET",
+        "reason_cs": "Sektor těží z dlouhodobé globální poptávky po technologických kovech, avšak lokální logistické potíže spojené s počasím v Peru a Chile vytvářejí krátkodobou volatilitu.",
+        "reason_en": "The sector benefits from long-term global demand for technology metals, though local weather-related logistical hurdles in Peru and Chile create short-term volatility."
       },
       {
         "sector_cs": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
         "sector_en": "Oil & Energy (Petrobras, Ecopetrol, Chevron)",
         "action": "HOLD",
-        "reason_cs": "Kolumbijský ropný sektor čelí bezpečnostním rizikům kvůli útokům na infrastrukturu, zatímco mezinárodní tribunál potvrdil britsko-izraelské vrty u Falkland navzdory odporu Argentiny.",
-        "reason_en": "Colombia's oil sector faces security risks from infrastructure attacks, while the international tribunal upheld British-Israeli drilling off the Falklands despite Argentine opposition."
+        "action_cs": "DRŽET",
+        "reason_cs": "Ropné společnosti v regionu čelí bezpečnostním rizikům a politickým sporům, jako je neúspěch Argentiny v boji proti britským vrtům u Falkland.",
+        "reason_en": "Regional oil companies face security risks and political disputes, such as Argentina's failure to block British drilling projects off the Falkland Islands."
       },
       {
         "sector_cs": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
         "sector_en": "Agriculture & Food (JBS, Bunge, Cosan)",
-        "action": "HOLD",
-        "reason_cs": "Ceny kávy Arabica reagují na výkyvy kolem americko-kolumbijských celních sporů, zatímco brazilští producenti čelí evropským regulacím a francouzské kritice.",
-        "reason_en": "Arabica coffee prices react to volatility surrounding US-Colombia tariff disputes, while Brazilian producers face European regulations and French criticism."
+        "action": "BUY",
+        "action_cs": "KOUPIT",
+        "reason_cs": "Ceny arabské kávy dosáhly rekordních hodnot v reakci na obchodní napětí s USA a Kolumbií, což poskytuje silnou marži producentům přes rostoucí tlak na vývoz masa z Brazílie.",
+        "reason_en": "Arabica coffee prices hit record levels in response to US-Colombia trade tensions, providing strong margins for producers despite rising pressure on Brazilian meat exports."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Jižní Americe má na tyto domácí a středoevropské tituly pouze zanedbatelný nepřímý vliv skrze globální sentiment a měnovou politiku FEDu.",
-        "reason_en": "South American developments have only a negligible indirect impact on these domestic and Central European stocks through global sentiment and Fed monetary policy."
+        "action_cs": "DRŽET",
+        "reason_cs": "Domácí bankovní a energetické tituly na BCPP zůstávají vůči přímým jihoamerickým vlivům odolné a sledují primárně globální měnovou politiku a evropský makroekonomický kontext.",
+        "reason_en": "Domestic banking and energy titles on the PSE remain resilient against direct South American influences, tracking primarily global monetary policy and European macroeconomic contexts."
       }
     ],
-    "forecast_cs": "V příštích dnech se trhy zaměří na dopady argentinské recese na politickou stabilitu, odezvu na prohru v arbitráži o Falklandy a vývoj bezpečnostní situace v Kolumbii.",
-    "forecast_en": "Over the coming days, markets will focus on the impact of Argentina's recession on political stability, the reaction to the Falklands arbitration loss, and security developments in Colombia.",
-    "forecast_review_cs": "Předchozí předpověď se potvrdila, neboť hospodářská recese v Argentině a eskalace bezpečnostních rizik v Kolumbii dominují aktuálním tržním událostem.",
-    "forecast_review_en": "The previous forecast was confirmed, as Argentina's economic recession and escalating security risks in Colombia continue to dominate current market events."
+    "forecast_cs": "V příštích dnech se pozornost soustředí na diplomatické střety na summitu Mercosuru v Montevideu a na makroekonomickou reakci na potvrzenou recesi v Argentině.",
+    "forecast_en": "Over the coming days, attention will focus on diplomatic clashes at the Mercosur summit in Montevideo and the macroeconomic response to Argentina's confirmed recession.",
+    "forecast_review_cs": "Předchozí předpověď se potvrdila; trhy a politická scéna se skutečně zaměřily na důsledky argentinské recese, neúspěch v kauze Falkland a bezpečnostní krizi v Kolumbii.",
+    "forecast_review_en": "The previous forecast was confirmed; markets and the political arena indeed focused on the consequences of Argentina's recession, the Falklands arbitration loss, and the security crisis in Colombia."
   },
   "articles": [
     {
-      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-      "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
-      "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 13:45:06 +0000",
+      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "summary": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+      "published": "Mon, 30 Nov 2026 05:47:11 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Spain Votes; Traders Back Conservatives",
-      "summary": "<p>Spain's election has no result yet. The conservative PP leads the last poll, and Polymarket traders give it a 71.5% chance of winning the most seats.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/spain-votes-traders-back-conservatives-29-november/\">Spain Votes; Traders Back Conservatives</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/spain-votes-traders-back-conservatives-29-november/",
-      "published": "Sun, 29 Nov 2026 13:31:37 +0000",
+      "title": "South African Libel Case Witness Shot Dead",
+      "summary": "<p>Mandla Sibiya, a named witness for Nkosazana Dlamini-Zuma in a libel suit by Fikile Mbalula, the governing party's secretary-general, was shot dead.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/south-african-libel-case-witness-shot-dead/\">South African Libel Case Witness Shot Dead</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/south-african-libel-case-witness-shot-dead/",
+      "published": "Mon, 30 Nov 2026 05:01:51 +0000",
       "source": "The Rio Times"
     },
     {
-      "title": "Brazil Black Friday Online Sales Rise 3%",
-      "summary": "<p>Online sales hit about US$980 million on Friday, Nov. 27, up 3%, while orders rose 10.5% and spend per order fell 5.5%, Neotrust data show.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brazil-black-friday-online-sales-rise-3-percent-neotrust/\">Brazil Black Friday Online Sales Rise 3%</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/brazil-black-friday-online-sales-rise-3-percent-neotrust/",
-      "published": "Sun, 29 Nov 2026 13:31:28 +0000",
+      "title": "Trinidad Speaker Silences Opposition Member",
+      "summary": "<p>Trinidad and Tobago's Speaker ended an opposition MP's speech on a damaged road, and his colleagues walked out of the House in protest.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/trinidad-speaker-silences-imbert-opposition-walkout/\">Trinidad Speaker Silences Opposition Member</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/trinidad-speaker-silences-imbert-opposition-walkout/",
+      "published": "Mon, 30 Nov 2026 05:01:26 +0000",
       "source": "The Rio Times"
     },
     {
-      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-      "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 13:26:13 +0000",
+      "title": "Peru Farm Town Floods Again After Heavy Rain",
+      "summary": "<p>Residents of Tambogrande in northern Peru report new flooding after heavy rain on 29 November, with warnings of more rain until 2 December.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/peru-tambogrande-floods-again-heavy-rain/\">Peru Farm Town Floods Again After Heavy Rain</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/peru-tambogrande-floods-again-heavy-rain/",
+      "published": "Mon, 30 Nov 2026 05:01:07 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
+      "summary": "<p>\n\t   \t      <img alt=\"One of Brazil's main concerns is the agreement signed in February between Argentina and the United States to reduce or eliminate tariffs\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112271/100x80/ddhh-mercosur.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Brazilian President Luiz Inácio Lula da Silva will argue at this week's Mercosur summit in Montevideo that the bloc should negotiate jointly with third countries, at a time when Argentina and Uruguay are pursuing trade deals on their own, Brazilian Foreign Ministry sources said. The meeting, on Thursday December 3 and Friday December 4, will bring Lula and Argentina's Javier Milei together amid a crisis between their countries.</p>",
+      "link": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Mon, 30 Nov 2026 04:32:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "published": "Mon, 30 Nov 2026 03:57:40 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "published": "Sun, 29 Nov 2026 12:26:00 GMT",
+      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+      "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+      "published": "Mon, 30 Nov 2026 03:56:57 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Robot dogs join the fight against Haitian gangs",
+      "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+      "published": "Mon, 30 Nov 2026 03:42:48 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Spain swings right: PP wins the election and can govern with Vox, which rises to 52 seats",
+      "summary": "<p>\n\t   \t      <img alt=\"Spain's general election\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112266/100x80/elecciones-espan-a.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Alberto Núñez Feijóo's People's Party won Spain's snap general election on Sunday and will be able to govern with the support of Vox, which rose from 33 to 52 seats. The two parties, together with the two deputies of the Navarrese People's Union, hold 186 seats, ten more than an absolute majority, and will end nearly eight and a half years of government by Socialist Pedro Sánchez, who conceded defeat.</p>",
+      "link": "https://en.mercopress.com/2026/11/30/spain-swings-right-pp-wins-the-election-and-can-govern-with-vox-which-rises-to-52-seats?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Mon, 30 Nov 2026 02:10:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Milei celebrates PP victory in Spain: \"Freedom won, socialism lost\"",
+      "summary": "<p>\n\t   \t      <img alt=\"Javier Milei\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112265/100x80/javier-milei.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Argentine President Javier Milei on Sunday celebrated the People's Party victory in Spain's general election and congratulated its leader, Alberto Núñez Feijóo, and Vox leader Santiago Abascal, whom he called \"my friend\", after an election that will end nearly eight and a half years of government by Socialist Pedro Sánchez, with whom Milei has had a long-running feud.</p>",
+      "link": "https://en.mercopress.com/2026/11/30/milei-celebrates-pp-victory-in-spain-freedom-won-socialism-lost?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Mon, 30 Nov 2026 02:08:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Milei hails Spanish right’s victory amid hopes of reset with Madrid",
+      "summary": "<p><img alt=\"Javier Milei and Santiago Abascal.\" src=\"https://fotos.perfil.com/2026/11/30/trim/540/304/javier-milei-and-santiago-abascal-2370336.jpg\" /></p>President congratulates Alberto Núñez Feijóo and Santiago Abascal on X, declaring that Spain had said “enough to impoverishing socialism.” Casa Rosada is banking on a new chapter in bilateral relations following repeated clashes with outgoing PM Pedro Sánchez. <a href=\"https://www.batimes.com.ar/news/argentina/milei-hails-spanish-rights-victory-amid-hopes-of-reset-with-madrid.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/argentina/milei-hails-spanish-rights-victory-amid-hopes-of-reset-with-madrid.phtml",
+      "published": "Mon, 30 Nov 2026 00:48:30 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Spanish conservatives win, look to govern with far-right Vox",
+      "summary": "<p><img alt=\"Alberto Núñez Feijóo celebrates the Partido Popular's victory in Madrid.\" src=\"https://fotos.perfil.com/2026/11/30/trim/540/304/alberto-nunez-feijoo-celebrates-the-partido-populars-victory-in-madrid-2370335.jpg\" /></p>Spanish right-wing bloc set to win majority in general election; Socialist Pedro Sánchez’s eight-year run as prime minister comes to an end. <a href=\"https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml",
+      "published": "Mon, 30 Nov 2026 00:43:10 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Recession is part of the plan",
+      "summary": "<p><img alt=\"Place your bets / election 2027\" src=\"https://fotos.perfil.com/2026/11/30/trim/540/304/place-your-bets-election-2027-2370333.jpg\" /></p>Analysts, economists, and journalists fill the airwaves debating whether two consecutive quarters of output contraction (or negative GDP growth) constitute a technical recession. <a href=\"https://www.batimes.com.ar/news/opinion-and-analysis/recession-is-part-of-the-plan.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/opinion-and-analysis/recession-is-part-of-the-plan.phtml",
+      "published": "Mon, 30 Nov 2026 00:34:38 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "published": "Sun, 29 Nov 2026 17:23:49 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "summary": "“My wife stopped working outside the home in 1970.”",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "published": "Sun, 29 Nov 2026 19:15:00 GMT",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-      "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 12:15:03 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-      "summary": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 10:35:29 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "What Happens Next After the US Midterms",
-      "summary": "<p>Democrats hold Congress from 3 January 2027, but funding ends 11 December and two Louisiana runoffs and a Minnesota recount are still to come.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/what-happens-next-after-us-midterms-2026-2/\">What Happens Next After the US Midterms</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/what-happens-next-after-us-midterms-2026-2/",
-      "published": "Sun, 29 Nov 2026 09:38:47 +0000",
-      "source": "The Rio Times"
     },
     {
       "title": "Spaniards vote in contentious election that could see far-right gains",
@@ -123,13 +178,6 @@
       "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
       "published": "Sat, 28 Nov 2026 17:31:17 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-      "published": "Sat, 28 Nov 2026 17:24:42 -0500",
       "source": "NPR"
     },
     {
@@ -154,53 +202,11 @@
       "source": "The Guardian"
     },
     {
-      "title": "Falklands Legislative Assembly welcomes tribunal decision: “A good day for the Falkland Islands”",
-      "summary": "<p>\n\t   \t      <img alt=\"“Argentina asked the Tribunal to stop the Sea Lion project, and it has failed,” Members of the Legislative Assembly said in a statement\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112261/100x80/4.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         The Falkland Islands Legislative Assembly on Saturday welcomed the International Tribunal for the Law of the Sea's decision to reject the provisional measures Argentina had sought to halt the Sea Lion oil project, and called on Buenos Aires to respect the “democratic wishes” of the islanders.</p>",
-      "link": "https://en.mercopress.com/2026/11/28/falklands-legislative-assembly-welcomes-tribunal-decision-a-good-day-for-the-falkland-islands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Sat, 28 Nov 2026 13:22:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
-      "summary": "<p>\n\t   \t      <img alt=\"The tribunal recorded UK assurances: no drilling before March 21, 2027, no extraction before March 2028 and no new licences, as the licensing regime is suspended.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112259/100x80/itlos.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         The International Tribunal for the Law of the Sea on Saturday rejected, by 18 votes to 3, Argentina's request for provisional measures to halt the Sea Lion oil project north of the Falklands, concluding that it lacked prima facie jurisdiction because Argentina's claims would require determining which state holds sovereignty over the islands, a question outside the United Nations Convention on the Law of the Sea.</p>",
-      "link": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Sat, 28 Nov 2026 13:20:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
-      "summary": "<p><img alt=\"International Tribunal for the Law of the Sea in Hamburg, Germany.\" src=\"https://fotos.perfil.com/2026/11/28/trim/540/304/international-tribunal-for-the-law-of-the-sea-in-hamburg-germany-2370030.jpg\" /></p>International Tribunal for the Law of the Sea rules 18-3 that it lacks jurisdiction over Argentina's request to suspend the Sea Lion project, rejecting its arguments in a setback for Milei's government. <a href=\"https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
-      "published": "Sat, 28 Nov 2026 11:10:12 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Colombia's president backs Abascal: \"Spain deserves a president like you\"",
-      "summary": "<p>\n\t   \t      <img alt=\"Abascal and De la Espriella\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112255/100x80/abascal-espriella.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Colombian President Abelardo de la Espriella has backed Vox leader Santiago Abascal ahead of Sunday's general election in Spain, in a video Abascal himself shared on X on Friday, the last day of campaigning. \"Dear friend, Spain deserves a president like you,\" the Colombian president said.</p>",
-      "link": "https://en.mercopress.com/2026/11/28/colombia-s-president-backs-abascal-spain-deserves-a-president-like-you?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Sat, 28 Nov 2026 05:36:00 GMT",
-      "source": "MercoPress"
-    },
-    {
       "title": "Eight killed in Peruvian military helicopter crash",
       "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
       "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 04:19:16 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "When ups are downs",
-      "summary": "<p><img alt=\"Caputo and Milei go for growth.\" src=\"https://fotos.perfil.com/2026/11/26/trim/540/304/caputo-and-milei-go-for-growth-2369333.jpg\" /></p>It is becoming a toss-up whether the economy will grow at all despite the twin surpluses. <a href=\"https://www.batimes.com.ar/news/op-ed/when-ups-are-downs.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/op-ed/when-ups-are-downs.phtml",
-      "published": "Sat, 28 Nov 2026 03:35:00 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "UN-backed court to rule on Argentina's bid to halt Malvinas oil project",
-      "summary": "<p><img alt=\"International Tribunal for the Law of the Sea headquarters.\" src=\"https://fotos.perfil.com/2026/11/27/trim/540/304/international-tribunal-for-the-law-of-the-sea-headquarters-2369831.jpg\" /></p>UN-backed international court set to rule bid to block a British-Israeli oil project off the coast of the disputed islands.\n <a href=\"https://www.batimes.com.ar/news/world/un-backed-court-to-rule-on-argentinas-bid-to-halt-malvinas-oil-project.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/world/un-backed-court-to-rule-on-argentinas-bid-to-halt-malvinas-oil-project.phtml",
-      "published": "Fri, 27 Nov 2026 20:34:23 GMT",
-      "source": "Buenos Aires Times"
     },
     {
       "title": "Sinaloa Cartel",
@@ -337,15 +343,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-13 13:48",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 68,
-      "incidents": 40,
-      "bovespa": 172131.23,
-      "brl_czk": 3.917
-    },
     {
       "date": "2026-11-14 06:01",
       "threat_level": "HIGH",
@@ -606,6 +603,15 @@
       "incidents": 40,
       "bovespa": 176573.34,
       "brl_czk": 4.056
+    },
+    {
+      "date": "2026-11-30 06:00",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 40,
+      "bovespa": 176573.34,
+      "brl_czk": null
     }
   ],
   "locations": [
@@ -659,6 +665,13 @@
       "name_en": "Quito"
     },
     {
+      "key": "Montevideo",
+      "lat": -34.9011,
+      "lon": -56.1645,
+      "name_cs": "Montevideo",
+      "name_en": "Montevideo"
+    },
+    {
       "key": "Falklands",
       "lat": -51.7963,
       "lon": -59.5236,
@@ -678,22 +691,6 @@
       "lon": 116.4074,
       "name_cs": "Peking",
       "name_en": "Beijing"
-    },
-    {
-      "key": "Minneapolis",
-      "lat": 44.98,
-      "lon": -93.27,
-      "name_cs": "Minneapolis",
-      "name_en": "Minneapolis",
-      "auto": true
-    },
-    {
-      "key": "Louisiana",
-      "lat": 31,
-      "lon": -92,
-      "name_cs": "Louisiana",
-      "name_en": "Louisiana",
-      "auto": true
     },
     {
       "key": "Mexico",
@@ -736,14 +733,6 @@
       "auto": true
     },
     {
-      "key": "Israel",
-      "lat": 31.5,
-      "lon": 34.8,
-      "name_cs": "Izrael",
-      "name_en": "Israel",
-      "auto": true
-    },
-    {
       "key": "Iran",
       "lat": 32.4,
       "lon": 53.7,
@@ -776,6 +765,14 @@
       "auto": true
     },
     {
+      "key": "Indonesia",
+      "lat": -2.5,
+      "lon": 118,
+      "name_cs": "Indonésie",
+      "name_en": "Indonesia",
+      "auto": true
+    },
+    {
       "key": "London",
       "lat": 51.5,
       "lon": -0.12,
@@ -800,6 +797,14 @@
       "auto": true
     },
     {
+      "key": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
+      "name_cs": "Jihoafrická republika",
+      "name_en": "South Africa",
+      "auto": true
+    },
+    {
       "key": "Peru",
       "lat": -9.2,
       "lon": -75.0,
@@ -809,18 +814,18 @@
     }
   ],
   "location_counts": {
-    "Brasilia": 114,
+    "Brasilia": 115,
     "Sao Paulo": 32,
     "Rio de Janeiro": 26,
-    "Buenos Aires": 112,
-    "Santiago": 90,
-    "Lima": 78,
-    "Bogota": 114,
-    "Caracas": 101,
-    "Quito": 71,
+    "Buenos Aires": 113,
+    "Santiago": 91,
+    "Lima": 79,
+    "Bogota": 115,
+    "Caracas": 102,
+    "Quito": 72,
     "La Paz": 50,
     "Asuncion": 41,
-    "Washington": 114,
+    "Washington": 115,
     "New York": 1,
     "Texas": 1,
     "Colorado": 1,
@@ -828,17 +833,17 @@
     "Mexiko": 2,
     "Venezuela": 1,
     "Brazílie": 2,
-    "Argentina": 7,
+    "Argentina": 5,
     "Ukrajina": 1,
     "Rusko": 1,
     "Pákistán": 1,
-    "Londýn": 2,
+    "Londýn": 1,
     "Paříž": 1,
-    "Madrid": 4,
-    "Peru": 3,
+    "Madrid": 7,
+    "Peru": 4,
     "Bolívie": 1,
-    "Montevideo": 61,
-    "Falklands": 56,
+    "Montevideo": 62,
+    "Falklands": 57,
     "Ohio": 1,
     "Michigan": 3,
     "Severní Karolína": 1,
@@ -846,11 +851,11 @@
     "Maine": 1,
     "Indie": 1,
     "Atacama": 10,
-    "Beijing": 45,
+    "Beijing": 46,
     "Čína": 3,
     "Amazon": 72,
     "Medellin": 7,
-    "Tchaj-wan": 2,
+    "Tchaj-wan": 1,
     "Řím": 1,
     "Ithaca (Cornell)": 2,
     "Írán": 1,
@@ -898,17 +903,9 @@
     "key": "Brasilia",
     "name_cs": "Brasília",
     "name_en": "Brasília",
-    "count": 114
+    "count": 115
   },
   "archive": [
-    {
-      "date": "2026-11-21 14:05",
-      "threat_level": "HIGH",
-      "security_status_cs": "Jižní Amerika a přilehlý karibský region čelí zvýšenému napětí, v jehož čele stojí fiskální tlaky v Brazílii, kde centrální banka intervenovala na podporu realu, a bezpečnostní krize v Kolumbii a na Haiti. Pozitivním impulsem je naopak schválení obřího plynárenského projektu Vaca Muerta v Argentině, které posiluje energetický potenciál regionu navzdory globálním ekonomickým nejistotám.",
-      "security_status_en": "South America and the wider Caribbean region face heightened tensions, led by fiscal pressures in Brazil—where the central bank intervened to support the real—and security crises in Colombia and Haiti. Conversely, a positive impulse is the approval of the massive Vaca Muerta gas project in Argentina, boosting the region's energy potential despite global economic uncertainties.",
-      "forecast_cs": "V nejbližších dnech se očekává přetrvávající tlak na brazilský real a zvýšená pozornost investorů vůči fiskálním krokům tamní vlády. V Argentině bude pozornost směřovat k realizaci investic v energetice.",
-      "forecast_en": "In the coming days, persistent pressure on the Brazilian real and investor scrutiny over government fiscal measures are expected to continue. In Argentina, attention will focus on the execution of major energy investments."
-    },
     {
       "date": "2026-11-22 06:00",
       "threat_level": "HIGH",
@@ -1012,6 +1009,14 @@
       "security_status_en": "South America faces mounting security tensions, notably in Colombia following a wave of car bombings and hostage crises in Cartagena, while Argentina has officially entered a recession and failed in its international arbitration over the Falklands oil project. Furthermore, extreme weather events driven by El Niño are devastating infrastructure and agriculture in Peru and Ecuador.",
       "forecast_cs": "V příštích dnech se trhy zaměří na dopady argentinské recese na politickou stabilitu, odezvu na prohru v arbitráži o Falklandy a vývoj bezpečnostní situace v Kolumbii.",
       "forecast_en": "Over the coming days, markets will focus on the impact of Argentina's recession on political stability, the reaction to the Falklands arbitration loss, and security developments in Colombia."
+    },
+    {
+      "date": "2026-11-30 06:00",
+      "threat_level": "HIGH",
+      "security_status_cs": "Jižní Amerika čelí komplexním geopolitickým a bezpečnostním výzvám, včetně technické recese v Argentině a eskalace násilí v Kolumbii, kde bezpečnostní síly zasahovaly proti ozbrojeným útokům. V regionu se rovněž projevují dopady klimatických jevů El Niño a geopolitické napětí ohledně obchodních dohod na summitu Mercosuru.",
+      "security_status_en": "South America faces complex geopolitical and security challenges, including a technical recession in Argentina and escalating violence in Colombia, where security forces responded to armed attacks. The region is also experiencing the impacts of El Niño climate events and geopolitical tensions regarding trade agreements at the Mercosur summit.",
+      "forecast_cs": "V příštích dnech se pozornost soustředí na diplomatické střety na summitu Mercosuru v Montevideu a na makroekonomickou reakci na potvrzenou recesi v Argentině.",
+      "forecast_en": "Over the coming days, attention will focus on diplomatic clashes at the Mercosur summit in Montevideo and the macroeconomic response to Argentina's confirmed recession."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
@@ -1029,12 +1034,9 @@
     },
     "usdbrl": {
       "value": 5.5582,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "cached": false
     }
   },
-  "brl_czk": {
-    "value": 4.056,
-    "date": "2026-11-27"
-  }
+  "brl_czk": null
 }
