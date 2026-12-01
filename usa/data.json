@@ -1,21 +1,31 @@
 {
-  "last_updated": "2026-11-30T17:56:51Z",
+  "last_updated": "2026-12-01T05:59:50Z",
   "assessment": {
     "threat_level": "MEDIUM",
     "sentiment_score": 45,
-    "security_status_cs": "Spojené státy čelí blížícímu se termínu pro financování vlády a vyhroceným politickým debatám v Kongresu, včetně slyšení šéfa Nvidie. Spotřebitelská důvěra nicméně ukazuje odolnost, což potvrzují silné prodeje během Black Friday navzdory obavám z inflace. Bezpečnostní a politické napětí se projevuje také v ostrých sporech kolem vymáhání práva, imigračních zásahů a probíhajících právních bitev.",
-    "security_status_en": "The United States is facing an upcoming government funding deadline and heated political debates in Congress, including hearings with Nvidia's CEO. However, consumer confidence shows resilience, underscored by strong Black Friday sales despite inflation concerns. Security and political tensions are also evident in sharp disputes surrounding law enforcement, immigration enforcement, and ongoing legal battles.",
+    "security_status_cs": "V USA probíhá intenzivní politická vřava kolem legislativních priorit a nominací do klíčových federálních agentur, včetně nového vedení FDA. Současně se zostřují geopolitické a bezpečnostní operace v Karibiku, zatímco technologické giganty čeká náročné slyšení v Kongresu.",
+    "security_status_en": "The US is experiencing intense political maneuvering over legislative priorities and federal agency nominations, including new FDA leadership. Concurrently, geopolitical and security operations in the Caribbean are intensifying, while major tech giants face rigorous congressional hearings.",
     "president_comments": [
       {
-        "topic_cs": "Indická ekonomika",
-        "topic_en": "Indian Economy",
-        "statement_cs": "Prezident Trump ocenil indického premiéra za stav ekonomiky poté, co ji v předchozím roce označil za mrtvou.",
-        "statement_en": "President Trump praised the Indian prime minister for the economy after calling it dead last year.",
-        "comment_cs": "Tento obrat v rétorice může signalizovat oteplení obchodních vztahů a potenciální změny v celní politice vůči Indii.",
-        "comment_en": "This rhetorical shift may signal a warming of trade relations and potential changes in tariff policy toward India.",
-        "market_impact": "POSITIVE",
-        "source": "Washington Post",
-        "date": "2026-11-30T17:56:51Z"
+        "topic_cs": "Nvidia a Kongres",
+        "topic_en": "Nvidia and Congress",
+        "statement_cs": "Prezident Trump podpořil návrat Jensena Huanga do čela Nvidie, což však CEO vystavuje ještě nepřátelštějšímu Kongresu.",
+        "statement_en": "President Trump urged the reinstatement of Jensen Huang as Nvidia CEO, setting him up for a hostile congressional reception.",
+        "comment_cs": "Zvýšená pozornost politiků na polovodičový sektor může přinést krátkodobou volatilitu pro technologické akcie.",
+        "comment_en": "Heightened political scrutiny on the semiconductor sector could introduce short-term volatility for tech equities.",
+        "market_impact": "NEGATIVE",
+        "source": "CNBC",
+        "date": "2026-12-01T05:59:49Z"
+      },
+      {
+        "topic_cs": "Drogová kriminalita a Karibik",
+        "topic_en": "Drug trafficking and the Caribbean",
+        "statement_cs": "Administrativa pokračuje v tvrdých kinetických úderech v Karibiku proti lodím zapojeným do narko-terorismu.",
+        "statement_en": "The administration continues aggressive kinetic strikes in the Caribbean against vessels involved in narco-terrorism.",
+        "comment_en": "Demonstrations of military resolve support defense contractors but have minimal direct impact on broader financial markets.",
+        "market_impact": "NEUTRAL",
+        "source": "Fox News",
+        "date": "2026-12-01T05:59:49Z"
       }
     ],
     "recommendations": [
@@ -23,155 +33,288 @@
         "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
         "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
         "action": "HOLD",
-        "reason_cs": "Silné maloobchodní výsledky během Black Friday podporují spotřebitelskou poptávku, trh však vyčkává na rozuzlení rozpočtových jednání v Kongresu.",
-        "reason_en": "Strong retail results during Black Friday support consumer demand, but the market awaits the outcome of budget negotiations in Congress."
+        "reason_cs": "Trhy procházejí sezónními změnami nálad a vyrovnávají se s politickým napětím i slyšeními v Kongresu.",
+        "reason_en": "Markets are navigating seasonal mood swings while digesting political friction and congressional hearings."
       },
       {
         "sector_cs": "Státní dluhopisy USA (Treasuries)",
         "sector_en": "US Treasuries",
         "action": "HOLD",
-        "reason_cs": "Výnosy dluhopisů reagují na smíšená makroekonomická data a blížící se rozhodování Federálního rezervního systému o sazbách.",
-        "reason_en": "Bond yields are reacting to mixed macroeconomic data and the Federal Reserve's upcoming rate decisions."
+        "reason_cs": "Výnosy dluhopisů zůstávají stabilní, zatímco investoři vyhlížejí další kroky Federální rezervní banky.",
+        "reason_en": "Bond yields remain range-bound as investors await clearer macroeconomic signals from the Federal Reserve."
       },
       {
         "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
         "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
-        "action": "HOLD",
-        "reason_cs": "Sektor zůstává stabilní, přičemž pozornost se soustředí na schvalování vládních výdajů a rozpočtu v Kongresu.",
-        "reason_en": "The sector remains stable, with attention focused on government spending approval and the budget in Congress."
+        "action": "BUY",
+        "reason_cs": "Pokračující aktivní operace v Karibiku a důraz na národní bezpečnost udržují stabilní vládní zakázky.",
+        "reason_en": "Ongoing active security operations in the Caribbean and a strong national security focus support steady government defense outlays."
       },
       {
         "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
         "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
-        "action": "BUY",
-        "reason_cs": "Finanční domy těží ze silné aktivity spotřebitelů a stabilního ekonomického prostředí navzdory regulačním diskusím.",
-        "reason_en": "Financial institutions benefit from strong consumer activity and a stable economic environment despite regulatory discussions."
+        "action": "HOLD",
+        "reason_cs": "Finanční sektor čelí regulačním diskusím, ale fundamenty velkých bank zůstávají robustní.",
+        "reason_en": "The financial sector faces evolving regulatory discussions, but the fundamental health of major banks remains robust."
       },
       {
         "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
         "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
         "action": "HOLD",
-        "reason_cs": "Sektor čelí krátkodobé volatilitě a regulačnímu tlaku kvůli slyšením v Kongresu, avšak dlouhodobá poptávka po AI zůstává vysoká.",
-        "reason_en": "The sector faces short-term volatility and regulatory pressure due to congressional hearings, but long-term AI demand remains high."
+        "reason_cs": "Slyšení čelních představitelů firem v Kongresu a diskuze o clech přinášejí zvýšenou nejistotu.",
+        "reason_en": "High-profile congressional hearings and tariff debates introduce near-term regulatory headwinds for major tech players."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly na pražské burze jsou vůči aktuálnímu americkému dění a politickým sporům v USA převážně imunní.",
-        "reason_en": "Domestic titles on the Prague Stock Exchange remain largely immune to current US developments and political disputes."
+        "reason_cs": "Domácí tituly jsou primárně ovlivněny evropským makroekonomickým prostředím a lokálními fiskálními debatami.",
+        "reason_en": "Local equities remain primarily driven by the broader European macroeconomic climate and domestic fiscal policies."
       }
     ],
-    "forecast_cs": "V následujících dnech se očekává zvýšená pozornost na jednání Kongresu o odvrácení vládního shutdownu a na výsledky slyšení technologických lídrů.",
-    "forecast_en": "Over the coming days, increased attention is expected on congressional negotiations to avert a government shutdown and on the outcomes of tech leader hearings.",
-    "forecast_review_cs": "Předchozí předpověď o zvýšené volatilitě v technologickém sektoru kvůli slyšením šéfa Nvidie se zcela potvrdila.",
-    "forecast_review_en": "The previous forecast of increased volatility in the tech sector due to Nvidia's CEO hearings was fully confirmed."
+    "forecast_cs": "V nejbližších dnech lze očekávat zostřená jednání v Kongresu ohledně nominací a legislativního programu, spolu s dozvuky slyšení technologických ředitelů.",
+    "forecast_en": "Over the coming days, intensified congressional negotiations over nominations and the legislative agenda are expected, alongside the aftermath of tech executive hearings.",
+    "forecast_review_cs": "Předchozí předpověď se částečně potvrdila, neboť pozornost se skutečně přesunula na slyšení technologických lídrů v Kongresu.",
+    "forecast_review_en": "The previous forecast was partially confirmed as attention indeed shifted toward congressional hearings involving tech leaders."
   },
   "articles": [
     {
-      "title": "Black Friday sales up despite affordability concerns",
-      "summary": "Sales on Black Friday and Cyber Monday are up this holiday weekend despite concerns over the rising cost of living and affordability. Mastercard’s SpendingPulse reported that in-store traffic picked up on Friday as shoppers worked around stormier weather in parts of the country. In-store spending rose 3.8 percent this year, the highest since 2022. Apparel...",
-      "link": "https://thehill.com/business/6249075-black-friday-cyber-monday-sales-up/",
-      "published": "Mon, 30 Nov 2026 17:48:50 +0000",
-      "source": "The Hill"
+      "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+      "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
+      "link": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
+      "published": "Tue, 01 Dec 2026 00:06:58 -0500",
+      "source": "Fox News"
     },
     {
-      "title": "Trump Admin's TSA Takes Thanksgiving Travel Victory Lap After FAA Outage",
-      "summary": "The praise came two weeks after instability in the FAA's telecommunications network triggered a rare nationwide ground stop.",
-      "link": "https://www.newsweek.com/trump-admins-tsa-takes-thanksgiving-travel-victory-lap-after-faa-outage-12779375",
-      "published": "Mon, 30 Nov 2026 12:43:56 -0500",
+      "title": "New Ground Stop Details Emerge Ahead of Duffy, FAA Chief Grilling",
+      "summary": "L3Harris blames incompatible routers for the nationwide FAA ground stop as FAA chief Bryan Bedford heads to Congress.",
+      "link": "https://www.newsweek.com/new-ground-stop-details-emerge-ahead-of-duffy-faa-chief-grilling-12781402",
+      "published": "Mon, 30 Nov 2026 23:25:39 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "North Carolina police investigated after video shows woman dragged from home",
-      "summary": "<p>Woman who flashed headlights to warn drivers of police was followed home and wrestled to the ground by officers</p><p>Police in North Carolina have launched an investigation into their own conduct after footage emerged of an arrest in which a woman appeared to be violently dragged out of her home.</p><p><a href=\"https://www.wcnc.com/article/news/local/woman-says-she-was-ripped-out-of-home-arrested-after-flashing-headlights-to-warn-drivers-about-police/275-13ffe787-7212-4c0d-895b-3eadc955438f\">Footage released by WCNC</a> showed the encounter between Gaston county police and local resident Hailey Brown. The incident took place after Brown was driving home from work and saw a<a href=\"https://www.gastongov.com/491/Police\"> police</a> vehicle parked on the median with its lights off. She flashed her headlights to warn other drivers.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
-      "published": "Mon, 30 Nov 2026 17:41:46 GMT",
-      "source": "The Guardian"
+      "title": "Miller predicts next 2 years will be 'greatest we've had'",
+      "summary": "White House chief of staff Stephen Miller offered a bullish outlook Monday for the remainder of President Trump’s second term, predicting that the final two years would be the greatest in American history as Republicans reel from bruising midterm losses and growing divisions within the party. “Next year, it’s a whole new adventure, Sean, and...",
+      "link": "https://thehill.com/homenews/administration/6250162-miller-predicts-greatest-trump-years/",
+      "published": "Tue, 01 Dec 2026 03:57:27 +0000",
+      "source": "The Hill"
     },
     {
-      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-      "summary": "<p>Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate<br /></p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, <strong>the press pool today <a href=\"https://x.com/emilylgoodin/status/2127405924025610639?a=bB0ixRBnlaHFnbyklsk&s=46\">got a preview</a> of the first lady’s Christmas decorations.</strong></p><p>This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates\">Continue reading...</a>",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 03:34:54 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
+      "summary": "L3Harris released the statement before scheduled congressional testimony from the head of the FAA.",
+      "link": "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
+      "published": "Tue, 01 Dec 2026 03:10:43 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – as it happened",
+      "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, <strong>the press pool today <a href=\"https://x.com/emilylgoodin/status/2127405924025610639?a=bB0ixRBnlaHFnbyklsk&s=46\">got a preview</a> of the first lady’s Christmas decorations.</strong></p><p>This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates\">Continue reading...</a>",
       "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-      "published": "Mon, 30 Nov 2026 17:39:02 GMT",
+      "published": "Tue, 01 Dec 2026 03:03:56 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Kim sidles up to Xi as he ghosts Trump",
-      "summary": "Presented by American Resort Development Association — Plus: 👀 Who will be the next Senate leader? {beacon}   It’s Monday. If you celebrated Thanksgiving a bit too hard and are still recovering, it’s time to shake it off because we have a busy week ahead. (This may or may not act as a pep talk...",
-      "link": "https://thehill.com/newsletters/1230-report/6249055-donald-trump-kim-jong-un-xi-jinping-foreign-policy-nvidia-scandal-senate-leadership-fight/",
-      "published": "Mon, 30 Nov 2026 17:37:46 +0000",
+      "title": "List of Democrats Voting for Trump-Appointed Judge Who Dodged 2020 Question",
+      "summary": "Durbin, Coons and eight others helped confirm Kyle Reardon, a Trump judge who wouldn't say Trump lost in 2020.",
+      "link": "https://www.newsweek.com/list-of-democrats-voting-for-trump-appointed-judge-who-dodged-2020-question-12781214",
+      "published": "Mon, 30 Nov 2026 21:49:48 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "U.S. Firms in China, Watch Out",
+      "summary": "David Perdue, Wall Street Journal <br />",
+      "link": "https://www.realclearpolitics.com/markets/links/us-firms-in-china-watch-out-2026-11-30",
+      "published": "Mon, 30 Nov 2026 20:44:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "A Deal El-Sayed and Trump Could Strike on Health Care",
+      "summary": "Joel Pollak, New York Post <br /> Senator-elect Abdul El-Sayed recently caught President Donald Trump’s attention with a proposal for “Medicare for All.”",
+      "link": "https://www.realclearpolitics.com/health-care/links/a-deal-el-sayed-and-trump-could-strike-on-health-care-2026-11-30",
+      "published": "Mon, 30 Nov 2026 20:44:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Can Trump, Democrats Find a Way To Cooperate?",
+      "summary": "Schoen & Cooperman, The Hill <br />",
+      "link": "https://www.realclearpolitics.com/executive/links/can-trump-democrats-find-a-way-to-cooperate-2026-11-30",
+      "published": "Mon, 30 Nov 2026 20:44:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Donald Trump Jr. Explains Gash Above Eyebrow After Thanksgiving Incident",
+      "summary": "Donald Trump Jr. says he gashed his face after walking into a partially closed door while putting his son to bed.",
+      "link": "https://www.newsweek.com/donald-trump-jr-explains-gash-above-eyebrow-after-thanksgiving-incident-12781153",
+      "published": "Mon, 30 Nov 2026 21:43:43 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+      "summary": "<p>She recently served as the department’s principal deputy commissioner before becoming a senior counselor to RFK Jr</p><p>Sara Brenner, a self-described “Maha Mom” with ties to health secretary Robert F Kennedy Jr, has been named the temporary chair of the Food and Drug Administration (FDA).</p><p>Brenner returns to the powerful health regulatory agency where she, until recently, served as the FDA’s principal deputy commissioner, the agency’s No 2 position, two weeks after Donald Trump pulled the nomination of Heidi Overton to the same post amid signs of wavering support among Senate Republicans.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+      "published": "Tue, 01 Dec 2026 02:39:19 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+      "summary": "German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m.",
+      "link": "https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close",
+      "published": "Mon, 30 Nov 2026 21:32:18 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "US military kills six people in latest strike on boat in Caribbean",
+      "summary": "<p>Officials claim vessel was involved in narco-trafficking as strikes carried out under Trump have killed more than 240</p><p>The US military killed six people traveling by boat in the Caribbean on Monday, in the latest of the Trump administration’s series of strikes targeting suspected drug traffickers with lethal force.</p><p>US Southern Command described the operation as “a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes” in a note posted to social media.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+      "published": "Tue, 01 Dec 2026 02:30:40 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike",
+      "summary": "SOUTHCOM says a strike on a go-fast vessel along a Caribbean drug route killed six \"narco-terrorists,\" with video showing the boat erupt in a fireball.",
+      "link": "https://www.foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike",
+      "published": "Mon, 30 Nov 2026 21:28:34 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Trump administration names self-described ‘MAHA Mom’ as acting FDA chief",
+      "summary": "Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. announced Monday that Dr. Sara Brenner will take over as acting commissioner of the Food and Drug Administration (FDA), two weeks after President Trump withdrew his nominee to permanently lead the agency. Brenner, an ally of Kennedy’s “Make America Healthy Again” movement, is a preventive...",
+      "link": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+      "published": "Tue, 01 Dec 2026 02:26:53 +0000",
       "source": "The Hill"
     },
     {
-      "title": "BetMGM Bonus Code FOXNEWS Offers $1500 First Bet Cover on Cyber Monday",
-      "summary": "BetMGM bonus code FOXNEWS gives new users up to $1,500 in First Bet Cover on Cyber Monday, including Panthers at Buccaneers on Monday Night Football.",
-      "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-offers-1500-first-bet-cover-cyber-monday",
-      "published": "Mon, 30 Nov 2026 12:37:04 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Feds Trying To Unmask ICE Critics With Grand Jury: Lawsuit",
-      "summary": "Four anonymous social media users are suing three senior presidential appointees in their official capacities.",
-      "link": "https://www.newsweek.com/feds-unmask-ice-critics-grand-jury-lawsuit-12778459",
-      "published": "Mon, 30 Nov 2026 12:36:19 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Don’t Just Teach Children Safety Rules. Let Them Practice | Opinion",
-      "summary": "Preparing children for life means helping them navigate situations that do not come with clear instructions.",
-      "link": "https://www.newsweek.com/children-safety-rules-emergency-practice-12779172",
-      "published": "Mon, 30 Nov 2026 12:33:50 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash on Cyber Monday",
-      "summary": "Fanatics Sportsbook promo code FOXNEWS gives new users up to $1,000 in FanCash over 10 days, starting with Panthers at Buccaneers on Cyber Monday.",
-      "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-cyber-monday",
-      "published": "Mon, 30 Nov 2026 12:28:01 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
-      "summary": "Spain's People's Party win with Vox could spark a right-wing wave across the European Union, as analysts cite immigration and a deep housing crisis.",
-      "link": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles",
-      "published": "Mon, 30 Nov 2026 12:27:52 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Most Trump Accounts the Dells funded are still unclaimed",
-      "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
-      "link": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-      "published": "Mon, 30 Nov 2026 12:25:12 -0500",
+      "title": "Trump administration names an RFK Jr. ally as temporary FDA head",
+      "summary": "Dr. Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Trump pulled the nomination of Dr. Heidi Overton.",
+      "link": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
+      "published": "Mon, 30 Nov 2026 21:01:00 -0500",
       "source": "CBS News"
     },
     {
-      "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks on Cyber Monday",
-      "summary": "Betr promo code FOXNEWS gives new users a $200 bonus plus four free picks on Cyber Monday, including Thunder at Nets, Lakers at Rockets and Monday Night Football.",
-      "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-200-bonus-4x-free-picks-cyber-monday",
-      "published": "Mon, 30 Nov 2026 12:22:04 -0500",
+      "title": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+      "summary": "Senate Democrats are set to elect their new leadership on Tuesday, determining who will helm their sizable majority in the new Congress following massive midterm gains.",
+      "link": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+      "published": "Mon, 30 Nov 2026 20:40:43 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "RFK Jr. announces new acting FDA commissioner after nominee was pulled",
+      "summary": "Sara Brenner’s selection as acting FDA chief comes after the administration withdrew the nomination of Heidi Overton, a top White House aide.",
+      "link": "https://www.washingtonpost.com/health/2026/11/30/rfk-jr-announces-new-acting-fda-commissioner-after-nominee-was-pulled/",
+      "published": "Tue, 01 Dec 2026 01:35:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Persons of interest identified in shooting of teen at Florida campsite",
+      "summary": "Carey Washington \"Wash\" Vinson, 19, was shot and killed while on an annual camping trip with friends in the Florida Panhandle earlier this month.",
+      "link": "https://www.cbsnews.com/news/carey-wash-vinson-florida-campsite-shooting-persons-of-interest/",
+      "published": "Mon, 30 Nov 2026 20:31:23 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Carville rejects far-left plans to abolish ICE and end immigration enforcement, says Dems can reform agency",
+      "summary": "James Carville said the far left pushed former President Joe Biden to abandon border security, insisting Democrats cannot abolish ICE and must keep enforcement.",
+      "link": "https://www.foxnews.com/media/carville-rejects-far-left-plans-abolish-ice-end-immigration-enforcement-says-dems-can-reform-agency",
+      "published": "Mon, 30 Nov 2026 19:30:18 -0500",
       "source": "Fox News"
     },
     {
-      "title": "Democrats' favorability advantage largest since 2013: Gallup",
-      "summary": "The Democratic Party is seeing higher favorability ratings in recent weeks, reaching its largest advantage over Republicans since 2013 in the latest Gallup survey. The poll, released Monday, found respondents view Democrats more favorably at 47 percent than the GOP at 32 percent — a 15-point gap. It is the largest margin measured by the...",
-      "link": "https://thehill.com/homenews/campaign/6248664-democrats-favorability-advantage-gallup-survey-post-midterms/",
-      "published": "Mon, 30 Nov 2026 17:18:13 +0000",
+      "title": "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
+      "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) said he and Vice President Vance had a “lovely, polite conversation” when they met in the Senate on Monday and discussed raising kids and improving healthcare. “This evening, Vice President JD Vance and Sen.-elect Abdul El-Sayed had a polite conversation. They spoke about raising kids in the Senate and finding common...",
+      "link": "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
+      "published": "Tue, 01 Dec 2026 00:19:19 +0000",
       "source": "The Hill"
     },
     {
-      "title": "Greene: Crossing 'the Trump god' makes you MAGA enemy",
-      "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) responded to backlash she received over false allegations from conservatives that she faked a Thanksgiving holiday photo, saying anyone who crossed President Trump becomes an enemy of the entire MAGA movement. “What makes you an enemy of MAGA is if you dare cross the god, the Trump god, the...",
-      "link": "https://thehill.com/homenews/house/6248934-marjorie-taylor-greene-trump-maga-criticism/",
-      "published": "Mon, 30 Nov 2026 17:16:32 +0000",
-      "source": "The Hill"
+      "title": "House Intelligence leadership won’t join Jensen Huang interview",
+      "summary": "It will be the Nvidia CEO’s first Capitol Hill appearance to address his affair with an alleged Chinese spy.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/30/house-intelligence-leadership-wont-join-jensen-huang-interview/",
+      "published": "Mon, 30 Nov 2026 22:35:00 +0000",
+      "source": "Washington Post"
     },
     {
-      "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
-      "summary": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&P 500 in the years since ChatGPT burst onto the scene.",
-      "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
-      "published": "Mon, 30 Nov 2026 17:11:00 GMT",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "published": "Mon, 30 Nov 2026 22:34:10 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 22:29:00 GMT",
       "source": "MarketWatch"
+    },
+    {
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "published": "Mon, 30 Nov 2026 22:00:35 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Ro Khanna disclosed more stock trades than any other current member of Congress",
+      "summary": "Ro Khanna disclosed more trades than any other current member of Congress.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/30/ro-khanna-disclosed-more-stock-trades-than-any-other-congress-member/",
+      "published": "Mon, 30 Nov 2026 21:56:13 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+      "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+      "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 21:50:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "These identical twins are making history, with one replacing the other in Congress",
+      "summary": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+      "published": "Mon, 30 Nov 2026 15:45:23 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "What Democrats in Congress want to get done",
+      "summary": "Democrats have opportunities — and challenges — over the next two years to show they’re at least trying to make life more affordable for Americans.",
+      "link": "https://www.washingtonpost.com/politics/2026/11/30/what-democrats-congress-want-get-done/",
+      "published": "Mon, 30 Nov 2026 20:32:04 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 20:25:07 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Rihanna opens up about ‘terrifying’ home shooting",
+      "summary": "The singer, who was speaking at an event in her home country of Barbados, discussed gun violence and raising her two black sons in America.",
+      "link": "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 19:47:25 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "published": "Mon, 30 Nov 2026 18:52:15 GMT",
+      "source": "CNBC"
     },
     {
       "title": "What does a Senate majority leader actually do anyway?",
@@ -181,53 +324,11 @@
       "source": "NPR"
     },
     {
-      "title": "This is how tyranny works | Robert Reich",
-      "summary": "<p>We may never know how much was silenced</p><p>Donald Trump is using the federal government to silence the media.</p><p>We may never know how much was silenced because, well, it’s all in silence. It’s hard to know which stories get tanked, which investigations shot down, and how many facts are hedged, sanitized or “toned down”.</p><p>Robert Reich, a former US secretary of labor, is a professor of public policy emeritus at the University of California, Berkeley. He is a Guardian US columnist and his newsletter is at <a href=\"http://robertreich.substack.com/\">robertreich.substack.com</a>. His new book, Coming Up Short: A Memoir of My America, is <a href=\"https://www.penguinrandomhouse.com/books/763803/coming-up-short-by-robert-b-reich/\">out now in the US</a> and <a href=\"https://www.guardianbookshop.com/coming-up-short-9781917189606/?utm_source=editoriallink&utm_medium=merch&utm_campaign=article\">in the UK</a></p> <a href=\"https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
-      "published": "Mon, 30 Nov 2026 17:00:03 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "US energy projects are getting dirtier as House considers fast-track approvals",
-      "summary": "<p>Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth</p><p>The largest rollback of US environmental laws in a generation will, proponents argue, unleash a barrage of new clean power that has been stuck in regulatory delays. But recently the mix of upcoming energy projects has changed – by getting dirtier and worse for the environment.</p><p>A contentious permitting bill, already passed by the US Senate and set to be voted upon by the House of Representatives this week, aims to speed up the building of infrastructure ranging from solar farms to oil pipelines to datacenters by curtailing environmental reviews and severely curbing the ability of communities, judges and future administrations to halt any project.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
-      "published": "Mon, 30 Nov 2026 17:00:01 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "These were the worst-performing stocks during a November marked by market mood swings",
-      "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 81% gain.",
-      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-      "published": "Mon, 30 Nov 2026 17:00:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-      "published": "Mon, 30 Nov 2026 16:50:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Man was dragged \"like a dog\" during ICE arrest, witness says",
-      "summary": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
-      "link": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
-      "published": "Mon, 30 Nov 2026 11:09:00 -0500",
-      "source": "CBS News"
-    },
-    {
       "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
       "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
       "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
       "published": "Mon, 30 Nov 2026 10:52:50 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
-      "summary": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting.",
-      "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
-      "published": "Mon, 30 Nov 2026 15:48:00 GMT",
-      "source": "MarketWatch"
     },
     {
       "title": "The Supreme Court’s biggest cases in the 2026-2027 term",
@@ -237,34 +338,6 @@
       "source": "Washington Post"
     },
     {
-      "title": "Catherine Herridge and the Crime of Journalism",
-      "summary": "Judith Miller, Wall Street Journal <br /> The Supreme Court shouldn’t let civil litigants silence reporters.",
-      "link": "https://www.realclearpolitics.com/free-speech/links/catherine-herridge-and-the-crime-of-journalism-2026-11-30",
-      "published": "Mon, 30 Nov 2026 08:45:08 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Why Jensen Huang's Trip To Congress Is So Important",
-      "summary": "Stephen Collinson, CNN <br />",
-      "link": "https://www.realclearpolitics.com/technology/links/why-jensen-huangs-trip-to-congress-is-so-important-2026-11-30",
-      "published": "Mon, 30 Nov 2026 08:45:07 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Congress returns with short timeline to avoid government shutdown",
-      "summary": "Lawmakers are returning to Washington facing a short timeline to avoid a possible shutdown, with government funding set to expire after Dec. 11.",
-      "link": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
-      "published": "Mon, 30 Nov 2026 09:33:18 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Worker who intervened to help man in ICE arrest says he'd \"probably do the same thing again\"",
-      "summary": "Jesus Lopez Sanchez, the manager of a California grocery store who says he was pepper-sprayed while trying to help a man being arrested by ICE agents, spoke with Camilo Montoya-Galvez about the ordeal.",
-      "link": "https://www.cbsnews.com/video/worker-who-intervened-to-help-man-in-ice-arrest-says-hed-probably-do-the-same-thing-again/",
-      "published": "Mon, 30 Nov 2026 09:14:15 -0500",
-      "source": "CBS News"
-    },
-    {
       "title": "The Supreme Court case that could change America's gun laws",
       "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
       "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
@@ -272,74 +345,11 @@
       "source": "NPR"
     },
     {
-      "title": "Spain Rejects the Sánchez Socialists",
-      "summary": "Wall Street Journal <br />",
-      "link": "https://www.realclearpolitics.com/europe/links/spain-rejects-the-sanchez-socialists-2026-11-30",
-      "published": "Mon, 30 Nov 2026 07:36:06 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Senate Democrats Should Choose Van Hollen",
-      "summary": "Robert Reich, Substack <br /> Tomorrow, they’ll choose between Chuck Schumer and Chris Van Hollen for Senate majority leader. Van Hollen is the better choice.",
-      "link": "https://www.realclearpolitics.com/congress/links/senate-democrats-should-choose-van-hollen-2026-11-30",
-      "published": "Mon, 30 Nov 2026 06:36:10 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-      "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-      "published": "Mon, 30 Nov 2026 07:29:59 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 12:15:33 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-      "summary": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
-      "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-      "published": "Mon, 30 Nov 2026 11:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday",
-      "summary": "Sen. Chris Van Hollen is pushing a populist agenda and says there’s an appetite for change, but he faces tough odds against Sen. Chuck Schumer.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/30/schumer-seeks-fend-off-leadership-challenge-van-hollen/",
-      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "His case against anti-ICE protesters imploded. Now a prosecutor faces a reckoning.",
-      "summary": "Andrew Boutros, the Chicago U.S. attorney, is set to publicly testify this week about the collapse of a case against demonstrators known as the “Broadview Six.”",
-      "link": "https://www.washingtonpost.com/national-security/2026/11/30/his-case-against-anti-ice-protesters-imploded-now-prosecutor-faces-reckoning/",
-      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Voters want action on affordability. Trump’s people are focused on his projects.",
-      "summary": "The message from voters was clear earlier this month.",
-      "link": "https://www.washingtonpost.com/politics/2026/11/30/voters-want-action-affordability-trumps-people-are-focused-his-projects/",
-      "published": "Mon, 30 Nov 2026 10:16:39 +0000",
-      "source": "Washington Post"
-    },
-    {
       "title": "Implant brings breathtaking moment for woman who lost ability to speak",
       "summary": "As they seek to help people who've lost their voice to diseases, scientists are navigating the frontiers of how the brain turns thoughts into words.",
       "link": "https://www.washingtonpost.com/health/2026/11/30/brain-implant-that-turns-thoughts-into-words-offers-hope-people-who-cant-speak/",
       "published": "Mon, 30 Nov 2026 10:00:00 +0000",
       "source": "Washington Post"
-    },
-    {
-      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-      "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
-      "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-      "published": "Mon, 30 Nov 2026 05:11:28 GMT",
-      "source": "CNBC"
     },
     {
       "title": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
@@ -350,15 +360,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-16 06:00",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 70,
-      "incidents": 6,
-      "sp500": 7561.67,
-      "usd_czk": 22.099
-    },
     {
       "date": "2026-11-16 14:28",
       "threat_level": "HIGH",
@@ -619,6 +620,15 @@
       "incidents": 6,
       "sp500": 7358.54,
       "usd_czk": 22.406
+    },
+    {
+      "date": "2026-12-01 05:59",
+      "threat_level": "MEDIUM",
+      "value": 2,
+      "sentiment_score": 45,
+      "incidents": 6,
+      "sp500": 7344.73,
+      "usd_czk": 22.406
     }
   ],
   "locations": [
@@ -630,18 +640,39 @@
       "name_en": "Washington, D.C."
     },
     {
-      "key": "Chicago",
-      "lat": 41.8781,
-      "lon": -87.6298,
-      "name_cs": "Chicago",
-      "name_en": "Chicago"
+      "key": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "name_cs": "New York",
+      "name_en": "New York"
     },
     {
-      "key": "California",
-      "lat": 36.7783,
-      "lon": -119.4179,
-      "name_cs": "Kalifornie",
-      "name_en": "California"
+      "key": "Texas",
+      "lat": 31.9686,
+      "lon": -99.9018,
+      "name_cs": "Texas",
+      "name_en": "Texas"
+    },
+    {
+      "key": "Florida",
+      "lat": 27.6648,
+      "lon": -81.5158,
+      "name_cs": "Florida",
+      "name_en": "Florida"
+    },
+    {
+      "key": "Border",
+      "lat": 31.7619,
+      "lon": -106.485,
+      "name_cs": "Hranice s Mexikem (El Paso)",
+      "name_en": "US-Mexico Border (El Paso)"
+    },
+    {
+      "key": "Capitol",
+      "lat": 38.8899,
+      "lon": -77.0091,
+      "name_cs": "Kapitol",
+      "name_en": "US Capitol"
     },
     {
       "key": "Wall Street",
@@ -649,13 +680,6 @@
       "lon": -74.0113,
       "name_cs": "Wall Street",
       "name_en": "Wall Street"
-    },
-    {
-      "key": "North Carolina",
-      "lat": 35.7596,
-      "lon": -79.0193,
-      "name_cs": "Severní Karolína",
-      "name_en": "North Carolina"
     },
     {
       "key": "Alaska",
@@ -672,11 +696,11 @@
       "name_en": "Mexico"
     },
     {
-      "key": "India",
-      "lat": 20.6,
-      "lon": 79,
-      "name_cs": "Indie",
-      "name_en": "India",
+      "key": "China",
+      "lat": 35.9,
+      "lon": 104.2,
+      "name_cs": "Čína",
+      "name_en": "China",
       "auto": true
     },
     {
@@ -688,40 +712,24 @@
       "auto": true
     },
     {
-      "key": "London",
-      "lat": 51.5,
-      "lon": -0.12,
-      "name_cs": "Londýn",
-      "name_en": "London",
-      "auto": true
-    },
-    {
-      "key": "Spain",
-      "lat": 40.4,
-      "lon": -3.7,
-      "name_cs": "Madrid",
-      "name_en": "Spain",
-      "auto": true
-    },
-    {
-      "key": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "name_cs": "Brusel",
-      "name_en": "Brussels",
+      "key": "Germany",
+      "lat": 52.52,
+      "lon": 13.4,
+      "name_cs": "Berlín",
+      "name_en": "Germany",
       "auto": true
     }
   ],
   "location_counts": {
-    "Florida": 68,
-    "Texas": 107,
-    "Washington": 127,
-    "New York": 90,
+    "Florida": 69,
+    "Texas": 108,
+    "Washington": 128,
+    "New York": 91,
     "California": 87,
-    "Capitol": 33,
-    "Border": 36,
+    "Capitol": 34,
+    "Border": 37,
     "Los Angeles": 2,
-    "Wall Street": 91,
+    "Wall Street": 92,
     "Illinois": 14,
     "Colorado": 30,
     "Canada": 40,
@@ -729,7 +737,7 @@
     "Ukrajina": 1,
     "Rusko": 1,
     "Írán": 4,
-    "Čína": 3,
+    "Čína": 2,
     "Tchaj-wan": 1,
     "Japonsko": 1,
     "Pákistán": 1,
@@ -745,7 +753,7 @@
     "Michigan": 10,
     "Georgia": 27,
     "Maine": 28,
-    "Mexico": 28,
+    "Mexico": 29,
     "Singapur": 1,
     "Chicago": 26,
     "Ohio": 48,
@@ -754,7 +762,7 @@
     "Virginia": 23,
     "Izrael": 2,
     "Austrálie": 1,
-    "Alaska": 54,
+    "Alaska": 55,
     "Jižní Korea": 1,
     "Severní Korea": 1,
     "New Jersey": 9,
@@ -800,17 +808,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 127
+    "count": 128
   },
   "archive": [
-    {
-      "date": "2026-11-24 06:00",
-      "threat_level": "MEDIUM",
-      "security_status_cs": "Trhy zažily silnou vzpruhu díky návratu Jensena Huanga do čela Nvidie, což oživilo zájem o umělou inteligenci a pomohlo S&P 500 k výraznému růstu. Geopolitické napětí roste kvůli incidentům v Hormuzském průlivu a blížícímu se termínu pro financování federální vlády, kde se objevují snahy o omezení financování války v Íránu. Domácí scénu mezitím zaměstnávají spory ohledně armádních plánů na likvidaci munice v Iowa a pokračující politické šumy.",
-      "security_status_en": "Markets received a strong boost from the return of Jensen Huang to Nvidia, reviving AI enthusiasm and driving a major rally in the S&P 500. Geopolitical tensions are rising due to incidents in the Strait of Hormuz and an approaching federal funding deadline, alongside bipartisan talks to restrict funding for the war in Iran. Domestically, controversies persist over the Army's ammunition disposal plans in Iowa and ongoing political friction.",
-      "forecast_cs": "Trhy budou v nejbližších dnech vstřebávat zisky z technologického sektoru a sledovat blížící se rozpočtové debaty v Kongresu spojené s financováním vlády.",
-      "forecast_en": "Markets will digest tech sector gains over the coming days while monitoring upcoming congressional budget debates regarding government funding."
-    },
     {
       "date": "2026-11-24 16:51",
       "threat_level": "HIGH",
@@ -914,23 +914,31 @@
       "security_status_en": "The United States is facing an upcoming government funding deadline and heated political debates in Congress, including hearings with Nvidia's CEO. However, consumer confidence shows resilience, underscored by strong Black Friday sales despite inflation concerns. Security and political tensions are also evident in sharp disputes surrounding law enforcement, immigration enforcement, and ongoing legal battles.",
       "forecast_cs": "V následujících dnech se očekává zvýšená pozornost na jednání Kongresu o odvrácení vládního shutdownu a na výsledky slyšení technologických lídrů.",
       "forecast_en": "Over the coming days, increased attention is expected on congressional negotiations to avert a government shutdown and on the outcomes of tech leader hearings."
+    },
+    {
+      "date": "2026-12-01 05:59",
+      "threat_level": "MEDIUM",
+      "security_status_cs": "V USA probíhá intenzivní politická vřava kolem legislativních priorit a nominací do klíčových federálních agentur, včetně nového vedení FDA. Současně se zostřují geopolitické a bezpečnostní operace v Karibiku, zatímco technologické giganty čeká náročné slyšení v Kongresu.",
+      "security_status_en": "The US is experiencing intense political maneuvering over legislative priorities and federal agency nominations, including new FDA leadership. Concurrently, geopolitical and security operations in the Caribbean are intensifying, while major tech giants face rigorous congressional hearings.",
+      "forecast_cs": "V nejbližších dnech lze očekávat zostřená jednání v Kongresu ohledně nominací a legislativního programu, spolu s dozvuky slyšení technologických ředitelů.",
+      "forecast_en": "Over the coming days, intensified congressional negotiations over nominations and the legislative agenda are expected, alongside the aftermath of tech executive hearings."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× MEDIUM, 1× HIGH.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 6× MEDIUM, 1× HIGH.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× MEDIUM.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 7× MEDIUM.",
   "market_data": {
     "sp500": {
-      "value": 7358.54,
+      "value": 7344.73,
       "date": "2026-11-30",
       "cached": false
     },
     "dow": {
-      "value": 50959.8,
+      "value": 50823.73,
       "date": "2026-11-30",
       "cached": false
     },
     "yield10y": {
-      "value": 4.96,
+      "value": 4.92,
       "date": "2026-11-30",
       "cached": false
     }
