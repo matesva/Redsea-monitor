@@ -1,67 +1,250 @@
 {
-  "last_updated": "2026-12-02T00:50:05Z",
+  "last_updated": "2026-12-02T06:00:04Z",
   "assessment": {
-    "threat_level": "HIGH",
-    "sentiment_score": 70,
-    "security_status_cs": "Chyba při automatické analýze AI.",
-    "security_status_en": "Error during automated AI analysis.",
+    "threat_level": "MEDIUM",
+    "sentiment_score": 45,
+    "security_status_cs": "Spojené státy procházejí obdobím intenzivního politického manévrování, kdy Kongres schválil významný zákon o energetických povoleních a probíhají slyšení ohledně technologického sektoru a národní bezpečnosti. Současně trhy reagují na rostoucí výnosy státních dluhopisů a cen ropy, zatímco federální úřady řeší bezpečnostní výzvy a administrativní agendu.",
+    "security_status_en": "The United States is navigating a period of intense political maneuvering as Congress passes a landmark energy permitting bill and hearings unfold regarding the tech sector and national security. Concurrently, markets are adjusting to rising Treasury yields and oil prices while federal authorities address security challenges and the administrative agenda.",
     "president_comments": [
       {
-        "topic_cs": "Nvidia a Kongres",
-        "topic_en": "Nvidia and Congress",
-        "statement_cs": "Prezident Trump podpořil návrat Jensena Huanga do čela Nvidie, což však CEO vystavuje ještě nepřátelštějšímu Kongresu.",
-        "statement_en": "President Trump urged the reinstatement of Jensen Huang as Nvidia CEO, setting him up for a hostile congressional reception.",
-        "comment_cs": "Zvýšená pozornost politiků na polovodičový sektor může přinést krátkodobou volatilitu pro technologické akcie.",
-        "comment_en": "Heightened political scrutiny on the semiconductor sector could introduce short-term volatility for tech equities.",
-        "market_impact": "NEGATIVE",
-        "source": "CNBC",
-        "date": "2026-12-01T05:59:49Z"
+        "topic_cs": "Zveřejnění souborů USAID",
+        "topic_en": "Release of USAID Files",
+        "statement_cs": "Donald Trump oslavil zveřejnění dokumentů USAID a označil je za důkaz neuvěřitelného plýtvání daňovými dolary.",
+        "statement_en": "Donald Trump took a victory lap after the release of USAID files, stating they prove unbelievable waste of taxpayer money.",
+        "comment_cs": "Tento krok posiluje jeho rétoriku o boji proti vládním výdajům, což má silný ohlas mezi jeho voliči.",
+        "comment_en": "This move reinforces his anti-government spending rhetoric, strongly resonating with his base.",
+        "market_impact": "NEUTRAL",
+        "source": "Newsweek",
+        "date": "2026-12-02T06:00:04Z"
       },
       {
-        "topic_cs": "Drogová kriminalita a Karibik",
-        "topic_en": "Drug trafficking and the Caribbean",
-        "statement_cs": "Administrativa pokračuje v tvrdých kinetických úderech v Karibiku proti lodím zapojeným do narko-terorismu.",
-        "statement_en": "The administration continues aggressive kinetic strikes in the Caribbean against vessels involved in narco-terrorism.",
-        "comment_en": "Demonstrations of military resolve support defense contractors but have minimal direct impact on broader financial markets.",
+        "topic_cs": "Zveřejnění dokumentů o Bigfootovi",
+        "topic_en": "Release of Bigfoot Files",
+        "statement_cs": "Administrativa zveřejnila oficiální vládní dokumenty týkající se pozorování Bigfoota v rámci snahy o větší transparentnost.",
+        "statement_en": "The administration released official government files on suspected Bigfoot sightings as part of a transparency drive.",
+        "comment_en": "Whether viewed as transparency or mainstreaming conspiracy theories, the move has minimal macroeconomic impact.",
         "market_impact": "NEUTRAL",
-        "source": "Fox News",
-        "date": "2026-12-01T05:59:49Z"
+        "source": "The Guardian",
+        "date": "2026-12-02T06:00:04Z"
       }
     ],
-    "recommendations": [],
-    "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-    "forecast_en": "Failed to generate forecast.",
-    "forecast_review_cs": "N/A",
-    "forecast_review_en": "N/A"
+    "recommendations": [
+      {
+        "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
+        "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
+        "action": "HOLD",
+        "reason_cs": "Trh je podpořen nákupy firemních insiderů a schválením legislativy o energetických povoleních, ale sleduje rostoucí výnosy dluhopisů.",
+        "reason_en": "The market is supported by corporate insider buying and the passage of permitting reform legislation, while closely monitoring rising yields."
+      },
+      {
+        "sector_cs": "Státní dluhopisy USA (Treasuries)",
+        "sector_en": "US Treasuries",
+        "action": "HOLD",
+        "reason_cs": "Současný nárůst výnosů dluhopisů a cen ropy naznačuje přetrvávající inflační tlaky, které nutí investory k opatrnosti.",
+        "reason_en": "The concurrent rise in bond yields and oil prices points to lingering inflationary pressures, prompting investor caution."
+      },
+      {
+        "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
+        "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
+        "action": "BUY",
+        "reason_cs": "Geopolitická rizika a pokračující vyšetřování bezpečnostních selhání udržují vysokou poptávku po vládních obranných výdajích.",
+        "reason_en": "Geopolitical risks and ongoing investigations into security gaps maintain strong demand for robust defense spending."
+      },
+      {
+        "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
+        "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
+        "action": "BUY",
+        "reason_cs": "Vyšší výnosy státních dluhopisů a stabilní korporátní aktivita vytvářejí příznivé prostředí pro čisté úrokové výnosy bank.",
+        "reason_en": "Higher Treasury yields and steady corporate activity create a favorable operating environment for net interest margins."
+      },
+      {
+        "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
+        "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
+        "action": "HOLD",
+        "reason_cs": "Navzdory silné poptávce po AI infrastruktuře čelí lídři jako Nvidia přísnému parlamentnímu vyšetřování národní bezpečnosti.",
+        "reason_en": "Despite robust AI infrastructure demand, industry leaders like Nvidia face intense congressional scrutiny regarding national security."
+      },
+      {
+        "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
+        "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
+        "action": "HOLD",
+        "reason_cs": "Domácí tituly zůstávají primárně pod vlivem evropského makroekonomického vývoje a lokálních regulatorních zpráv.",
+        "reason_en": "Domestic equities remain primarily influenced by European macroeconomic developments and local regulatory news."
+      }
+    ],
+    "forecast_cs": "V následujících dnech se očekává pokračující politický boj v Kongresu ohledně projednávaných legislativních balíčků a slyšení s vládními činiteli. Trhy budou nadále bedlivě sledovat vývoj výnosů dluhopisů a dopady energetické reformy.",
+    "forecast_en": "Over the coming days, political jockeying in Congress over pending legislative packages and official hearings will continue. Markets will closely monitor the trajectory of bond yields and the implementation of energy reforms.",
+    "forecast_review_cs": "Žádná předchozí předpověď k vyhodnocení.",
+    "forecast_review_en": "No previous forecast to evaluate."
   },
   "articles": [
     {
-      "title": "Here's how to claim a Trump Account for your child",
-      "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
-      "link": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-      "published": "Tue, 01 Dec 2026 19:36:54 -0500",
+      "title": "Why Trump is releasing classified files about Bigfoot - podcast",
+      "summary": "<p><strong>Reged Ahmad </strong>and <strong>Jonathan Yerushalmy </strong>take a journey into the paranormal this week. They look at why the US government has just released official files into documentation of suspected Bigfoot sightings. Is it a positive move on transparency by Donald Trump – or a continued drive to push conspiracy theories into the mainstream? And what impact has it had on American politics and voters? They also look at the battle over Chuck Schumer as Senate leader, and how the very fact that he faced a challenge at all says a lot about divisions in the Democratic party</p> <a href=\"https://www.theguardian.com/us-news/audio/2026/dec/02/why-trump-is-releasing-classified-files-about-bigfoot-podcast\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/audio/2026/dec/02/why-trump-is-releasing-classified-files-about-bigfoot-podcast",
+      "published": "Wed, 02 Dec 2026 05:13:19 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 04:40:45 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "published": "Wed, 02 Dec 2026 04:20:11 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
+      "summary": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
+      "link": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+      "published": "Tue, 01 Dec 2026 23:17:14 -0500",
       "source": "CBS News"
     },
     {
-      "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay days before firing squad",
-      "summary": "Nidal Hasan's lawyers urge an appeals court to keep the stay halting his firing squad execution, saying the Justice Department seeks to bar habeas review.",
-      "link": "https://www.foxnews.com/us/fort-hood-shooter-nidal-hasan-lawyers-fight-save-execution-stay-days-before-firing-squad",
-      "published": "Tue, 01 Dec 2026 19:34:02 -0500",
+      "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+      "summary": "<p>Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips</p><p>A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of <a href=\"https://www.theguardian.com/technology/nvidia\">Nvidia</a> appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that lasted nearly 12 hours.</p><p>During the testimony Huang told lawmakers he does not believe he gave confidential or sensitive information to a woman with whom he had a romantic relationship, and whom US intelligence believes acted as a spy for the Chinese government, according to prepared remarks obtained by the Guardian.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "published": "Wed, 02 Dec 2026 04:13:24 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "published": "Wed, 02 Dec 2026 04:12:42 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Lutnick reverses decision to pull out of Senate hearing",
+      "summary": "Commerce Secretary Howard Lutnick will testify at a Senate Banking Committee hearing after all, reversing a prior decision to back out of testimony. A White House official told The Hill on Tuesday that the Commerce secretary would “agree to a rescheduled hearing,” adding that “any report that the White House issued guidance preventing Secretary Lutnick...",
+      "link": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/",
+      "published": "Wed, 02 Dec 2026 04:09:49 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Ayanna Pressley hospitalized with 'debilitating head pain",
+      "summary": "Rep. Ayanna Pressley (D-Mass.) suffered a medical emergency while at the Capitol Building for votes late Tuesday evening that required her to be transported to a local hospital, the congresswoman's office confirmed in a statement. According to the statement, \"Congresswoman Pressley experienced debilitating head pain that required medical attention during the evening vote series\" and...",
+      "link": "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/",
+      "published": "Wed, 02 Dec 2026 03:25:40 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
+      "summary": "Alexee Trevizo's attorneys claim New Mexico police built the murder case on confidential medical records and hospital video obtained without a warrant.",
+      "link": "https://www.foxnews.com/us/former-cheerleader-accused-putting-newborn-hospital-trash-moves-drop-murder-charge",
+      "published": "Tue, 01 Dec 2026 22:16:36 -0500",
       "source": "Fox News"
     },
     {
-      "title": "Joe Rogan's Podcast Drops in Rankings as He Takes Aim at Trump",
-      "summary": "The podcast ranked No. 3 on Apple's annual chart after holding the top spot last year.",
-      "link": "https://www.newsweek.com/entertainment/joe-rogans-podcast-drops-in-rankings-as-he-takes-aim-at-trump-12784483",
-      "published": "Tue, 01 Dec 2026 19:33:10 -0500",
+      "title": "Stop the Nihilist Cannibalism, Conservatives...",
+      "summary": "Victor Davis Hanson, Am. Greatness <br /> Reagan and George H. W. Bush overcame political setbacks and scandal to stage stunning comebacks. Trump could follow a similar path, despite predictions of...",
+      "link": "https://www.realclearpolitics.com/presidential/links/stop-the-nihilist-cannibalism-conservatives-2026-12-01",
+      "published": "Tue, 01 Dec 2026 21:16:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Vance Challenges Dems, & GOP, in Potential '28 Preview",
+      "summary": "Henry Gomez, NBC News <br /> The vice president said that workers’ issues and healthcare should be central to the GOP agenda in the future while attempting to position himself as a leader in such...",
+      "link": "https://www.realclearpolitics.com/executive/links/vance-challenges-dems-gop-in-potential-28-preview-2026-12-01",
+      "published": "Tue, 01 Dec 2026 21:16:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
+      "summary": "Jason Zweig, Wall Street Journal <br />",
+      "link": "https://www.realclearpolitics.com/markets/links/warren-buffett-the-oracle-of-omaha-dies-at-96-2026-12-01",
+      "published": "Tue, 01 Dec 2026 21:16:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Rep. Ayanna Pressley taken to hospital for ‘debilitating head pain’",
+      "summary": "The office of the Massachusetts Democrat did not provide any further updates on the congresswoman’s condition.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/01/rep-ayanna-pressley-taken-hospital-debilitating-head-pain/",
+      "published": "Wed, 02 Dec 2026 03:12:45 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Jake Paul attacks boxing reform bill: 'Goes against everything that these fighters are working for'",
+      "summary": "Influencer and fighter Jake Paul on Tuesday pushed back against a bill altering the current boxing system that has passed both houses of Congress. “At surface and face value, this looks good, and there are parts of it that are good, except there's a very scary part, which is that once they all are in...",
+      "link": "https://thehill.com/policy/sports-gaming/6253053-jake-paul-opposes-boxing-bill/",
+      "published": "Wed, 02 Dec 2026 03:04:16 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
+      "summary": "Rep. Ilhan Omar said President Donald Trump's monuments are \"low quality\" and will \"demolish themselves,\" as Democrats criticize the projects as a waste of taxpayer money.",
+      "link": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
+      "published": "Tue, 01 Dec 2026 22:03:14 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
+      "summary": "<p>This live blog is now closed.<br /></p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill\">US House votes to pass sweeping reforms of federal permitting rules</a></p></li></ul><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>As<strong> Chuck Schumer</strong> and <strong>Chris Van Hollen </strong>vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today.</p><p><strong>A secret, closed-door election:</strong> Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed.</p><p><strong>The winner only needs a caucus majority:</strong> The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win.</p><p><strong>The vote is scheduled for Tuesday, though the exact time is unclear</strong>. Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "published": "Wed, 02 Dec 2026 03:02:43 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+      "summary": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
+      "link": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
+      "published": "Tue, 01 Dec 2026 21:55:12 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
+      "summary": "Rep. Ayanna Pressley's office confirmed to Fox News Digital she was taken to a hospital after experiencing severe head pain during evening votes at the Capitol Tuesday.",
+      "link": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol",
+      "published": "Tue, 01 Dec 2026 21:49:01 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "MLB Locking Out Players Over Salary Cap: What's at Stake?",
+      "summary": "What could the MLB lock out cost? Owners lost an estimated $580 million and players lost about $230 million in the 1994 strike.",
+      "link": "https://www.newsweek.com/mlb-locking-out-players-over-salary-cap-whats-at-stake-12784675",
+      "published": "Tue, 01 Dec 2026 21:26:26 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
-      "summary": "<p>Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill\">US House votes to pass sweeping reforms of federal permitting rules</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>As<strong> Chuck Schumer</strong> and <strong>Chris Van Hollen </strong>vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process unfolds today.</p><p><strong>A secret, closed-door election:</strong> Unlike the public Speaker of the House vote, where lawmakers cast ballots on the chamber floor, the Senate leadership contest takes place behind closed doors. Senators vote by secret ballot, and individual votes are not disclosed.</p><p><strong>The winner only needs a caucus majority:</strong> The Democratic leadership race is decided solely by members of the party’s Senate caucus. With Democrats holding 56 seats, a candidate needs 29 votes to win.</p><p><strong>The vote is scheduled for Tuesday, though the exact time is unclear</strong>. Both incumbent senators and incoming Democratic members will participate, while retiring and outgoing senators will not vote, despite many having publicly weighed in on the race.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "published": "Wed, 02 Dec 2026 00:30:28 GMT",
-      "source": "The Guardian"
+      "title": "What Jon Ossoff’s Senate Vote Abstention Means for a Possible 2028 Run",
+      "summary": "Jon Ossoff avoided choosing sides in a Democratic leadership fight, raising questions about what the move could mean for 2028.",
+      "link": "https://www.newsweek.com/jon-ossoff-senate-majority-leader-vote-2028-candidate-12784674",
+      "published": "Tue, 01 Dec 2026 21:16:30 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+      "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "published": "Wed, 02 Dec 2026 01:00:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump Takes Victory Lap After USAID Files Released: 'Unbelievably Bad'",
+      "summary": "Trump touts newly released USAID files, saying they prove wasted taxpayer money, while a former agency leader sharply disagrees.",
+      "link": "https://www.newsweek.com/trump-video-on-usaid-files-12784312",
+      "published": "Tue, 01 Dec 2026 19:57:47 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Man flew from France to Nebraska to allegedly kill a woman he'd dated briefly, police say",
+      "summary": "A Frenchman is accused of traveling to Nebraska and brutally murdering a 22-year-old woman he had dated only briefly. Lana Zak reports.",
+      "link": "https://www.cbsnews.com/video/man-flew-france-nebraska-allegedly-kill-woman-dated-briefly-police-say/",
+      "published": "Tue, 01 Dec 2026 19:53:18 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Jensen Huang faces full day of questioning behind closed doors",
+      "summary": "Jensen Huang, the embattled CEO of Nvidia, apologized for multiple extramarital affairs in his first round of questioning this week on Capitol Hill. Jo Ling Kent has more details from his closed-door testimony.",
+      "link": "https://www.cbsnews.com/video/jensen-huang-faces-full-day-questioning-behind-closed-doors/",
+      "published": "Tue, 01 Dec 2026 19:46:17 -0500",
+      "source": "CBS News"
     },
     {
       "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
@@ -78,13 +261,6 @@
       "source": "Washington Post"
     },
     {
-      "title": "US House votes to pass sweeping reforms of federal permitting rules",
-      "summary": "<p>Legislation will narrow environmental and legal reviews to speed up big energy and infrastructure projects</p><p>The US ⁠House of Representatives has voted to pass legislation that will create the most sweeping reforms of federal permitting rules for big energy and infrastructure facilities in decades, narrowing environmental and legal reviews to speed up projects.</p><p>The bill,known as the Bipartisan American Affordability ​and Jobs Act, or Baaja, will now go to the desk of Donald Trump, who praised the bill’s passage on <a href=\"https://truthsocial.com/@realDonaldTrump/posts/117713602284926155\">Truth Social</a>.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
-      "published": "Wed, 02 Dec 2026 00:27:09 GMT",
-      "source": "The Guardian"
-    },
-    {
       "title": "House passes bill to allow states to sue Justice Department over Epstein files",
       "summary": "The legislation aims to force the disclosure of more records by allowing state attorneys general and victims to sue the Justice Department.",
       "link": "https://www.washingtonpost.com/politics/2026/12/01/house-passes-bill-allow-states-sue-justice-department-over-epstein-files/",
@@ -92,60 +268,11 @@
       "source": "Washington Post"
     },
     {
-      "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
-      "summary": "Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border.",
-      "link": "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
-      "published": "Tue, 01 Dec 2026 19:16:54 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "House sends BAAJA to Trump's desk",
-      "summary": "{beacon} Energy & Environment Energy & Environment   The Big Story  House sends BAAJA to Trump's desk The House has passed landmark legislation that seeks to speed up the U.S.’s ability to build energy and infrastructure by curtailing environmental challenges to such projects, sending the legislation to President Trump’s desk. © AP Photo/Jenny Kane The...",
-      "link": "https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk/",
-      "published": "Wed, 02 Dec 2026 00:14:03 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "Schumer elected Senate majority leader, beating Van Hollen",
-      "summary": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
-      "link": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
-      "published": "Tue, 01 Dec 2026 19:10:23 -0500",
-      "source": "CBS News"
-    },
-    {
       "title": "FAA head details causes behind November national ground stop",
       "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
       "published": "Tue, 01 Dec 2026 19:05:37 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Full List of House Republicans Who Voted Against Epstein Files Bill",
-      "summary": "The House passed legislation to compel the release of more Epstein records Tuesday, with 419 voting yes and four voting no.",
-      "link": "https://www.newsweek.com/full-list-of-house-republicans-who-voted-against-epstein-files-bill-12784577",
-      "published": "Tue, 01 Dec 2026 19:04:25 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Huang's long day",
-      "summary": "{beacon} Technology Technology   The Big Story  Nvidia’s Huang faces the music on Capitol Hill Nvidia CEO Jensen Huang faced a deluge of questions from key House lawmakers Tuesday, seeking to fend off the national security concerns that have engulfed the tech executive and his company the past month. © Greg Nash  It's almost 7...",
-      "link": "https://thehill.com/newsletters/technology/6252791-huangs-long-day/",
-      "published": "Tue, 01 Dec 2026 23:53:33 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "Young people furious after Democrats pick Schumer as majority leader: ‘A vote for the status quo’",
-      "summary": "<p>Political groups argue that decision ‘is a rejection’ of young voters and ‘dismissed mandate voters gave to Democrats’</p><p>Chuck Schumer easily won re-election as his party’s leader in the Senate on Tuesday, fueling frustration among young and progressive voters who helped deliver Democrats a historic wave of wins last month.</p><p>“Young people voted for change on November 3rd. Electing Chuck Schumer is a rejection of those voters,” Aru Shiney-Ajay, the executive director of the Sunrise Movement, said in a statement.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
-      "published": "Tue, 01 Dec 2026 23:51:15 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
-      "summary": "Senate Democrats elected Senate Minority Leader Chuck Schumer (D-N.Y.) as the majority leader for the 120th Congress. He fended off a challenge from progressive Sen. Chris Van Hollen (D-Md.) amid calls for change within the caucus after the party’s sweeping midterm victories. Schumer received 38 votes, while Van Hollen clinched 12. In the lower chamber,...",
-      "link": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
-      "published": "Tue, 01 Dec 2026 23:51:08 +0000",
-      "source": "The Hill"
     },
     {
       "title": "How the energy bill headed to Trump could threaten historic preservation",
@@ -162,27 +289,6 @@
       "source": "NPR"
     },
     {
-      "title": "House passes permitting reform bill that divided Democrats",
-      "summary": "The Bipartisan American Affordability and Jobs Act scrambled traditional political allegiances.",
-      "link": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
-      "published": "Tue, 01 Dec 2026 18:23:29 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "GOP Senator Threatens to Subpoena Trump Commerce Secretary Howard Lutnick",
-      "summary": "Senator John Kennedy says Howard Lutnick backed out of a Senate hearing on Nvidia chips and China, and he'd vote to subpoena him.",
-      "link": "https://www.newsweek.com/gop-senator-threatens-to-subpoena-trump-commerce-secretary-howard-lutnick-12784380",
-      "published": "Tue, 01 Dec 2026 18:20:10 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Lawyers release audio call after Georgia teen shot and killed by police",
-      "summary": "<p>FaceTime audio captures aftermath of Tyrie Howse’s killing as family attorneys push for release of bodycam footage</p><p>Attorneys for the family of a 16-year-old honors student shot dead by police in Georgia released on Tuesday a recording of a call capturing the officers’ conversation in the immediate aftermath of the deadly encounter, deepening the conflict between what police officials claim led up to the shooting and what witnesses have said took place.</p><p>Law enforcement officials in Georgia <a href=\"https://gbi.georgia.gov/press-releases/2026-11-04/gbi-investigates-officer-involved-shooting-henry-county\">say</a> a Henry county police officer confronted Tyrie Howse and a 17-year-old boy in the parking lot of a Krispy Kreme donut shop on 3 November. Police say the other teenager passed a handgun to Howse, who took off running. Howse “did not drop the gun, and the officer shot at the 16-year-old”, killing him, according to the initial statement by the Georgia Bureau of Investigation. A gun was recovered at the scene, police said.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio",
-      "published": "Tue, 01 Dec 2026 23:15:36 GMT",
-      "source": "The Guardian"
-    },
-    {
       "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
       "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
@@ -197,39 +303,11 @@
       "source": "NPR"
     },
     {
-      "title": "Schumer fends off challenge from Van Hollen for Senate majority leader",
-      "summary": "Democrats voted 38-12 by secret ballot Tuesday to maintain their decade-long leader.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/",
-      "published": "Tue, 01 Dec 2026 22:56:48 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Haloti Ngata's cause of death under investigation, though wife's 911 call points to a heart attack",
-      "summary": "Haloti Ngata's wife reported a heart attack in a 911 call as the Utah Office of Medical Examiner works to determine the Ravens legend's official cause of death.",
-      "link": "https://www.foxnews.com/outkick-sports/haloti-ngata-cause-death-investigation-wife-911-call-points-heart-attack",
-      "published": "Tue, 01 Dec 2026 17:55:21 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
-      "summary": "Nvidia CEO Jensen Huang faced closed-door questions over whether Blackwell chips reached Chinese data centers, as Democrats pushed probes into Trump.",
-      "link": "https://www.foxnews.com/politics/trump-should-center-huang-probe-house-dem-insists-party-prepares-strategy-majority",
-      "published": "Tue, 01 Dec 2026 17:34:39 -0500",
-      "source": "Fox News"
-    },
-    {
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
       "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
       "published": "Tue, 01 Dec 2026 21:58:00 GMT",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 21:10:26 GMT",
-      "source": "BBC News"
     },
     {
       "title": "Trump library foundation eyes historic Red Cross property next to White House",
@@ -260,34 +338,6 @@
       "source": "BBC News"
     },
     {
-      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "published": "Tue, 01 Dec 2026 19:51:17 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "A Ban on AR-15s Won't Reduce Violent Crime",
-      "summary": "John Lott, Wall Street Journal <br />",
-      "link": "https://www.realclearpolitics.com/crime/links/a-ban-on-ar-15s-wont-reduce-violent-crime-2026-12-01",
-      "published": "Tue, 01 Dec 2026 13:32:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "The Flimsy Case for Killing the Filibuster",
-      "summary": "Bill Scher, Washington Monthly <br /> Dan Pfeiffer isn’t alone in wanting to scrap the filibuster. But he is wrong, and it will backfire on Democrats.",
-      "link": "https://www.realclearpolitics.com/congress/links/the-flimsy-case-for-killing-the-filibuster-2026-12-01",
-      "published": "Tue, 01 Dec 2026 13:32:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Thorny Challenges Ahead for the Democrats",
-      "summary": "Reihan Salam, City Journal <br /> A broader coalition and the realities of fiscal restraint will pose thorny challenges.",
-      "link": "https://www.realclearpolitics.com/congress/links/thorny-challenges-ahead-for-the-democrats-2026-12-01",
-      "published": "Tue, 01 Dec 2026 13:32:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
       "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
       "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
       "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
@@ -307,25 +357,9 @@
       "link": "https://www.washingtonpost.com/education/2026/12/01/school-civil-rights-complaints-drop-18-percent-under-trump-internal-data-shows/",
       "published": "Tue, 01 Dec 2026 15:59:56 +0000",
       "source": "Washington Post"
-    },
-    {
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "published": "Tue, 01 Dec 2026 15:09:25 GMT",
-      "source": "CNBC"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-17 06:00",
-      "threat_level": "MEDIUM",
-      "value": 2,
-      "sentiment_score": 48,
-      "incidents": 4,
-      "sp500": 7416.59,
-      "usd_czk": 22.179
-    },
     {
       "date": "2026-11-17 15:18",
       "threat_level": "MEDIUM",
@@ -586,6 +620,15 @@
       "incidents": 6,
       "sp500": 7404.2,
       "usd_czk": 22.332
+    },
+    {
+      "date": "2026-12-02 06:00",
+      "threat_level": "MEDIUM",
+      "value": 2,
+      "sentiment_score": 45,
+      "incidents": 4,
+      "sp500": 7404.2,
+      "usd_czk": 22.332
     }
   ],
   "locations": [
@@ -604,13 +647,6 @@
       "name_en": "California"
     },
     {
-      "key": "Border",
-      "lat": 31.7619,
-      "lon": -106.485,
-      "name_cs": "Hranice s Mexikem (El Paso)",
-      "name_en": "US-Mexico Border (El Paso)"
-    },
-    {
       "key": "Capitol",
       "lat": 38.8899,
       "lon": -77.0091,
@@ -625,18 +661,11 @@
       "name_en": "Wall Street"
     },
     {
-      "key": "Georgia",
-      "lat": 32.1656,
-      "lon": -82.9001,
-      "name_cs": "Georgie (USA)",
-      "name_en": "Georgia (US)"
-    },
-    {
-      "key": "Utah",
-      "lat": 39.321,
-      "lon": -111.0937,
-      "name_cs": "Utah",
-      "name_en": "Utah"
+      "key": "Massachusetts",
+      "lat": 42.4072,
+      "lon": -71.3824,
+      "name_cs": "Massachusetts",
+      "name_en": "Massachusetts"
     },
     {
       "key": "Alaska",
@@ -644,6 +673,13 @@
       "lon": -149.4937,
       "name_cs": "Aljaška",
       "name_en": "Alaska"
+    },
+    {
+      "key": "Mexico",
+      "lat": 23.6345,
+      "lon": -102.5528,
+      "name_cs": "Mexiko",
+      "name_en": "Mexico"
     },
     {
       "key": "Iran",
@@ -660,26 +696,34 @@
       "name_cs": "Čína",
       "name_en": "China",
       "auto": true
+    },
+    {
+      "key": "France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "name_cs": "Paříž",
+      "name_en": "France",
+      "auto": true
     }
   ],
   "location_counts": {
     "Florida": 69,
     "Texas": 108,
-    "Washington": 129,
+    "Washington": 130,
     "New York": 91,
-    "California": 88,
-    "Capitol": 35,
+    "California": 89,
+    "Capitol": 36,
     "Border": 38,
     "Los Angeles": 2,
-    "Wall Street": 93,
+    "Wall Street": 94,
     "Illinois": 14,
     "Colorado": 30,
     "Canada": 40,
     "Brazílie": 1,
     "Ukrajina": 1,
     "Rusko": 1,
-    "Írán": 2,
-    "Čína": 4,
+    "Írán": 1,
+    "Čína": 3,
     "Tchaj-wan": 1,
     "Japonsko": 1,
     "Pákistán": 1,
@@ -695,7 +739,7 @@
     "Michigan": 10,
     "Georgia": 28,
     "Maine": 28,
-    "Mexico": 29,
+    "Mexico": 30,
     "Singapur": 1,
     "Chicago": 26,
     "Ohio": 48,
@@ -704,7 +748,7 @@
     "Virginia": 23,
     "Izrael": 2,
     "Austrálie": 1,
-    "Alaska": 56,
+    "Alaska": 57,
     "Jižní Korea": 1,
     "Severní Korea": 1,
     "New Jersey": 9,
@@ -727,7 +771,7 @@
     "Seattle": 6,
     "Utah": 11,
     "Turecko": 1,
-    "Massachusetts": 13,
+    "Massachusetts": 14,
     "Argentina": 1,
     "Praha": 1,
     "Sýrie": 1,
@@ -750,17 +794,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 129
+    "count": 130
   },
   "archive": [
-    {
-      "date": "2026-11-25 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Spojené státy čelí zvýšenému napětí v technologickém a politickém sektoru kvůli vládním zásahům do korporátního řízení, zejména v kauze návratu šéfa Nvidie Jensena Huanga. Makroekonomická situace zůstává pod tlakem vyšších úrokových sazeb naznačených Fedu a rostoucích nákladů zemědělců a domácností.",
-      "security_status_en": "The United States is facing elevated tensions in the technology and political sectors due to government intervention in corporate governance, notably in the reinstatement of Nvidia CEO Jensen Huang. The macroeconomic situation remains under pressure from higher interest rates signaled by the Fed and rising costs for farmers and households.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující politické přestřelky ohledně vládních zásahů do technologického sektoru a napětí na trzích.",
-      "forecast_en": "In the coming days, continued political sparring over government intervention in the tech sector and market jitters are expected."
-    },
     {
       "date": "2026-11-25 16:38",
       "threat_level": "HIGH",
@@ -864,6 +900,14 @@
       "security_status_en": "Error during automated AI analysis.",
       "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
       "forecast_en": "Failed to generate forecast."
+    },
+    {
+      "date": "2026-12-02 06:00",
+      "threat_level": "MEDIUM",
+      "security_status_cs": "Spojené státy procházejí obdobím intenzivního politického manévrování, kdy Kongres schválil významný zákon o energetických povoleních a probíhají slyšení ohledně technologického sektoru a národní bezpečnosti. Současně trhy reagují na rostoucí výnosy státních dluhopisů a cen ropy, zatímco federální úřady řeší bezpečnostní výzvy a administrativní agendu.",
+      "security_status_en": "The United States is navigating a period of intense political maneuvering as Congress passes a landmark energy permitting bill and hearings unfold regarding the tech sector and national security. Concurrently, markets are adjusting to rising Treasury yields and oil prices while federal authorities address security challenges and the administrative agenda.",
+      "forecast_cs": "V následujících dnech se očekává pokračující politický boj v Kongresu ohledně projednávaných legislativních balíčků a slyšení s vládními činiteli. Trhy budou nadále bedlivě sledovat vývoj výnosů dluhopisů a dopady energetické reformy.",
+      "forecast_en": "Over the coming days, political jockeying in Congress over pending legislative packages and official hearings will continue. Markets will closely monitor the trajectory of bond yields and the implementation of energy reforms."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× MEDIUM, 1× HIGH.",
