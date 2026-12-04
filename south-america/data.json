@@ -1,94 +1,241 @@
 {
-  "last_updated": "2026-12-03T06:02:06Z",
+  "last_updated": "2026-12-04T06:01:35Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 68,
-    "security_status_cs": "Bezpečnostní situace v regionu zůstává napjatá kvůli pokračujícímu násilí spojenému s organizovaným zločinem v Ekvádoru a pokračujícím mezinárodním bezpečnostním operacím v Haiti za účasti salvadorských sil. Ekonomický vývoj ovlivňují klesající ceny mědi v Chile, napětí v obchodu s masem a kávou a politická nestabilita v Argentině.",
-    "security_status_en": "The regional security situation remains tense due to ongoing organized crime-related violence in Ecuador and joint international security operations in Haiti involving Salvadoran forces. Economic developments are impacted by falling copper prices in Chile, trade tensions over meat and coffee, and political instability in Argentina.",
+    "security_status_cs": "Jižní čelí rostoucímu napětí spojenému se summitem Mercosuru, kde se projevují ostré spory ohledně obchodní politiky mezi Brazílií a Argentinou pod vedením Javiere Mileie. Bezpečnostní situaci v regionu nadále komplikuje expanze zločineckých struktur v brazilské Amazonii a pokračující politická krize ve Venezuele po návratu opozičního lídra Edmunda Gonzáleze. V energetickém sektoru navíc přetrvávají obavy z výpadků elektřiny v Kolumbii kvůli fenoménu El Niño.",
+    "security_status_en": "South America faces mounting tension surrounding the Mercosur summit, marked by sharp trade policy disputes between Brazil and Argentina under Javier Milei. The regional security environment continues to be strained by the expansion of criminal syndicates in the Brazilian Amazon and the ongoing political crisis in Venezuela following the return of opposition leader Edmundo González. Meanwhile, the energy sector remains vulnerable due to electricity rationing risks in Colombia driven by the El Niño phenomenon.",
     "recommendations": [
       {
-        "sector_cs": "Brazilský akciový trh (Bovespa, EWZ ETF)",
+        "sector_cs": "Brazilský akciový trh (Bovespa, ETF EWZ)",
         "sector_en": "Brazilian Equities (Bovespa, EWZ ETF)",
         "action": "HOLD",
-        "reason_cs": "Opatření k daňovým reformám a spekulace o novém šéfovi energetiky vyžadují opatrnost investorů při současné politické nejistotě.",
-        "reason_en": "Tax reform adjustments and speculation over the new energy chief require investor caution amidst current political uncertainty."
+        "reason_cs": "Trhy čelí nejistotě kvůli rostoucímu napětí uvnitř Mercosuru a silnému vlivu organizovaného zločinu v Amazonii. Na druhou stranu probíhající obchodní dohody s EU poskytují určitou ekonomickou protiváhu.",
+        "reason_en": "Markets face uncertainty driven by mounting tensions within Mercosur and the deep entrenchment of organized crime in the Amazon. Conversely, advancing trade arrangements with the EU provide some structural economic counterweight."
       },
       {
         "sector_cs": "Argentina (Merval, YPF, MercadoLibre)",
         "sector_en": "Argentina (Merval, YPF, MercadoLibre)",
-        "action": "BUY",
-        "reason_cs": "Navzdory rostoucím protestům univerzitních zaměstnanců se Mileiho podpora stabilizuje nad 40 %, což otevírá prostor pro pokračování tržně orientovaných reforem.",
-        "reason_en": "Despite mounting university staff protests, Milei's approval rating is stabilizing above 40%, creating room for continued market-oriented reforms."
+        "action": "HOLD",
+        "reason_cs": "Prezident Milei posiluje liberální reformy a přebírá předsednictví Mercosuru, což zvyšuje obchodní flexibilitu, ale zároveň prohlubuje diplomatické třenice s Brazílií. Rizika spojená s domácí politickou nestabilitou a korupčními skandály však přetrvávají.",
+        "reason_en": "President Milei is advancing structural reforms and assuming the Mercosur presidency, enhancing trade flexibility while deepening diplomatic friction with Brazil. However, domestic political volatility and ongoing corruption investigations warrant caution."
       },
       {
         "sector_cs": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
         "sector_en": "Mining: Copper & Lithium (Southern Copper, SQM, Freeport)",
-        "action": "SELL",
-        "reason_cs": "chilská ekonomika čelí protivětrům v důsledku nedávného poklesu cen mědi a právních rizik při průzkumech, což negativně doléhá na těžaře.",
-        "reason_en": "The Chilean economy faces headwinds due to recent copper price slumps and legal risks in exploration areas, negatively weighing on miners."
+        "action": "HOLD",
+        "reason_cs": "Pokles cen mědi v posledních týdnech vytváří ekonomické protivětru pro chilské hospodářství a těžařské společnosti. Výhled poptávky po lithiu a mědi v dlouhodobém horizontu zůstává solidní díky globální energetické tranzici.",
+        "reason_en": "Recent pullbacks in copper prices are creating economic headwinds for Chile and regional mining operators. Long-term structural demand for copper and lithium remains underpinned by the global energy transition."
       },
       {
         "sector_cs": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
         "sector_en": "Oil & Energy (Petrobras, Ecopetrol, Chevron)",
         "action": "HOLD",
-        "reason_cs": "Ceny ropy zůstávají relativně stabilní i přes sankce vůči Rusku, avšak regionální politické zásahy do energetiky nutí k obezřetnosti.",
-        "reason_en": "Oil prices remain relatively stable despite Russian sanctions, though regional political interventions in energy dictate caution."
+        "reason_cs": "Globální tlaky na ropné trhy a vnitřní energetické výzvy v Kolumbii způsobené fenoménem El Niño limitují růstový potenciál sektoru. Regionální producenti však těží ze stabilní produkce v Guyaně a Brazílii.",
+        "reason_en": "Global oil market fluctuations and domestic generation challenges in Colombia due to El Niño cap immediate upside potential. Nevertheless, regional producers benefit from robust output in Guyana and offshore Brazil."
       },
       {
         "sector_cs": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
         "sector_en": "Agriculture & Food (JBS, Bunge, Cosan)",
         "action": "HOLD",
-        "reason_cs": "Mercosur odmítá evropskou kritiku hovězího masa a ceny arabiky dosáhly rekordů kvůli kolísavým celním hrozbám USA, což zvyšuje volatilitu sektoru.",
-        "reason_en": "Mercosur rejects European beef criticism and Arabica prices hit records due to shifting US tariff threats, increasing sector volatility."
+        "reason_cs": "Rekordní ceny kávy a úspěch dohod Mercosuru s EU podporují exportéry, avšak evropská kritika brazilského hovězího masa a obchodní spory s USA vytvářejí regulační tlaky. Sektor nadále vyžaduje selektivní přístup.",
+        "reason_en": "Record coffee prices and the advancement of the Mercosur-EU trade pact support exporters, though European restrictions on Brazilian beef and regulatory scrutiny create persistent friction. A selective approach is warranted."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Jižní Americe má na domácí banky a energetiku minimální přímý vliv, pozornost zůstává upřena na globální měnovou politiku Fedu.",
-        "reason_en": "South American developments have minimal direct impact on domestic banks and energy firms, with attention firmly on global Fed monetary policy."
+        "reason_cs": "Dění v Jižní Americe má na české blue-chip tituly pouze minimální a zanedbatelný nepřímý dopad skrze globální makroekonomické trendy a náladu na komoditních trzích. Akcie se nadále řídí primárně domácí monetární politikou a evropským sentimentem.",
+        "reason_en": "South American developments exert negligible and strictly indirect influence on Czech blue chips via global macroeconomic trends and commodity sentiment. These stocks remain driven primarily by domestic monetary policy and European factors."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou pozornost vůči summitu Mercosuru v Montevideo a přetrvávající tlak na ceny komodit v čele s kávou a mědí.",
-    "forecast_en": "Over the coming days, increased focus on the Mercosur summit in Montevideo and persistent pressure on commodity prices, led by coffee and copper, are expected.",
-    "forecast_review_cs": "Předchozí předpověď volatility komodit a politického napětí v Argentině a Venezuele se plně potvrdila.",
-    "forecast_review_en": "The previous forecast regarding commodity volatility and political tensions in Argentina and Venezuela was fully confirmed."
+    "forecast_cs": "V nejbližších dnech se očekává intenzivní sledování vývoje v Mercosuru po napjatém summitu a dopadů návratu venezuelské opozice na domácí stabilitu. Komoditní trhy budou nadále citlivě reagovat na makroekonomická data a geopolitická rizika.",
+    "forecast_en": "Over the coming days, markets will closely monitor fallout from the tense Mercosur summit and the implications of the Venezuelan opposition's return for domestic stability. Commodity markets will remain sensitive to incoming macroeconomic data and geopolitical risk factors.",
+    "forecast_review_cs": "Předchozí předpověď zaměřená na summit Mercosuru v Montevideo a tlak na ceny komodit se plně potvrdila.",
+    "forecast_review_en": "The previous forecast focusing on the Mercosur summit in Montevideo and pressure on commodity prices was fully confirmed."
   },
   "articles": [
     {
-      "title": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
-      "summary": "<p>Letícia Villar, who says she trains in the prison bathroom, is the subject of an international tug of war after drug conviction</p><p>Once the world’s third-best female beach football player, the Brazilian star Letícia Villar is trying to stay in shape as best she can, far from the scorching sun of Brazilian sand – inside a remote, freezing Russian penal colony.</p><p>Convicted of attempting to bring hashish into Russia, Lelê, as the 33-year-old athlete is known, wakes up at 4am to train before her 15-hour work shift at the prison, which starts at 6am. She trains in the bathroom, where she said “the smell isn’t the best” but at least she does not disturb the other prisoners while they sleep.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/football-star-letter-brazilian-president-russian-prison-leticia-villar\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/03/football-star-letter-brazilian-president-russian-prison-leticia-villar",
-      "published": "Thu, 03 Dec 2026 06:00:44 GMT",
+      "title": "Guyana Says Cooking Gas Price Falls Monday",
+      "summary": "<p>President Irfaan Ali says Massy promised to cut cooking gas prices from Monday 7 December 2026. The cause of the rise and the new price are still unknown.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/guyana-says-cooking-gas-price-falls-monday-massy-2026/\">Guyana Says Cooking Gas Price Falls Monday</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/guyana-says-cooking-gas-price-falls-monday-massy-2026/",
+      "published": "Fri, 04 Dec 2026 05:38:04 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Banamex Names Jessica Roldán Chief Economist",
+      "summary": "<p>Banamex named Jessica Roldán Peña, a former central bank and CAF economist, its chief economist from 4 January 2027 as Citigroup sells down its stake.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/banamex-names-jessica-roldan-chief-economist/\">Banamex Names Jessica Roldán Chief Economist</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/banamex-names-jessica-roldan-chief-economist/",
+      "published": "Fri, 04 Dec 2026 05:35:12 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+      "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 05:24:06 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 05:22:45 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+      "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 05:12:21 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Venezuela opposition figure Edmundo González returns from exile - video",
+      "summary": "<p>Footage shows Edmundo González, widely recognised as the winner of Venezuela’s last presidential election, leaving Madrid airport on Thursday bound for Caracas. He told reporters he was returning home ‘with hope to restore the country’s democratic institutions’. González later arrived at an airport outside the Venezuelan capital, where he was greeted by opposition leader <a href=\"https://viewer.gutools.co.uk/world/maria-corina-machado?utm_source=chatgpt.com\">María Corina Machado</a> and a throng of jubilant supporters</p><p></p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela\">Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown</a></p><p></p></li><li><p><a href=\"https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates\">Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates</a></p></li></ul><p></p><p></p> <a href=\"https://www.theguardian.com/world/video/2026/dec/04/venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-video\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/video/2026/dec/04/venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-video",
+      "published": "Fri, 04 Dec 2026 04:36:30 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Lula Said to Pick Brazil’s Next Energy Chief",
-      "summary": "<p>At least eight Brazilian outlets report Lula has picked Rui Costa to run the energy ministry in his next term; the Presidency has not confirmed it.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/lula-said-to-pick-rui-costa-energy-ministry/\">Lula Said to Pick Brazil’s Next Energy Chief</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/lula-said-to-pick-rui-costa-energy-ministry/",
-      "published": "Thu, 03 Dec 2026 05:01:46 +0000",
-      "source": "The Rio Times"
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 04:22:31 GMT",
+      "source": "BBC News"
     },
     {
-      "title": "Brazil Waives Fines on Unclear New Tax Rules",
-      "summary": "<p>Brazil will not penalise honest reporting mistakes on unclear tax reform rules in 2027, the Receita Federal and CGIBS said, though the tax itself stays due.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brazil-no-fines-honest-tax-reform-errors/\">Brazil Waives Fines on Unclear New Tax Rules</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/brazil-no-fines-honest-tax-reform-errors/",
-      "published": "Thu, 03 Dec 2026 05:01:32 +0000",
-      "source": "The Rio Times"
+      "title": "Venezuela opposition figure González Urrutia returns home from exile",
+      "summary": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as the country navigates a political transition following the US overthrow of Nicolás Maduro in January.",
+      "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "published": "Fri, 04 Dec 2026 03:49:54 GMT",
+      "source": "France 24"
     },
     {
-      "title": "Vote Monitors Flag Violence in Ecuador",
-      "summary": "<p>The OAS observation mission says Ecuador's local elections saw killings of candidates and journalists, suspended movements and doubts about campaign fairness.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/vote-monitors-flag-violence-ecuador-election/\">Vote Monitors Flag Violence in Ecuador</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/vote-monitors-flag-violence-ecuador-election/",
-      "published": "Thu, 03 Dec 2026 05:00:06 +0000",
-      "source": "The Rio Times"
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "summary": "<p>The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest</p><p>Edmundo González, the retired ambassador widely recognised as the winner of Venezuela’s last presidential election, has returned from exile more than two years after he left the country to avoid arrest during a brutal government repression campaign.</p><p>González arrived at an airport outside the Venezuelan capital of Caracas on Thursday on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and opposition powerhouse María Corina Machado along with a throng of exuberant supporters.</p> <a href=\"https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "published": "Fri, 04 Dec 2026 03:39:04 GMT",
+      "source": "The Guardian"
     },
     {
-      "title": "Argentine University Staff Set Dec 17 Strike",
-      "summary": "<p>ATULP, the La Plata university staff union, calls a 24-hour strike and march to Congress on 17 December over the 2027 Budget and Law 27.795.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/argentina-university-staff-strike-december-17/\">Argentine University Staff Set Dec 17 Strike</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/argentina-university-staff-strike-december-17/",
-      "published": "Thu, 03 Dec 2026 04:48:16 +0000",
-      "source": "The Rio Times"
+      "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+      "summary": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 03:07:38 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Paraguay begins second round of refund payments after banking scandal",
+      "summary": "Paraguay's Central Bank will launch a second round of refunds on Friday for customers affected by the collapse of Ueno Bank, with up to $40,000 per depositor to be reimbursed. The bank's failure triggered a major financial scandal, leading to the impeachment and detention of former president Santiago Pena.",
+      "link": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
+      "published": "Fri, 04 Dec 2026 02:13:39 GMT",
+      "source": "France 24"
+    },
+    {
+      "title": "Milei takes Mercosur presidency amid tensions over trade strategy",
+      "summary": "<p><img alt=\"Argentina's President Javier Milei.\" src=\"https://fotos.perfil.com/2026/12/04/trim/540/304/argentinas-president-javier-milei-2372215.jpg\" /></p>Argentina set to assume the bloc’s rotating presidency for 2027 at summit; Milei’s trade agreement with the United States raises questions over regional integration, negotiations with third countries and relations with Brazil. <a href=\"https://www.batimes.com.ar/news/economy/milei-takes-mercosur-presidency-amid-tensions-over-trade-strategy.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/economy/milei-takes-mercosur-presidency-amid-tensions-over-trade-strategy.phtml",
+      "published": "Fri, 04 Dec 2026 01:06:05 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "EU aims to become Mercosur's top trading partner after trade deal's strong start",
+      "summary": "<p>\n\t   \t      <img alt=\"Mercosur exports to the EU grew 27% in the first months of the trade deal, EU Trade Commissioner Maroš Šefčovič said in Punta del Este.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112323/100x80/ue-mercosur.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         The European Union aims to become Mercosur's main trading partner after seeing the almost immediate positive impact of the provisional entry into force of the agreement between the two blocs, EU Trade Commissioner Maroš Šefčovič said.</p>",
+      "link": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:06:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Brazil issues ultimatum to Mercosur partners on the eve of a tense presidential summit",
+      "summary": "<p>\n\t   \t      <img alt=\"“Brazil reserves the right to defend its own interests,” said Foreign Minister Mauro Vieira ahead of the Mercosur summit, amid the crisis between Lula and Milei.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112321/100x80/milei-lula.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Brazil warned in Montevideo that it will negotiate trade deals on its own and review the rules on trade within Mercosur if Argentina and Uruguay keep pursuing deals outside the bloc, on the eve of a presidential summit marked by the crisis between Lula and Milei.</p>",
+      "link": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:02:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+      "summary": "<p>\n\t   \t      <img alt=\"“I am the custodian of a mandate that belongs to Venezuelans,” González said, adding that his responsibility now is to help the country move towards democracy.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112317/100x80/edmundo.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Venezuelan opposition leader Edmundo González set off from Madrid on Thursday to return to Venezuela after 27 months in exile in Spain, even though an arrest warrant against him has not been announced as revoked.</p>",
+      "link": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Thu, 03 Dec 2026 23:52:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Milei shares AI video of himself as superhero beating up journalists",
+      "summary": "<p><img alt=\"The video of President Milei beating up journalists while dressed as a super hero.\" src=\"https://fotos.perfil.com/2026/12/03/trim/540/304/the-video-of-president-milei-beating-up-journalists-while-dressed-as-a-super-hero-2372139.jpg\" /></p>President shares AI-generated video in which he is seen striking and beating up journalists, prompting press organisation FOPEA's condemnation.\n <a href=\"https://www.batimes.com.ar/news/argentina/milei-shares-ai-video-of-himself-as-superhero-beating-up-journalists.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/argentina/milei-shares-ai-video-of-himself-as-superhero-beating-up-journalists.phtml",
+      "published": "Thu, 03 Dec 2026 22:52:34 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Colombia tapers electricity supply as El Niño hits power generation",
+      "summary": "<p>Experts say Colombia is at risk of full-blown rationing and power cuts in the coming months.</p>\n<p>The post <a href=\"https://latinamericareports.com/colombia-tapers-electricity-supply-as-el-nino-hits-power-generation/15754/\">Colombia tapers electricity supply as El Niño hits power generation </a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
+      "link": "https://latinamericareports.com/colombia-tapers-electricity-supply-as-el-nino-hits-power-generation/15754/",
+      "published": "Thu, 03 Dec 2026 22:31:50 +0000",
+      "source": "Latin America Reports"
+    },
+    {
+      "title": "AFA referees' chief faces money-laundering probe",
+      "summary": "<p><img alt=\"Argentina’s courts have charged former referee Federico Beligoy\" src=\"https://fotos.perfil.com/2026/12/03/trim/540/304/argentinas-courts-have-charged-former-referee-federico-beligoy-2372110.jpg\" /></p>Probe into alleged fraud, corruption and money-laundering involving officials at the Argentine Football Association (AFA) continues as head of refereeing is formally placed under investigation. <a href=\"https://www.batimes.com.ar/news/sports/afa-referees-chief-faces-money-laundering-probe.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/sports/afa-referees-chief-faces-money-laundering-probe.phtml",
+      "published": "Thu, 03 Dec 2026 22:01:54 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Mercosur yet to agree EU export quotas, says Uruguay minister",
+      "summary": "<p><img alt=\"Uruguay’s Foreign Minister Mario Lubetkin and his Argentine counterpart Pablo Quirno\" src=\"https://fotos.perfil.com/2026/05/13/trim/540/304/uruguays-foreign-minister-mario-lubetkin-and-his-argentine-counterpart-pablo-quirno-2239010.jpg\" /></p>Uruguay’s Foreign Minister Mario Lubetkin says differences remain over how to distribute quotas under the trade deal; Bloc welcomes early results from sweeping trade agreement with the European Union. <a href=\"https://www.batimes.com.ar/news/economy/mercosur-yet-to-agree-eu-export-quotas-says-uruguay-minister.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/economy/mercosur-yet-to-agree-eu-export-quotas-says-uruguay-minister.phtml",
+      "published": "Thu, 03 Dec 2026 21:43:04 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Jamaica bets on AI-powered services over factories, says Industry Minister Aubyn Hill",
+      "summary": "<p>Green Island, Jamaica – Jamaica’s Minister of Industry, Investment and Commerce knows where the country simply can’t win. “We’re never going to compete and beat and meet Colombia or Mexico, and certainly not China and the United States in manufacturing,” Aubyn Hill, who also serves as Senator, said on Wednesday, December 2 at the opening […]</p>\n<p>The post <a href=\"https://latinamericareports.com/jamaica-bets-on-ai-powered-services-over-factories-says-industry-minister-aubyn-hill/15749/\">Jamaica bets on AI-powered services over factories, says Industry Minister Aubyn Hill</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
+      "link": "https://latinamericareports.com/jamaica-bets-on-ai-powered-services-over-factories-says-industry-minister-aubyn-hill/15749/",
+      "published": "Thu, 03 Dec 2026 21:01:36 +0000",
+      "source": "Latin America Reports"
+    },
+    {
+      "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+      "summary": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a lack of transparency and over what Haiti's future might look like once its capital is reclaimed.",
+      "link": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+      "published": "Thu, 03 Dec 2026 18:46:17 GMT",
+      "source": "France 24"
+    },
+    {
+      "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+      "summary": "<p>Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime</p><p>Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s municipalities, a study has revealed.</p><p>The <a href=\"https://forumseguranca.org.br/wp-content/uploads/2026/12/cartografias-da-violencia-na-amazonia-ed05.pdf\">report</a> by the Brazilian Forum on Public Safety (FBSP) found that crime groups had advanced into 423 of the Amazon’s 773 municipalities, up from 178 in 2023.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+      "published": "Thu, 03 Dec 2026 17:27:47 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Wilmer Geovanny Chavarría Barré, alias ‘Pipo’",
+      "summary": "<p><a href=\"https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/\">Wilmer Geovanny Chavarría Barré, alias ‘Pipo’</a></p>\n<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"768\" src=\"https://i0.wp.com/insightcrime.org/wp-content/uploads/2026/12/Perfil-criminal-Pipos.jpeg?fit=1024%2C768&quality=100&ssl=1\" width=\"1024\" /></figure>\n<p>Wilmer Geovanny Chavarría Barré, alias “Pipo,” is the principal leader of the Lobos, one of Ecuador’s most powerful criminal groups. The United States has designated the group a terrorist organization. Its rapid rise made Pipo one of Ecuador’s most wanted criminals.</p>\n<p>The post <a href=\"https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/\">Wilmer Geovanny Chavarría Barré, alias ‘Pipo’</a> appeared first on <a href=\"https://insightcrime.org\">InSight Crime</a>.</p>",
+      "link": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
+      "published": "Thu, 03 Dec 2026 15:17:55 +0000",
+      "source": "InSight Crime"
+    },
+    {
+      "title": "Argentina: Massive fire and explosions at petrochemical plant",
+      "summary": "Flames and smoke billowing from the Pecom petrochemical plant in Comodoro Rivadavia in Argentina's southern Chubut province.",
+      "link": "https://www.france24.com/en/video/20261203-argentina-massive-fire-and-explosions-at-petrochemical-plant",
+      "published": "Thu, 03 Dec 2026 14:56:48 GMT",
+      "source": "France 24"
+    },
+    {
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 12:44:57 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
+      "summary": "<p>As the climate crisis forces more farmers to toil for silver in Cerro Rico’s toxic tunnels, exploitation is thriving in a ‘parallel state’ run by apparently progressive cooperatives </p><p>At an altitude of 4,500 metres in the Bolivian Andes and deep inside a tunnel, a light appears and a rumble builds to a roar. Sergio Escobar Flores hugs the jagged wall as soot-covered men known as trammers grunt and jog past, pushing a trolley heavy with ore towards the pit entrance.</p><p>When the men have passed, Escobar leans against a ghostly eucalyptus beam – the only bulwark against increasingly frequent cave-ins – and stuffs coca leaves into his ruddy cheeks. He has worked inside Cerro Rico, <a href=\"https://www.theguardian.com/world/2014/jan/10/bolivia-cerro-rico-mountain-sink-city-potosi\">known as “the mountain that eats men”</a>, for nearly a decade, but exudes a cheeriness at odds with his surroundings.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
+      "published": "Thu, 03 Dec 2026 12:00:49 GMT",
+      "source": "The Guardian"
     },
     {
       "title": "Mercosur beef producers and meatpackers reject Macron's criticism of Brazilian beef",
@@ -98,88 +245,11 @@
       "source": "MercoPress"
     },
     {
-      "title": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
-      "summary": "<p>\n\t   \t      <img alt=\"Brazil fears that if each Mercosur member negotiates trade deals separately, the bloc could end up with four different external tariffs.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112313/100x80/lula.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Brazil is prepared to negotiate a trade deal with Canada on its own if Argentina and Uruguay keep pursuing agreements outside Mercosur, senior Brazilian presidency sources say, days before the bloc's summit in Montevideo.</p>",
-      "link": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Thu, 03 Dec 2026 04:18:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Trophies just keep coming for the Xeneize",
-      "summary": "<p><img alt=\"Boca Juniors fans cheer ahead of the 2026 Copa Argentina final football match\" src=\"https://fotos.perfil.com/2026/12/03/trim/540/304/boca-juniors-fans-cheer-ahead-of-the-2026-copa-argentina-final-football-match-2371865.jpg\" /></p>After a four-year drought there seems to be no end in sight to the current flood of silverware that threatens to engulf La Bombonera.  <a href=\"https://www.batimes.com.ar/news/sports/trophies-just-keep-coming-for-the-xeneize.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/sports/trophies-just-keep-coming-for-the-xeneize.phtml",
-      "published": "Thu, 03 Dec 2026 04:15:12 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
-      "summary": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 03:31:53 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Italy’s Salvini calls Islam the country’s ‘number one problem’",
-      "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 03:05:08 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Boca Juniors beat Platense to claim third trophy in less than a month",
-      "summary": "<p><img alt=\"Boca, campeón de la Copa Argentina 2026.\" src=\"https://fotos.perfil.com/2026/12/03/trim/540/304/boca-campeon-de-la-copa-argentina-2026-2371849.jpg\" /></p>Xeneize cruise to 3-0 victory in Santiago del Estero as Rodolfo Arruabarrena's side continue remarkable run of title-winning form in Copa Argentina final. <a href=\"https://www.batimes.com.ar/news/sports/boca-juniors-beat-platense-to-claim-third-trophy-in-less-than-a-month.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/sports/boca-juniors-beat-platense-to-claim-third-trophy-in-less-than-a-month.phtml",
-      "published": "Thu, 03 Dec 2026 02:58:28 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
-      "summary": "Haitian forces joined Salvadoran soldiers on Wednesday in an operation to reclaim Carrefour, a strategic area near Port-au-Prince held by gangs for three years. The deployment comes as Prime Minister Alix Didier Fils-Aimé vows to restore government control, while the reopening of the capital’s main public hospital signals further efforts to recover territory.",
-      "link": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
-      "published": "Thu, 03 Dec 2026 02:38:05 GMT",
-      "source": "France 24"
-    },
-    {
-      "title": "Milei’s approval rating tops 40% for first time since February",
-      "summary": "<p><img alt=\"Javier Milei STOCK happy content\" src=\"https://fotos.perfil.com/2026/12/03/trim/540/304/javier-milei-stock-happy-content-2371785.jpg\" /></p>Around 57.2% of Argentines say they disapprove of Milei compared to 40.4% who approve, according to latest LatAm Pulse survey. <a href=\"https://www.batimes.com.ar/news/argentina/mileis-approval-rating-tops-40-for-first-time-since-february.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/mileis-approval-rating-tops-40-for-first-time-since-february.phtml",
-      "published": "Thu, 03 Dec 2026 01:13:25 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Paraguay’s former first lady charged with money laundering",
-      "summary": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 00:36:27 +0000",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "Kast faces fresh economic setback amid Chile copper slump",
       "summary": "<p>Chile’s economy faces fresh headwinds amid falling copper prices in recent weeks. </p>\n<p>The post <a href=\"https://latinamericareports.com/kast-faces-fresh-economic-setback-amid-chile-copper-slump/15745/\">Kast faces fresh economic setback amid Chile copper slump</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
       "link": "https://latinamericareports.com/kast-faces-fresh-economic-setback-amid-chile-copper-slump/15745/",
       "published": "Wed, 02 Dec 2026 21:43:27 +0000",
       "source": "Latin America Reports"
-    },
-    {
-      "title": "Mexico’s Sheinbaum rejects UN Rapporteur’s call to cut Israel ties after Costa Rica detention",
-      "summary": "<p>Mexican President Claudia Sheinbaum rejected UN Special Rapporteur Francesca Albanese’s call to cut ties with Israel, just days after Costa Rica held the rapporteur at its airport for more than 50 hours citing an unexplained international terrorism alert. “Mexico is very clear about who it cuts relations with and who it doesn’t. And the principle […]</p>\n<p>The post <a href=\"https://latinamericareports.com/mexicos-sheinbaum-rejects-un-rapporteurs-call-to-cut-israel-ties-after-costa-rica-detention/15748/\">Mexico’s Sheinbaum rejects UN Rapporteur’s call to cut Israel ties after Costa Rica detention</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
-      "link": "https://latinamericareports.com/mexicos-sheinbaum-rejects-un-rapporteurs-call-to-cut-israel-ties-after-costa-rica-detention/15748/",
-      "published": "Wed, 02 Dec 2026 18:40:48 +0000",
-      "source": "Latin America Reports"
-    },
-    {
-      "title": "Deportation flight with Chileans, Argentines and Brazilians stranded in Bogotá and returned to US",
-      "summary": "<p>\n\t   \t      <img alt=\"According to their families, several of the detainees had work permits or pending asylum applications, and some had spent months in detention centres\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112310/100x80/ice.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         A US Immigration and Customs Enforcement (ICE) deportation flight carrying some 130 migrants, including around 50 Chileans as well as Brazilians, Colombians and Argentines, was stranded for 33 hours in Bogotá because of a technical fault and then returned to the United States, where the Chileans were taken to a detention centre in Louisiana, their relatives said.</p>",
-      "link": "https://en.mercopress.com/2026/12/02/deportation-flight-with-chileans-argentines-and-brazilians-stranded-in-bogota-and-returned-to-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Wed, 02 Dec 2026 17:54:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "‘Corralito’ – the bank freeze that brought down a government",
-      "summary": "<p><img alt=\"Images from the chaos of the 'Corralito,' 25 years ago.\" src=\"https://fotos.perfil.com/2026/12/02/trim/540/304/images-from-the-chaos-of-the-corralito-25-years-ago-2371601.jpg\" /></p>Twenty-five years have passed since the announcement that upended Argentina’s economy. Amid a severe crisis of confidence in the 1:1 exchange rate, the ‘Corralito’ paved the way for an unprecedented social explosion and the deepest economic and social crisis in Argentina’s recent history.\n <a href=\"https://www.batimes.com.ar/news/opinion-and-analysis/corralito-the-measures-that-sparked-a-middle-class-revolt-and-toppled-a-government.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/opinion-and-analysis/corralito-the-measures-that-sparked-a-middle-class-revolt-and-toppled-a-government.phtml",
-      "published": "Wed, 02 Dec 2026 17:43:36 GMT",
-      "source": "Buenos Aires Times"
     },
     {
       "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
@@ -196,81 +266,11 @@
       "source": "BBC News"
     },
     {
-      "title": "Haiti presidential candidate Martine Moïse in 'fight for justice' for her slain husband",
-      "summary": "In an interview with FRANCE 24, Haitian presidential candidate Martine Moïse said she would continue her \"fight for justice\" for her husband, former president Jovenel Moïse, who was assassinated in 2021. She also called for \"all those who participated\" in her husband's murder to be tried and said El Salvador \"has been able to produce results\" against gangs in Haiti.",
-      "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261202-haiti-presidential-candidate-martine-mo%C3%AFse-in-fight-for-justice-for-her-slain-husband",
-      "published": "Wed, 02 Dec 2026 15:16:31 GMT",
-      "source": "France 24"
-    },
-    {
-      "title": "Falklands, UK’s Iceland and local partner Kelper Stores opens branch in Stanley",
-      "summary": "<p>\n\t   \t      <img alt=\"James Wallace from Fortuna, said the company is committed to investing in the community. \" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112307/100x80/1-1-wallace-james.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Iceland Foods is set to open its first store in the Falkland Islands on Thursday, marking a further expansion of the frozen food retailer’s international franchise operations. The standalone store, located on Ross Road East in the capital, Stanley, is being launched in partnership with local retailer Kelper Stores, part of the family-owned Fortuna group.</p>",
-      "link": "https://en.mercopress.com/2026/12/02/falklands-uk-s-iceland-and-local-partner-kelper-stores-opens-branch-in-stanley?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Wed, 02 Dec 2026 12:14:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Trees in the wrong places can leave communities short of water",
-      "summary": "<p>Research from Peru suggests reforestation projects can do more harm than good by displacing native grasslands</p><p>Planting trees in the wrong places can do more harm than good. A study from the Peruvian Andes shows that reforestation projects could result in less water for communities living downstream.</p><p><em>Polylepis</em> forests are some of the world’s highest altitude woodlands, but human actions have decimated them, reducing them to just 10% of their original area in <a href=\"https://www.theguardian.com/world/peru\">Peru</a>.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/environment/2026/dec/02/specieswatch-trees-wrong-communities-water-peru-polylepis",
-      "published": "Wed, 02 Dec 2026 06:00:22 GMT",
-      "source": "The Guardian"
-    },
-    {
       "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
       "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
       "published": "Tue, 01 Dec 2026 19:01:48 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:32:29 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-      "summary": "<p>Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments</p><p>Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decorations so unsightly the mayor was forced to order their removal.</p><p>There was a public outcry last week when São Paulo’s main boulevard, Paulista Avenue, and parts of its historic centre were found to be covered in crudely fashioned festive trimmings that brought little Christmas cheer.</p> <a href=\"https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-      "published": "Tue, 01 Dec 2026 17:18:09 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Venezuela opposition leader Machado unveils plans for future government",
-      "summary": "<p>The programme sets out plans to rebuild the oil and gas industry, create jobs, improve infrastructure and restore state institutions.</p>\n<p>The post <a href=\"https://latinamericareports.com/venezuelan-opposition-leader-machado-unveils-plans-for-future-venezuela-government/15740/\">Venezuela opposition leader Machado unveils plans for future government </a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
-      "link": "https://latinamericareports.com/venezuelan-opposition-leader-machado-unveils-plans-for-future-venezuela-government/15740/",
-      "published": "Tue, 01 Dec 2026 16:19:19 +0000",
-      "source": "Latin America Reports"
-    },
-    {
-      "title": "I fantasised about becoming a different person: the effects of post-traumatic slave syndrome",
-      "summary": "<p>Reparations are key to collective healing from legacies of enslavement, oppression and racism. Plus, this month’s regional spotlight</p><p><strong>• </strong><a href=\"https://www.theguardian.com/global/2023/mar/28/sign-up-cotton-capital-newsletter\"><strong>Don’t get Cotton Capital delivered to your inbox? Sign up here</strong></a></p><p>When I was a girl I was a daydreamer. Often, to my detriment, I would spend hours locked away in a carefully constructed world that at times resembled the small village in St Vincent and the Grenadines where I lived, but was always “better”. Among the many reasons I loved this fantasy place was that I could reinvent my look: lighter skin, a “straight” nose, pink lips and flowing, auburn hair.</p><p>Back then, some part of me believed I could become that person. I was barely 12 when I convinced my mother to put chemical straightener in my hair. As we washed it out, some ran onto my face and left me with minor burns. But my hair was soft, longer and easier to comb. Still, the reflection in the mirror disappointed.</p><p><a href=\"https://www.theguardian.com/news/2026/nov/22/bank-of-england-directors-illegally-profited-enslavement-cuba\">Bank of England directors illegally profited from post-abolition enslavement in Cuba |Chris Osuh</a></p><p><a href=\"https://www.theguardian.com/news/2026/nov/15/entangled-past-how-descendants-of-enslaved-and-enslavers-in-grenada-embarked-on-journey-of-repair\">Entangled Past: how descendants of enslaved and enslavers in Grenada embarked on journey of repair | Natricia Duncan</a></p><p><a href=\"https://www.theguardian.com/news/2026/nov/12/black-camp-meetings-south-carolina-st-paul\">How Black camp meetings grew from hushed gatherings into an enduring spiritual tradition | Melissa Hellmann</a></p><p><a href=\"https://www.theguardian.com/news/2026/nov/11/harvard-skulls-repatriated-brazil\">Two skulls likely belonging to enslaved people returned to Brazil after Harvard used them in eugenics studies | Tiago Rogero</a></p><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/23/uncovering-buried-history-australia-enslaved-south-sea-islanders-ntwnfb\">They will never be forgotten again’: uncovering the buried history of Australia’s enslaved South Sea Islanders | Ima Caldwell</a></p> <a href=\"https://www.theguardian.com/news/2026/nov/30/i-fantasised-about-becoming-a-different-person-exploring-the-effects-of-post-traumatic-slave-syndrome\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/news/2026/nov/30/i-fantasised-about-becoming-a-different-person-exploring-the-effects-of-post-traumatic-slave-syndrome",
-      "published": "Tue, 01 Dec 2026 14:51:23 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Haiti's security forces raid notorious gang stronghold",
-      "summary": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 12:30:16 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Haiti's gangs 'living in fear' as Salvadoran troops step in",
-      "summary": "Deployed to Haiti in late October at the initiative of El Salvador's President Nayib Bukele, Salvadoran troops have been welcomed in Port-au-Prince. Residents interviewed by our editorial team see their arrival as a new source of hope amid the gang violence that has ravaged the country for the past several years. They believe the gangs are facing mounting pressure after having lost control of areas in Port-au-Prince, while homes belonging to gang leaders have also been destroyed.",
-      "link": "https://www.france24.com/en/tv-shows/the-observers/20261201-haiti-gangs-fear-salvadoran-troops",
-      "published": "Tue, 01 Dec 2026 11:18:57 GMT",
-      "source": "France 24"
-    },
-    {
-      "title": "Chile arrests 14 French athletes over geoglyph trespassing",
-      "summary": "Fourteen French long-distance runners have been arrested in Chile for allegedly trespassing at a protected archaeological site, local authorities said. The group, which took part in a race through Chile's Atacama Desert, was arrested Saturday evening after a video showed them atop a hill near the 600-year-old Giant of Tarapaca geoglyph. FRANCE 24's Carys Garland reports.",
-      "link": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
-      "published": "Mon, 30 Nov 2026 19:49:33 GMT",
-      "source": "France 24"
     },
     {
       "title": "Bolivia’s Renewed DEA Ties Unlikely to Curb Drug Trafficking",
@@ -337,15 +337,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-16 14:31",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 68,
-      "incidents": 40,
-      "bovespa": 170641.73,
-      "brl_czk": 3.902
-    },
     {
       "date": "2026-11-17 06:01",
       "threat_level": "HIGH",
@@ -606,6 +597,15 @@
       "incidents": 40,
       "bovespa": 172625.31,
       "brl_czk": 4.008
+    },
+    {
+      "date": "2026-12-04 06:01",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 40,
+      "bovespa": 170703.08,
+      "brl_czk": null
     }
   ],
   "locations": [
@@ -615,13 +615,6 @@
       "lon": -47.8828,
       "name_cs": "Brasília",
       "name_en": "Brasília"
-    },
-    {
-      "key": "Sao Paulo",
-      "lat": -23.5505,
-      "lon": -46.6333,
-      "name_cs": "São Paulo",
-      "name_en": "São Paulo"
     },
     {
       "key": "Buenos Aires",
@@ -687,25 +680,25 @@
       "name_en": "Montevideo"
     },
     {
+      "key": "Georgetown",
+      "lat": 6.8013,
+      "lon": -58.1551,
+      "name_cs": "Georgetown",
+      "name_en": "Georgetown"
+    },
+    {
+      "key": "Amazon",
+      "lat": -3.4653,
+      "lon": -62.2159,
+      "name_cs": "Amazonie",
+      "name_en": "Amazon"
+    },
+    {
       "key": "Atacama",
       "lat": -23.65,
       "lon": -68.2,
       "name_cs": "Poušť Atacama (lithium)",
       "name_en": "Atacama (lithium)"
-    },
-    {
-      "key": "Falklands",
-      "lat": -51.7963,
-      "lon": -59.5236,
-      "name_cs": "Falklandy",
-      "name_en": "Falkland Islands"
-    },
-    {
-      "key": "Cuba",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "name_cs": "Havana",
-      "name_en": "Havana"
     },
     {
       "key": "Washington",
@@ -715,20 +708,11 @@
       "name_en": "Washington, D.C."
     },
     {
-      "key": "Louisiana",
-      "lat": 31,
-      "lon": -92,
-      "name_cs": "Louisiana",
-      "name_en": "Louisiana",
-      "auto": true
-    },
-    {
-      "key": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "name_cs": "Kanada",
-      "name_en": "Canada",
-      "auto": true
+      "key": "Beijing",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "name_cs": "Peking",
+      "name_en": "Beijing"
     },
     {
       "key": "Mexico",
@@ -771,19 +755,27 @@
       "auto": true
     },
     {
-      "key": "Israel",
-      "lat": 31.5,
-      "lon": 34.8,
-      "name_cs": "Izrael",
-      "name_en": "Israel",
+      "key": "Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "name_cs": "Gaza",
+      "name_en": "Gaza",
       "auto": true
     },
     {
-      "key": "Australia",
-      "lat": -25.3,
-      "lon": 133.8,
-      "name_cs": "Austrálie",
-      "name_en": "Australia",
+      "key": "Iran",
+      "lat": 32.4,
+      "lon": 53.7,
+      "name_cs": "Írán",
+      "name_en": "Iran",
+      "auto": true
+    },
+    {
+      "key": "China",
+      "lat": 35.9,
+      "lon": 104.2,
+      "name_cs": "Čína",
+      "name_en": "China",
       "auto": true
     },
     {
@@ -803,11 +795,11 @@
       "auto": true
     },
     {
-      "key": "Italy",
-      "lat": 41.9,
-      "lon": 12.5,
-      "name_cs": "Řím",
-      "name_en": "Italy",
+      "key": "Spain",
+      "lat": 40.4,
+      "lon": -3.7,
+      "name_cs": "Madrid",
+      "name_en": "Spain",
       "auto": true
     },
     {
@@ -828,35 +820,35 @@
     }
   ],
   "location_counts": {
-    "Brasilia": 120,
+    "Brasilia": 121,
     "Sao Paulo": 35,
     "Rio de Janeiro": 26,
-    "Buenos Aires": 118,
-    "Santiago": 96,
-    "Lima": 84,
-    "Bogota": 120,
-    "Caracas": 107,
-    "Quito": 77,
-    "La Paz": 55,
-    "Asuncion": 43,
-    "Washington": 120,
+    "Buenos Aires": 119,
+    "Santiago": 97,
+    "Lima": 85,
+    "Bogota": 121,
+    "Caracas": 108,
+    "Quito": 78,
+    "La Paz": 56,
+    "Asuncion": 44,
+    "Washington": 121,
     "New York": 1,
     "Texas": 1,
     "Colorado": 1,
     "Kanada": 1,
     "Mexiko": 3,
-    "Venezuela": 1,
-    "Brazílie": 7,
-    "Argentina": 6,
+    "Venezuela": 7,
+    "Brazílie": 4,
+    "Argentina": 4,
     "Ukrajina": 1,
-    "Rusko": 2,
+    "Rusko": 1,
     "Pákistán": 1,
-    "Londýn": 2,
-    "Paříž": 5,
-    "Madrid": 2,
-    "Peru": 2,
-    "Bolívie": 1,
-    "Montevideo": 66,
+    "Londýn": 1,
+    "Paříž": 2,
+    "Madrid": 3,
+    "Peru": 1,
+    "Bolívie": 3,
+    "Montevideo": 67,
     "Falklands": 62,
     "Ohio": 1,
     "Michigan": 3,
@@ -864,10 +856,10 @@
     "Georgie (USA)": 1,
     "Maine": 1,
     "Indie": 1,
-    "Atacama": 15,
-    "Beijing": 47,
+    "Atacama": 16,
+    "Beijing": 48,
     "Čína": 1,
-    "Amazon": 74,
+    "Amazon": 75,
     "Medellin": 7,
     "Tchaj-wan": 1,
     "Řím": 1,
@@ -889,7 +881,7 @@
     "Patagonia": 24,
     "Somálsko": 1,
     "Atlanta": 1,
-    "Georgetown": 12,
+    "Georgetown": 13,
     "Kalifornie": 1,
     "Cuba": 35,
     "Egypt": 2,
@@ -918,17 +910,9 @@
     "key": "Brasilia",
     "name_cs": "Brasília",
     "name_en": "Brasília",
-    "count": 120
+    "count": 121
   },
   "archive": [
-    {
-      "date": "2026-11-26 06:01",
-      "threat_level": "HIGH",
-      "security_status_cs": "Region čelí stupňujícím se geopolitickým třenicím v čele s brazilsko-argentinskými diplomatickými roztržkami a hrozbami nových amerických cel. Kolumbie se potýká s vážnými vnitřními bezpečnostními krizemi, včetně pumových útoků a rukojmích v Cartageně, zatímco globální obavy z utahování měnové politiky USA doléhají na latinskoamerické měny.",
-      "security_status_en": "The region is facing escalating geopolitical friction led by Brazil-Argentina diplomatic spats and US tariff threats. Colombia is grappling with severe internal security crises, including car bombings and a hostage standoff in Cartagena, while global fears of US monetary tightening weigh on Latin American currencies.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující diplomatické třenice mezi Brazílií a USA kvůli celům a zvýšenou bezpečnostní ostražitost v Kolumbii po vlně útoků.",
-      "forecast_en": "Over the coming days, continued diplomatic friction between Brazil and the US over tariffs and heightened security vigilance in Colombia following a wave of attacks are expected."
-    },
     {
       "date": "2026-11-26 16:08",
       "threat_level": "HIGH",
@@ -1032,14 +1016,22 @@
       "security_status_en": "The regional security situation remains tense due to ongoing organized crime-related violence in Ecuador and joint international security operations in Haiti involving Salvadoran forces. Economic developments are impacted by falling copper prices in Chile, trade tensions over meat and coffee, and political instability in Argentina.",
       "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou pozornost vůči summitu Mercosuru v Montevideo a přetrvávající tlak na ceny komodit v čele s kávou a mědí.",
       "forecast_en": "Over the coming days, increased focus on the Mercosur summit in Montevideo and persistent pressure on commodity prices, led by coffee and copper, are expected."
+    },
+    {
+      "date": "2026-12-04 06:01",
+      "threat_level": "HIGH",
+      "security_status_cs": "Jižní čelí rostoucímu napětí spojenému se summitem Mercosuru, kde se projevují ostré spory ohledně obchodní politiky mezi Brazílií a Argentinou pod vedením Javiere Mileie. Bezpečnostní situaci v regionu nadále komplikuje expanze zločineckých struktur v brazilské Amazonii a pokračující politická krize ve Venezuele po návratu opozičního lídra Edmunda Gonzáleze. V energetickém sektoru navíc přetrvávají obavy z výpadků elektřiny v Kolumbii kvůli fenoménu El Niño.",
+      "security_status_en": "South America faces mounting tension surrounding the Mercosur summit, marked by sharp trade policy disputes between Brazil and Argentina under Javier Milei. The regional security environment continues to be strained by the expansion of criminal syndicates in the Brazilian Amazon and the ongoing political crisis in Venezuela following the return of opposition leader Edmundo González. Meanwhile, the energy sector remains vulnerable due to electricity rationing risks in Colombia driven by the El Niño phenomenon.",
+      "forecast_cs": "V nejbližších dnech se očekává intenzivní sledování vývoje v Mercosuru po napjatém summitu a dopadů návratu venezuelské opozice na domácí stabilitu. Komoditní trhy budou nadále citlivě reagovat na makroekonomická data a geopolitická rizika.",
+      "forecast_en": "Over the coming days, markets will closely monitor fallout from the tense Mercosur summit and the implications of the Venezuelan opposition's return for domestic stability. Commodity markets will remain sensitive to incoming macroeconomic data and geopolitical risk factors."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× HIGH, 2× MEDIUM.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 5× HIGH, 2× MEDIUM.",
   "market_data": {
     "bovespa": {
-      "value": 172625.31,
-      "date": "2026-12-02",
+      "value": 170703.08,
+      "date": "2026-12-03",
       "cached": false
     },
     "merval": {
@@ -1048,13 +1040,10 @@
       "cached": false
     },
     "usdbrl": {
-      "value": 5.5895,
-      "date": "2026-12-03",
+      "value": 5.6601,
+      "date": "2026-12-04",
       "cached": false
     }
   },
-  "brl_czk": {
-    "value": 4.008,
-    "date": "2026-12-02"
-  }
+  "brl_czk": null
 }
