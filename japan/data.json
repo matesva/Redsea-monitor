@@ -1,79 +1,89 @@
 {
-  "last_updated": "2026-12-06T14:58:40Z",
+  "last_updated": "2026-12-07T06:00:53Z",
   "assessment": {
-    "threat_level": "STABLE",
+    "threat_level": "MEDIUM",
     "sentiment_score": 42,
-    "security_status_cs": "Japonská premiérka Takaichi čelí politickému tlaku ohledně výdajů na obranu a financování kampaně, zatímco domácí spotřebu zatěžuje prudký nárůst cen potravin. Japonský jen na druhou stranu těží z globálního útěku k bezpečnějším aktivům po výkyvech na amerických trzích vyvolaných čínským sektorem umělé inteligence.",
-    "security_status_en": "Japanese Prime Minister Takaichi faces political pressure regarding defense spending and campaign funding, while domestic consumption is strained by a sharp surge in food prices. Conversely, the Japanese yen is benefiting from a global flight to safe-haven assets following volatility in U.S. markets triggered by China's AI sector developments.",
+    "security_status_cs": "Japonsko čelí rostoucímu geopolitickému napětí kvůli aktivitám ruských zpravodajských služeb, což vede k posilování kontroly a bezpečnostních opatření. Trhy mezitím reagují na globální technologické výkyvy vyvolané novými modely umělé inteligence, což posiluje pozici japonského jenu jako bezpečného přístavu. Domácí ekonomika profituje z výrazného růstu příjmů v sektoru obranného průmyslu podpořeného vládními výdaji.",
+    "security_status_en": "Japan is facing rising geopolitical tensions due to Russian intelligence activities, prompting a tightening of security measures. Meanwhile, markets are reacting to global technology shifts triggered by new AI models, strengthening the Japanese yen's safe-haven appeal. The domestic economy is benefiting from strong revenue growth in the defense sector supported by increased government spending.",
     "recommendations": [
       {
         "sector_cs": "Široký japonský akciový trh (Nikkei 225 ETF)",
         "sector_en": "Broad Japanese Equities (Nikkei 225 ETFs)",
         "action": "HOLD",
-        "reason_cs": "Trh je podpořen silnějším jenem jako bezpečným přístavem, ale protivětrem zůstává rostoucí inflace potravin a fiskální nejistota.",
-        "reason_en": "The market is supported by a stronger safe-haven yen, but rising food inflation and fiscal uncertainty remain headwinds."
+        "action_cs": "DRŽET",
+        "action_en": "HOLD",
+        "reason_cs": "Trh je pod vlivem globálních technologických výkyvů a posilujícího jenu, což vyvažuje domácí růst v obranném sektoru.",
+        "reason_en": "The market is influenced by global tech fluctuations and a strengthening yen, balancing out domestic growth in the defense sector."
       },
       {
         "sector_cs": "Automobilový průmysl (Toyota, Honda)",
         "sector_en": "Automotive Industry (Toyota, Honda)",
         "action": "HOLD",
-        "reason_cs": "Posilující yen snižuje konkurenceschopnost exportérů, což kompenzuje stabilní poptávku v zahraničí.",
-        "reason_en": "The strengthening yen reduces the competitiveness of exporters, offsetting stable overseas demand."
+        "action_cs": "DRŽET",
+        "action_en": "HOLD",
+        "reason_cs": "Posilování jenu jako bezpečného přístavu může mírně snižovat exportní marže, fundamentální poptávka však zůstává stabilní.",
+        "reason_en": "The strengthening of the yen as a safe haven may slightly compress export margins, but fundamental demand remains stable."
       },
       {
         "sector_cs": "Technologie (Sony, SoftBank)",
         "sector_en": "Technology (Sony, SoftBank)",
-        "action": "HOLD",
-        "reason_cs": "Globální technologická nervozita po propadech v USA negativně dopadá na ocenění japonských technologických titulů.",
-        "reason_en": "Global tech jitters following U.S. declines are negatively impacting the valuations of Japanese tech equities."
+        "action": "SELL",
+        "action_cs": "PRODAT",
+        "action_en": "SELL",
+        "reason_cs": "Globální obavy z nových modelů umělé inteligence a širší výprodej technologických aktiv negativně dopadají na ocenění v sektoru.",
+        "reason_en": "Global concerns over new AI models and broader tech asset sell-offs are negatively impacting sector valuations."
       },
       {
         "sector_cs": "Průmyslová robotika (Fanuc, Mitsubishi Electric)",
         "sector_en": "Industrial Robotics (Fanuc, Mitsubishi Electric)",
         "action": "BUY",
-        "reason_cs": "Cílená vládní podpora turismu a regionálního rozvoje spolu s dlouhodobou poptávkou po automatizaci drží tento sektor v atraktivní pozici.",
-        "reason_en": "Targeted government support for tourism and regional development, alongside long-term automation demand, keeps this sector attractive."
+        "action_cs": "KOUPIT",
+        "action_en": "BUY",
+        "reason_cs": "Sektor těží z dlouhodobé automatizace a rostoucích investic do průmyslové kapacity, podpořených i expanzí v souvisejících průmyslových odvětvích.",
+        "reason_en": "The sector benefits from long-term automation trends and growing industrial capacity investments, further supported by expansion in related industries."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Japonsku má na české blue-chips pouze zanedbatelný a nepřímý vliv skrze globální náladu na trzích.",
-        "reason_en": "Japanese developments have only a negligible and indirect impact on Czech blue-chips via global market sentiment."
+        "action_cs": "DRŽET",
+        "action_en": "HOLD",
+        "reason_cs": "Dění v Japonsku má na české tituly jen minimální nepřímý vliv, pozornost trhu se soustředí na evropské makroekonomické ukazatele.",
+        "reason_en": "Japanese developments have minimal indirect impact on Czech equities, with market attention remaining focused on European macroeconomic indicators."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat zaměření na domácí inflační tlaky a reakci Bank of Japan na pohyb jenu. Politická debata o obranném rozpočtu bude nadále testovat stabilitu vlády.",
-    "forecast_en": "In the coming days, attention is expected to focus on domestic inflationary pressures and the Bank of Japan's reaction to currency movements. Political debate over the defense budget will continue to test government stability.",
-    "forecast_review_cs": "Předchozí předpověď o citlivosti na globální měnové pohyby se částečně potvrdila, neboť jen posílil díky globálním tržním výkyvům.",
-    "forecast_review_en": "The previous forecast regarding sensitivity to global currency shifts was partially confirmed as the yen strengthened due to global market volatility."
+    "forecast_cs": "V nejbližších dnech lze očekávat pokračující pozornost věnovanou měnovému kurzu jenu a reakcím na globální technologické trendy. Politická debata o bezpečnostních opatřeních a financování obrany zůstane klíčovým domácím tématem.",
+    "forecast_en": "In the coming days, continued attention is expected on the yen's exchange rate and reactions to global technology trends. Political debates regarding security measures and defense funding will remain a key domestic focus.",
+    "forecast_review_cs": "Předchozí předpověď se částečně potvrdila, neboť pozornost se skutečně stočila k pohybu jenu a politickým debatám o obranném rozpočtu.",
+    "forecast_review_en": "The previous forecast was partially confirmed, as attention indeed turned to yen movements and political debates regarding the defense budget."
   },
   "articles": [
     {
-      "title": "Takaichi defends makeup expenses in political funds report",
-      "summary": "Prime Minister Takaichi hired styling professionals to soften her perceived \"stern\" appearance and boost her appeal among female voters.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
-      "published": "Sun, 06 Dec 2026 20:39:00 +0900",
+      "title": "Japan defense firms’ revenues saw biggest growth spurt in 2025",
+      "summary": "Weapons manufacturers saw a 23% revenue increase as the Japanese government considers a fresh defense-spending hike.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-arms-industry-revenues/",
+      "published": "Mon, 07 Dec 2026 14:19:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "Divide over defense spending hike puts Takaichi in bind",
-      "summary": "The prime minister is facing a challenge of boosting the budget while adhering to calls for maintaining fiscal sustainability.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/japan-takaichi-defense-spending/",
-      "published": "Sun, 06 Dec 2026 16:42:00 +0900",
+      "title": "Hiroshima’s ex-mayor recounts fight to get Atomic Bomb Dome on World Heritage list",
+      "summary": "The site had been considered as nothing more than concrete rubble at the time, said Takashi Hiraoka, who was Hiroshima mayor between 1991 and 1999.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/society/a-bomb-dome-former-hiroshima-mayor/",
+      "published": "Mon, 07 Dec 2026 13:29:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "LDP official brushes off food price hikes before tax cut",
-      "summary": "A total of 4,144 food and beverage products are slated to see price increases between January and April — four times more than a year earlier.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/06/economy/food-price-hikes-tax-cut/",
-      "published": "Sun, 06 Dec 2026 14:35:00 +0900",
+      "title": "Hiroshima’s ‘olive island’ striving to raise profile 15 years on",
+      "summary": "Etajima has faced challenges such as an aging farming population and the need for more consistent yields.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-island-olive-production/",
+      "published": "Mon, 07 Dec 2026 12:56:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "Japan to use duty-free sales data for rural tourism",
-      "summary": "The tourism agency plans to analyze foreign visitors' purchase records share the results with local governments and other entities, starting as early as next spring.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/06/japan/duty-free-sales-data/",
-      "published": "Sun, 06 Dec 2026 14:15:00 +0900",
+      "title": "Japan says it will ramp up intelligence after Russian spy report",
+      "summary": "The comments come after it reports that a Russian spy suspected of procuring missile parts from Japan had returned to Tokyo.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/japan-intelligence-russia-spy-report/",
+      "published": "Mon, 07 Dec 2026 12:53:00 +0900",
       "source": "Japan Times"
     },
     {
@@ -85,15 +95,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-19 15:13",
-      "threat_level": "MEDIUM",
-      "value": 2,
-      "sentiment_score": 45,
-      "incidents": 5,
-      "nikkei": 59444.21,
-      "usd_czk": 22.223
-    },
     {
       "date": "2026-11-20 06:01",
       "threat_level": "MEDIUM",
@@ -354,6 +355,15 @@
       "incidents": 5,
       "nikkei": 59944.73,
       "usd_czk": 22.589
+    },
+    {
+      "date": "2026-12-07 06:00",
+      "threat_level": "MEDIUM",
+      "value": 2,
+      "sentiment_score": 42,
+      "incidents": 5,
+      "nikkei": 59634.62,
+      "usd_czk": 22.589
     }
   ],
   "locations": [
@@ -365,6 +375,21 @@
       "name_en": "Tokyo"
     },
     {
+      "key": "Hiroshima",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "name_cs": "Hirošima",
+      "name_en": "Hiroshima"
+    },
+    {
+      "key": "Russia",
+      "lat": 55.75,
+      "lon": 37.62,
+      "name_cs": "Rusko",
+      "name_en": "Russia",
+      "auto": true
+    },
+    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
@@ -374,7 +399,7 @@
     }
   ],
   "location_counts": {
-    "Tokyo": 144,
+    "Tokyo": 145,
     "Okinawa": 41,
     "Nagoya": 15,
     "Hokkaido": 16,
@@ -392,13 +417,13 @@
     "Washington, D.C.": 1,
     "Řím": 1,
     "Londýn": 1,
-    "Rusko": 2,
+    "Rusko": 1,
     "Egypt": 1,
     "Turecko": 1,
     "New York": 1,
     "Peru": 1,
     "Fukuoka": 5,
-    "Hiroshima": 3,
+    "Hiroshima": 4,
     "Ukrajina": 1,
     "Madrid": 1,
     "Sendai": 4,
@@ -415,17 +440,9 @@
     "key": "Tokyo",
     "name_cs": "Tokio",
     "name_en": "Tokyo",
-    "count": 144
+    "count": 145
   },
   "archive": [
-    {
-      "date": "2026-11-29 06:00",
-      "threat_level": "STABLE",
-      "security_status_cs": "Japonský jen posílil díky zvýšené poptávce po bezpečných aktivech po globálním otřesu v technologickém sektoru, který vyvolal nový model AI od DeepSeek. Domácí ekonomika nadále láká investice do pokročilých technologií, což potvrzuje rozšiřování produkce vysoce přesných senzorů společností TDK. Občané v Tokiu a Kjótu sice projevují obavy z digitalizace a místních vládních pobídek, celková bezpečnostní a politická situace v zemi však zůstává stabilní.",
-      "security_status_en": "The Japanese yen strengthened on safe-haven demand following a global technology sector shake-up triggered by DeepSeek's new AI model. The domestic economy continues to attract investment in advanced technologies, as demonstrated by TDK's expansion of high-precision sensor manufacturing. Although residents in Tokyo and Kyoto have raised concerns regarding digitalization and local government incentives, the country's overall security and political environment remains stable.",
-      "forecast_cs": "Japonský jen si pravděpodobně udrží své nedávné zisky, dokud přetrvává globální opatrnost v technologickém sektoru. Domácí průmysl se bude nadále soustředit na investice do robotiky a moderních senzorů.",
-      "forecast_en": "The Japanese yen is likely to maintain its recent gains as long as global caution persists in the technology sector. Domestic industry will continue to focus on investments in robotics and advanced sensors."
-    },
     {
       "date": "2026-11-29 14:51",
       "threat_level": "STABLE",
@@ -529,20 +546,28 @@
       "security_status_en": "Japanese Prime Minister Takaichi faces political pressure regarding defense spending and campaign funding, while domestic consumption is strained by a sharp surge in food prices. Conversely, the Japanese yen is benefiting from a global flight to safe-haven assets following volatility in U.S. markets triggered by China's AI sector developments.",
       "forecast_cs": "V nejbližších dnech lze očekávat zaměření na domácí inflační tlaky a reakci Bank of Japan na pohyb jenu. Politická debata o obranném rozpočtu bude nadále testovat stabilitu vlády.",
       "forecast_en": "In the coming days, attention is expected to focus on domestic inflationary pressures and the Bank of Japan's reaction to currency movements. Political debate over the defense budget will continue to test government stability."
+    },
+    {
+      "date": "2026-12-07 06:00",
+      "threat_level": "MEDIUM",
+      "security_status_cs": "Japonsko čelí rostoucímu geopolitickému napětí kvůli aktivitám ruských zpravodajských služeb, což vede k posilování kontroly a bezpečnostních opatření. Trhy mezitím reagují na globální technologické výkyvy vyvolané novými modely umělé inteligence, což posiluje pozici japonského jenu jako bezpečného přístavu. Domácí ekonomika profituje z výrazného růstu příjmů v sektoru obranného průmyslu podpořeného vládními výdaji.",
+      "security_status_en": "Japan is facing rising geopolitical tensions due to Russian intelligence activities, prompting a tightening of security measures. Meanwhile, markets are reacting to global technology shifts triggered by new AI models, strengthening the Japanese yen's safe-haven appeal. The domestic economy is benefiting from strong revenue growth in the defense sector supported by increased government spending.",
+      "forecast_cs": "V nejbližších dnech lze očekávat pokračující pozornost věnovanou měnovému kurzu jenu a reakcím na globální technologické trendy. Politická debata o bezpečnostních opatřeních a financování obrany zůstane klíčovým domácím tématem.",
+      "forecast_en": "In the coming days, continued attention is expected on the yen's exchange rate and reactions to global technology trends. Political debates regarding security measures and defense funding will remain a key domestic focus."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× MEDIUM, 3× STABLE.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 4× MEDIUM, 3× STABLE.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× MEDIUM, 2× STABLE.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 5× MEDIUM, 2× STABLE.",
   "market_data": {
     "nikkei": {
-      "value": 59944.73,
-      "date": "2026-12-04",
+      "value": 59634.62,
+      "date": "2026-12-07",
       "cached": false
     },
     "topix": null,
     "usdjpy": {
-      "value": 160.71,
-      "date": "2026-12-04",
+      "value": 160.81,
+      "date": "2026-12-07",
       "cached": false
     }
   },
