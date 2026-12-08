@@ -1,80 +1,248 @@
 {
-  "last_updated": "2026-12-07T18:00:27Z",
+  "last_updated": "2026-12-08T05:59:48Z",
   "assessment": {
     "threat_level": "CRITICAL",
     "sentiment_score": 88,
-    "security_status_cs": "Bezpečnostní situace v regionu prudce eskaluje po útocích Houthiů na klíčovou infrastrukturu v Saúdské Arábii a na plavidla v Rudém moři a Perském zálivu. Současně dochází k incidentům v Hormuzském průlivu a silnému napětí v souvislosti s politickým vývojem v Izraeli a Íránu.",
-    "security_status_en": "The security situation in the region is escalating sharply following Houthi attacks on critical infrastructure in Saudi Arabia and vessels in the Red Sea and the Persian Gulf. Simultaneously, incidents in the Strait of Hormuz and acute tensions surrounding political developments in Israel and Iran are compounding risks.",
+    "security_status_cs": "Bezpečnostní situace v oblasti Rudého moře a Perského zálivu zůstává extrémně napjatá kvůli opakovaným útokům Houthiů na ropné tankery a strategickou infrastrukturu včetně úderů v Saúdské Arábii. Současné incidenty, jako jsou útoky v Hormuzském průlivu a přetrvávající geopolitické třenice s Íránem, nadále vážně ohrožují globální námořní logistiku a dodávky energií.",
+    "security_status_en": "The security situation in the Red Sea and Persian Gulf remains extremely tense due to repeated Houthi attacks on oil tankers and strategic infrastructure, including strikes within Saudi Arabia. Current incidents, such as attacks in the Strait of Hormuz and persistent geopolitical friction with Iran, continue to severely threaten global maritime logistics and energy supplies.",
     "recommendations": [
       {
         "sector_cs": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
         "sector_en": "Maritime Shipping (e.g. Maersk, Hapag-Lloyd, ZIM)",
-        "action": "BUY",
-        "reason_cs": "Přetrvávající útoky Houthiů a incidenty v Hormuzském průlivu nutí dopravce k dlouhým objíždčkám, což drží spoty na frekventovaných trasách vysoko.",
-        "reason_en": "Persistent Houthi attacks and incidents in the Strait of Hormuz force carriers to maintain long detours, keeping spot rates elevated."
+        "action": "HOLD",
+        "reason_cs": "Přetrvávající útoky v oblasti Hormuzského průlivu a Rudého moře udržují vysoké sazebníky za přepravu, ale zároveň zvyšují provozní rizika a náklady na bezpečnost.",
+        "reason_en": "Ongoing attacks in the Strait of Hormuz and the Red Sea keep freight rates high, but simultaneously increase operational risks and security costs."
       },
       {
         "sector_cs": "Obranný průmysl (např. RTX, Lockheed Martin, BAE Systems)",
         "sector_en": "Defense Industry (e.g. RTX, Lockheed Martin, BAE Systems)",
         "action": "BUY",
-        "reason_cs": "Eskalace konfliktů na Blízkém východě a přímé útoky na strategická zařízení zvyšují poptávku po pokročilých systémech protiraketové obrany a vojenské technice.",
-        "reason_en": "Escalating Middle East conflicts and direct attacks on strategic facilities drive strong demand for advanced missile defense systems and military hardware."
+        "reason_cs": "Eskalace konfliktů na Blízkém východě a poptávka po protivzdušné obraně a námořním hlídkovém vybavení zajišťují silnou poptávku po vojenských technologiích.",
+        "reason_en": "Escalating conflicts in the Middle East and demand for air defense and maritime patrol equipment ensure strong demand for military technologies."
       },
       {
         "sector_cs": "Ropa a Plyn (např. Shell, BP, Chevron)",
         "sector_en": "Oil & Gas (e.g. Shell, BP, Chevron)",
         "action": "BUY",
-        "reason_cs": "Bezpečnostní hrozby v klíčových tranzitních uzlech ropy včetně Hormuzského průlivu a útoky na saúdskou infrastrukturu zvyšují geopolitickou rizikovou přirážku.",
-        "reason_en": "Security threats in key oil transit chokepoints including the Strait of Hormuz and attacks on Saudi infrastructure increase the geopolitical risk premium."
+        "reason_cs": "Útoky na tankery v Hormuzském průlivu a dlouhodobý výpadek dodávek LNG posilují ceny energií a nahrávají ziskovosti těžařů.",
+        "reason_en": "Tanker attacks in the Strait of Hormuz and long-term LNG supply disruptions support energy prices and boost producers' profitability."
       },
       {
         "sector_cs": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
         "sector_en": "European Consumer & Automotive (e.g. Volvo, BMW)",
         "action": "SELL",
-        "reason_cs": "Problémy v námořní logistice a rostoucí náklady na energie a paliva přímo doléhají na marže a dodavatelské řetězce evropského průmyslu.",
-        "reason_en": "Disrupted maritime logistics and rising energy and fuel costs directly pressure European industrial margins and supply chains."
+        "reason_cs": "Delší trasy plavby a rostoucí náklady na energie a přepravu tlačí na marže evropských výrobců a spotřebitelský sektor.",
+        "reason_en": "Longer shipping routes and rising energy and transport costs pressure the margins of European manufacturers and the consumer sector."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly reagují primárně na lokální makroekonomická data a dividendové výhledy, přičemž globální geopolitický šum je zasahuje jen nepřímo.",
-        "reason_en": "Domestic equities are primarily driven by local macroeconomic data and dividend outlooks, with global geopolitical noise impacting them only indirectly."
+        "reason_cs": "Domácí tituly těží ze stabilní dividendové politiky, avšak globální makroekonomická nejistota tlumí větší růstový potenciál.",
+        "reason_en": "Domestic stocks benefit from stable dividend policies, but global macroeconomic uncertainty dampens higher growth potential."
       },
       {
         "sector_cs": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "sector_en": "European blue-chips (e.g. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "action": "HOLD",
-        "reason_cs": "Smíšený dopad: energetické a zbrojní firmy těží z nestability, zatímco zbytek trhu čelí makroekonomickým nejistotám a rostoucím nákladům.",
-        "reason_en": "Mixed impact: energy and defense firms benefit from instability, while the broader market faces macroeconomic uncertainties and rising costs."
+        "reason_cs": "Smíšený vývoj na trzích a energetická krize vytvářejí tlak na vybrané sektory, zatímco obranní giganti a energetické firmy poskytují protiváhu.",
+        "reason_en": "Mixed market developments and the energy crisis pressure selected sectors, while defense giants and energy firms provide a counterbalance."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající vysokou volatilitu na energetických trzích a nutnost maximální ostražitosti námořní dopravy v reakci na hrozby v Rudém moři a Perském zálivu.",
-    "forecast_en": "High volatility in energy markets and the need for maximum vigilance in maritime transport are expected over the coming days in response to threats in the Red Sea and the Persian Gulf.",
-    "forecast_review_cs": "Předchozí předpověď se plně potvrdila, neboť aktuální zprávy o útocích na saúdskou infrastrukturu a tankery v Hormuzském průlivu udržují vysokou ostražitost a volatilitu.",
-    "forecast_review_en": "The previous forecast was fully confirmed as today's news regarding attacks on Saudi infrastructure and tankers in the Strait of Hormuz maintains high vigilance and volatility."
+    "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající vysokou volatilitu na energetických trzích a zvýšená bezpečnostní opatření v námořní dopravě kvůli pokračujícím útokům v oblasti Perského zálivu.",
+    "forecast_en": "High volatility in energy markets and increased security measures in maritime transport are expected over the coming days due to ongoing attacks in the Persian Gulf region.",
+    "forecast_review_cs": "Předchozí předpověď o nutnosti maximální ostražitosti a vysoké volatilitě byla plně potvrzena dnešními zprávami o útocích na tankery a infrastrukturu.",
+    "forecast_review_en": "The previous forecast regarding the need for maximum vigilance and high volatility was fully confirmed by today's news reports on tanker and infrastructure attacks."
   },
   "articles": [
     {
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
-      "summary": "<p>Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change\">Israel’s Eisenkot announces he can form government and oust Netanyahu</a></p></li></ul><p>Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building.</p><p>“Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil Baghaei said.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "published": "Mon, 07 Dec 2026 17:50:13 GMT",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "summary": "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.</p><p>It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "published": "Tue, 08 Dec 2026 05:00:51 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live",
-      "summary": "<p>Justices hear case on whether parents have ability to sue a state when trans youth run away from home, enter state-run shelters and seek gender-affirming care treatment</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970.</p><p>Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward <strong>legal and illegal immigration. The Brookings <a href=\"https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/\">study</a> found a potential drop of 340,000 to 890,000 people this year</strong>, and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates\">Continue reading...</a>",
+      "title": "CENTCOM tasked with defining victory against Iran as US strategy faces mounting criticism - report",
+      "summary": "<img align=\"right\" alt=\"US CENTCOM Commander Admiral Brad Cooper testifies before the Senate Armed Services Committee on \"The Posture of the US Central Command and US Africa Command in Review\" on Capitol Hill in Washington, DC, US, May 14, 2026.  (photo credit: KEVIN LAMARQUE/REUTERS)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3263,w_4366/749739\" title=\"US CENTCOM Commander Admiral Brad Cooper testifies before the Senate Armed Services Committee on \"The Posture of the US Central Command and US Africa Command in Review\" on Capitol Hill in Washington, DC, US, May 14, 2026.  (photo credit: KEVIN LAMARQUE/REUTERS)\" /><br />US officials described a \"glaring lack of strategy\" in the war with Iran, as some administration officials continue to insist on the effectiveness of the economic pressure campaign, CNN reported.<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-917461",
+      "published": "Tue, 08 Dec 2026 04:14:38 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+      "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970.</p><p>Researchers at the Brookings Institution and the American Enterprise Institute attributed the decline largely to Donald Trump’s policies toward <strong>legal and illegal immigration. The Brookings <a href=\"https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/\">study</a> found a potential drop of 340,000 to 890,000 people this year</strong>, and a further 700,000 in 2027 and 2028. The current population of the US is around 342 million.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates\">Continue reading...</a>",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-      "published": "Mon, 07 Dec 2026 17:40:22 GMT",
+      "published": "Tue, 08 Dec 2026 03:03:06 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
-      "summary": "Russia has banned disclosure of its electricity demand, its power-system operations, the location and characteristics of its power plants and grids, and the sector's investment projects and development plans, under a government resolution published last week, Reuters reported on Monday. The resolution cites the security of Russia's power facilities. Most of the restrictions apply retroactively from September 1. Moscow now restricts data on its oil and power sectors, both of which Ukraine is attacking. On September 28, Putin signed a decree barring…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
-      "published": "Mon, 07 Dec 2026 11:30:00 -0600",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "<p>Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper</p><p>Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.</p><p>Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Arabia did not immediately comment.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published": "Tue, 08 Dec 2026 02:59:17 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
+      "summary": "<img align=\"right\" alt=\"US President Donald Trump speaks to the media as he arrives at the White House in Washington, DC US, November 29, 2026.  (photo credit: REUTERS/Anna Rose Layden)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4335,w_6500/749732\" title=\"US President Donald Trump speaks to the media as he arrives at the White House in Washington, DC US, November 29, 2026.  (photo credit: REUTERS/Anna Rose Layden)\" /><br />Speaking ahead of the Kennedy Center Honors, Trump said a government shutdown would affect Ukraine more than US operations involving Iran<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-917456",
+      "published": "Tue, 08 Dec 2026 02:16:32 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "published": "Tue, 08 Dec 2026 02:14:29 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
+      "summary": "Libya's oil and Russia's foothold in eastern Libya are both at stake as Khalifa Haftar balances his Russian arms supplier against his new Turkish partner. On December 7, an African Union official said the Türkiye-Africa summit in Tripoli had been postponed until further notice, and no reason was given. Erdogan had been due to attend on December 8 and 9, on his first visit to Libya since 2011, and was expected to meet officials from both rival governments. Turkey needs both of those governments to hold on to what it has won in Libya. TPAO,…",
+      "link": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
+      "published": "Mon, 07 Dec 2026 19:00:00 -0600",
       "source": "OilPrice"
+    },
+    {
+      "title": "US removes eight Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "summary": "<img align=\"right\" alt=\"Signage is seen at the United States Department of the Treasury headquarters in Washington, DC, US, August 29, 2020. (photo credit: Andrew Kelly/Reuters)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/749730\" title=\"Signage is seen at the United States Department of the Treasury headquarters in Washington, DC, US, August 29, 2020. (photo credit: Andrew Kelly/Reuters)\" /><br />The US Treasury has been clearing sanctions lists of vessels believed to no longer be operating as the Trump administration considers doing the same with Russian and Venezuelan shadow fleets. <br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-917454",
+      "published": "Tue, 08 Dec 2026 00:46:53 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Kuwait now rated as a 'closed' country in latest civic rights rankings",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/kuwait-now-rated-closed-country-latest-civic-rights\" rel=\"bookmark\">\n<span class=\"field field-title\">Kuwait now rated as a 'closed' country in latest civic rights rankings</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/mee-staff\" lang=\"lang\" title=\"View user profile.\">MEE staff</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-07T17:19:12+00:00\" title=\"7 December 2026 17:19 GMT\">Mon, 12/07/2026 - 17:19</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">The US, meanwhile, remains 'obstructed' under Donald Trump's administration for the second year in a row</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"788\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"alt\" height=\"788\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/U.S.%20Secretary%20of%20State%20Marco%20Rubio%20walks%20with%20Kuwait%27s%20Crown%20Prince%20Sheikh%20Sabah%20Khaled%20al-Hamad%20al-Sabah%20at%20Bayan%20Palace%20in%20Kuwait%20City%2C%2024%20June%202026%20%28Eric%20Lee%20AFP%29.jpg.jpg?itok=BS7a490z\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">US Secretary of State Marco Rubio with Kuwait's Crown Prince Sheikh Sabah Khaled Al Hamad Al Sabah at Bayan Palace in Kuwait City, 24 June 2026 (Eric Lee/Pool/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>Kuwait's aggressive crackdown on dissent amid the US-Israeli war on Iran and its stripping of citizenship from tens of thousands of people has caused it to plummet to the lowest possible rating of a \"closed\" country for civic rights, the Johannesburg-based CIVICUS Monitor revealed on Tuesday in its annual People Power Under Attack <a href=\"https://monitor.civicus.org\">report</a>.</p>\n\n<p>On a scale of 0 to 100, Kuwait’s score fell from 28 to 17 this year, the report showed. </p>\n\n<p>Countries can be anywhere from \"open\" to \"narrowed\", \"obstructed\", \"repressed\" or \"closed\". </p>\n\n<p>Civic space in the Gulf nation is \"completely shut down\", CIVICUS said, \"with severe penalties for any form of dissent, freedom of expression is criminalised and journalists risk their lives to do independent reporting\".</p>\n\n<p>There are 34 other countries considered \"closed\" around the world, including Saudi Arabia, Egypt and Afghanistan. About a third of the world's population lives in such nations, the global research tool found. </p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p></p>\n\n<p>Since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, he has invoked a major clampdown on the limited democratic freedoms Kuwait's citizens previously enjoyed.</p>\n\n<p>The parliament - the only such elected body in the Gulf - was suspended in May 2024, as were key articles of the constitution around citizenship. These measures have been used to denaturalise tens of thousands of Kuwaitis, including activists, politicians and ordinary citizens.</p>\n\n<p></p>\n\n<p>At least 50,000 people in Kuwait have lost their citizenship since September 2024. Campaigners suggest the figure could be as high as 200,000.</p>\n\n<p>In April, Ahmed Shihab-Eldin, the Kuwaiti-American journalist who spent weeks in jail over sharing images of what were believed to be Iranian strikes on US bases, had his Kuwaiti citizenship revoked. He was also locked up for more than 50 days.</p>\n\n<p>\"The persecution also extends to former lawmakers, activists and bloggers, who were handed final rulings by the Court of Cassation in September 2026 over tweets and posts, on charges including 'challenging the rights and powers of the Emir', 'spreading false news' and 'insulting the judiciary',\" CIVICUS said.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>\"Authorities are determined to silence every critical voice in the country.\"</p>\n\n<h3>US remains 'obstructed'</h3>\n\n<p>Meanwhile, the US has dropped from a score of 56 to 54 in the CIVICUS rankings, keeping it at \"obstructed\" status under President Donald Trump for the second year in a row.</p>\n\n<p>It joins Hungary, Lebanon and South Africa.</p>\n\n<p>The repression of Palestine solidarity activism, violent Immigration and Customs Enforcement (ICE) raids on immigrant communities, and attacks on the press all contributed to the score.</p>\n\n<p>\"The detention of protesters is the most prevalent violation worldwide, with authorities detaining protesters in at least 91 countries over the last 12 months, up from just over 80 countries a year ago,\" CIVICUS said.</p>\n\n<p>And in the US in June, \"two federal judges sentenced eight people to between 30 and 100 years in prison over a 2025 demonstration against immigration enforcement in Texas, known as the Prairieland case... protestors across the country have faced hefty charges, demonstrating the clampdown on dissent\". <br />\n <br />\nWashington is also heavily scrutinising groups that defend civil rights, racial justice, immigrant rights, climate justice and humanitarian action, using investigations, subpoenas, requests for financial information and calls to revoke organisations’ tax-exempt status, CIVICUS noted.</p>\n\n<p>After the Council on American Islamic Relations (Cair) was forced to close its Florida offices because it was deemed a terrorist organisation by the state, the move left \"a major gap in support for Muslim and other marginalized communities facing challenges to their civil rights and protections\", CIVICUS said.</p>\n\n<p>The Trump administration has also made a point of sanctioning international solidarity movements, particularly related to Palestinian rights, and has adopted a mandate to dismantle the International Criminal Court.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/human-rights\" hreflang=\"en\">Human Rights</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/kuwait-now-rated-closed-country-latest-civic-rights",
+      "published": "Tue, 08 Dec 2026 00:02:52 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Iran will lose its 47 years of oil income by end of month, Bessent says",
+      "summary": "<img align=\"right\" alt=\"US Treasury Secretary Scott Bessent attends a welcome banquet for the Asia-Pacific Economic Cooperation (APEC) Economic Leaders\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2637,w_3956/749726\" /><br />Bessent’s claims came as tensions over a possible continuation of negotiations between Washington and Tehran linger and as the US attempts to increase pressure on the Iranian economy. <br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-917452",
+      "published": "Tue, 08 Dec 2026 00:00:21 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "summary": "Comments come as Iran urges a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "published": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Qatar LNG Squeeze to Extend into 2029",
+      "summary": "Qatar will need until 2029 to restore liquefied natural gas production and complete its expansion project at the North Field. The news, delivered by the country’s energy minister, suggests the global LNG crunch is not going to be over soon. It also suggests talk about the normalization of traffic via the Strait of Hormuz was premature. QatarEnergy announced plans to double the production capacity of its part of the world’s largest natural gas field over six years ago. The expansion project would raise the North Field’s LNG capacity…",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
+      "published": "Mon, 07 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
+      "summary": "The U.S. Congress has voted to overturn federal approvals underpinning two of California’s controversial maritime emissions regulations, handing a major victory to maritime industry groups that have fought the requirements...",
+      "link": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/",
+      "published": "Mon, 07 Dec 2026 23:42:42 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "summary": "<p>The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI</p><p>The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences.</p><p>Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, <a href=\"https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader\">announced</a> he would not seek re-election in 2028, ending nearly three decades in the upper chamber.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "published": "Mon, 07 Dec 2026 23:36:26 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "published": "Mon, 07 Dec 2026 22:59:50 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Houthis say they intercepted five Saudi drones targeting civilians",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians\" rel=\"bookmark\">\n<span class=\"field field-title\">Houthis say they intercepted five Saudi drones targeting civilians</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iran-aligned Houthis said that their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+      "published": "Mon, 07 Dec 2026 22:31:26 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+      "summary": "A liquefied natural gas (LNG) carrier is battling an onboard fire after being struck by an unidentified projectile while exiting the Strait of Hormuz on Monday, marking the latest in...",
+      "link": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+      "published": "Mon, 07 Dec 2026 22:27:56 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "3 Themes Shaping Tanker Vetting in 2027: Lessons From INTERTANKO",
+      "summary": "As SIRE 2.0 practices continue to mature, tanker vetting teams are focusing their priorities on three things to stay ahead: one current, shared view of each vessel, benchmarks they can act on, and less time spent on administrative tasks. These themes stood out at the INTERTANKO Vetting Forum and Vetting Committee meeting in Paris earlier ...",
+      "link": "https://www.hellenicshippingnews.com/3-themes-shaping-tanker-vetting-in-2027-lessons-from-intertanko/",
+      "published": "Mon, 07 Dec 2026 22:00:59 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "IMO moves towards convergence on new rules to cut ship emissions",
+      "summary": "The Marine Environment Protection Committee (MEPC) of the International Maritime Organization (IMO), meeting for its 85th session at IMO Headquarters in London, set a timeline for the next steps towards new rules to further cut greenhouse gas emissions from ships, following constructive discussions this week. Closing the MEPC 85 session, held from 30 November to ...",
+      "link": "https://www.hellenicshippingnews.com/imo-moves-towards-convergence-on-new-rules-to-cut-ship-emissions/",
+      "published": "Mon, 07 Dec 2026 22:00:55 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "SEA-LNG: IMO compromise begins to take shape",
+      "summary": "After two weeks of intensive negotiations at the 23rd Inter-Sessional Working Group on Greenhouse Gas emissions (ISWG-GHG 23) and the 85th Marine Environment Protection Committee (MEPC 85), the International Maritime Organization (IMO) has made progress in identifying what a revised Net-Zero Framework (NZF) could look like. No agreement has yet been reached on the overall ...",
+      "link": "https://www.hellenicshippingnews.com/sea-lng-imo-compromise-begins-to-take-shape/",
+      "published": "Mon, 07 Dec 2026 22:00:53 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Iran: 'We do not want war'",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iran-we-do-not-want-war\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran: 'We do not want war'</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>In a post on X sharing his latest interview with conservative US political commentator Tucker Carlson, Iranian Foreign Minister Abbas Araghchi said that Iran does not want war.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">Iran's message is clear: We do not want war. After being attacked in the middle of negotiations twice, we want a deal that ensures real peace. We are also more prepared than ever to fight back hard. There is a plan on the table. It is fair and equitable. Time for a decision.</p>\n— Seyed Abbas Araghchi (@araghchi) <a href=\"https://x.com/araghchi/status/2130036217148567669?ref_src=twsrc%5Etfw\">December 7, 2026</a></blockquote>\n\n\n<p>During the interview, Araghchi described the latest war on Iran as a \"plot by Natanyahu to drag the US ... for his own purposes\".</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-we-do-not-want-war",
+      "published": "Mon, 07 Dec 2026 21:15:20 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh\" rel=\"bookmark\">\n<span class=\"field field-title\">Saudi-led coalition says it intercepted Houthi missile targeting Riyadh</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The Saudi-led coalition said late on Monday that it had intercepted and destroyed a Houthi ballistic missile targeting Riyadh.</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh",
+      "published": "Mon, 07 Dec 2026 21:02:48 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Maritime Events: Show me the delegate list",
+      "summary": "<p>Splash co-founder Grant Rowles questions where maritime companies find value from conference sponsorships and why securing a speaking slot should not come at the expense of reaching the right audience. As maritime companies start finalising their event budgets for 2027, I wanted to share some advice I recently gave to a client. For too long, …</p>\n</p>",
+      "link": "https://splash247.com/maritime-events-show-me-the-delegate-list/",
+      "published": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
+      "summary": "The announcement of a long-term agreement for QatarEnergy to supply India’s Gujarat Energy Limited (GEL) with 0.4 million tonnes per annum (mtpa) of liquefied natural gas (LNG) for a period of ten years, starting in 2028, represents a double win for Washington, in line with President Donald Trump’s three-bloc vision of the world, as analysed in full in my brand-new book on the great oil market reset. It adds another key Western-aligned Middle Eastern energy power to those already supplying major global energy buyers targeted by…",
+      "link": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+      "published": "Mon, 07 Dec 2026 13:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
+      "summary": "Abu Dhabi's XRG and MidOcean Energy are in early talks over a joint takeover of Santos, Bloomberg reported on Monday. The report came five days after MidOcean bought 13.05% of the Australian gas producer and said it had no current intention of making a takeover offer. No bid has been made, and the talks may not produce one. Santos shares rose 7.1% to A$10.10, their highest close since November 2014. MidOcean is the LNG company of Washington-based EIG, and Saudi Aramco held 24% of it, according to a 2025 company report. On December 2, MidOcean disclosed…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
+      "published": "Mon, 07 Dec 2026 12:30:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "MISC puts pen to paper on 20-year FSRU deal",
+      "summary": "<p>Malaysia’s MISC has finalised a 20-year deal with compatriot Petronas Gas for its first floating storage and regasification unit (FSRU). The Bursa Malaysia-listed shipping group said its wholly owned subsidiary, Southern Gas Terminal, had signed an agreement to supply, operate and maintain the 170,000 cu m newbuild, with operations set to begin in 2029. The …</p>\n</p>",
+      "link": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
+      "published": "Mon, 07 Dec 2026 17:50:00 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Diana boosts ultramax earnings with Fednav fixture",
+      "summary": "<p>Greek bulker owner Diana Shipping has secured a near-39% increase in daily hire for one of its ultramaxes in a fresh charter deal with Canada’s Fednav. The New York-listed owner has fixed the 2017-built, 60,456 dwt DSI Phoenix at $18,750 per day, up from the $13,500 it was earning with Cargill. The new fixture, which …</p>\n</p>",
+      "link": "https://splash247.com/diana-boosts-ultramax-earnings-with-fednav-fixture/",
+      "published": "Mon, 07 Dec 2026 17:43:00 +0000",
+      "source": "Splash247"
     },
     {
       "title": "U.S. Navy Supply Ship Completes Repairs in India as Maritime Partnership Deepens",
@@ -84,39 +252,11 @@
       "source": "gCaptain"
     },
     {
-      "title": "Iran's Pezeshkian says US attempts to isolate Iran unsuccessful",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/irans-pezeshkian-says-us-attempts-isolate-iran-unsuccessful\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran's Pezeshkian says US attempts to isolate Iran unsuccessful</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iranian President Masoud Pezeshkian said on Monday that the US's attempts to pressure regional neighbours to disengage from Tehran had been unsuccessful.</p>\n\n<p>In a speech given at Iran University of Science and Technology, Pezeshkian highlighted regional officials' participation in the 18th Economic Cooperation Organization (ECO) summit despite \"pressures and threats\" by the US. </p>\n\n<p>The Iranian president emphasised the importance of pursuing diplomacy and maintaining strong relations with neigbouring countries.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-pezeshkian-says-us-attempts-isolate-iran-unsuccessful",
-      "published": "Mon, 07 Dec 2026 17:02:47 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
-      "summary": "For decades, American oil producers have had a complicated relationship with the Organization of the Petroleum Exporting Countries (OPEC). The group has periodically restricted production to support crude oil prices, while at other times allowing additional supplies onto the market to defend market share. Both approaches have had consequences for U.S. producers, who compete in the same global market but have no seat at OPEC’s negotiating table. Now, a series of developments suggests that the organization’s influence could be facing…",
-      "link": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
-      "published": "Mon, 07 Dec 2026 11:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iranian-foreign-ministry-unprecedented-level-coordination-among-national\" rel=\"bookmark\">\n<span class=\"field field-title\">Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>In a speech given on Monday at Tarbiat Modares University, Iran's foreign ministry spokesman Esmail Baqaei highlighted the \"unprecedented\" level of coordination among the political, diplomatic, and military institutions since the US declared war on Tehran.</p>\n\n<p>Baqaei praised Iranian President Masoud Pezeshkian for his administration's \"policy of consensus,\" dismissing claims of a lack of coordination in Iranian foreign policy.</p>\n\n<p>With regard to the current situation, Baqaei stressed that the seven conditions laid down by Iran for negotiations are \"legal rights\" rather than preconditions.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-foreign-ministry-unprecedented-level-coordination-among-national",
-      "published": "Mon, 07 Dec 2026 16:34:53 +0000",
-      "source": "Middle East Eye"
-    },
-    {
       "title": "German Navy’s Fifth P-8A Poseidon has arrived in Germany",
       "summary": "<p>The German Navy has taken delivery of its fifth Boeing P-8A Poseidon maritime patrol aircraft (MPA), completing the initial batch of five aircraft ordered in 2021. The aircraft arrived at Naval Air Station Nordholz on December 4, 2026, making the first tranche available for national and NATO operations. Via hartpunkt According to a statement published ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/\">German Navy’s Fifth P-8A Poseidon has arrived in Germany</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
       "link": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/",
       "published": "Mon, 07 Dec 2026 16:31:30 +0000",
       "source": "Naval News"
-    },
-    {
-      "title": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
-      "summary": "Russian oil company Tatneft has joined other distributors and gas station chains to limit fuel sales for residents nationwide as Ukrainian drones continue to pound Russia’s refineries and cripple gasoline and diesel production. Majors Rosneft and Gazprom Neft already have caps on fuel sales. Rosneft, Russia’s biggest oil producer, returned fuel sale limits in November, while Gazprom Neft limited gasoline sales volumes at all its gas stations across the Russian Federation, effective December 1. Tatneft on Monday announced a nationwide…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html",
-      "published": "Mon, 07 Dec 2026 10:30:00 -0600",
-      "source": "OilPrice"
     },
     {
       "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
@@ -126,41 +266,6 @@
       "source": "gCaptain"
     },
     {
-      "title": "Iran supreme leader has not given any permission for nuclear talks, nuclear chief says",
-      "summary": "<img align=\"right\" alt=\"A person holds a placard representing a US flag, with an image of Iran\" background=\"background\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/749688\" /><br />Earlier on Monday, Iran's navy said that an oil tanker had caught fire after striking a naval mine in the eastern Strait of Hormuz, Fars news agency reported.<br />",
-      "link": "https://www.jpost.com/middle-east/iran-news/article-917420",
-      "published": "Mon, 07 Dec 2026 16:21:20 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-      "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as...",
-      "link": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
-      "published": "Mon, 07 Dec 2026 16:20:25 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff",
-      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/hezbollah-street-campaign-enters-second-week-lebanon-braces-prolonged-standoff\" rel=\"bookmark\">\n<span class=\"field field-title\">Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/mee-correspondent\" lang=\"lang\" title=\"View user profile.\">MEE correspondent</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-07T14:28:44+00:00\" title=\"7 December 2026 14:28 GMT\">Mon, 12/07/2026 - 14:28</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">A week after the government referred a Hezbollah explosives case to the country’s top court, the group says protests are 'only the beginning'</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"787\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP)\" height=\"787\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Hezbollah%20supporters%2C%20one%20wearing%20an%20Anonymous%20mask%2C%20hold%20the%20party%20flag%20near%20burning%20tyres%20during%20a%20protest.jpg.jpg?itok=pbT3SIZ8\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>A week into Hezbollah’s protest campaign against the <a href=\"https://www.middleeasteye.net/countries/lebanon\">Lebanese </a>government, neither side is showing any sign of backing down, raising fears that the country is heading into a prolonged political crisis just as it pins its hopes on the holiday season to revive a battered economy.</p>\n\n<p>The protests erupted on 1 December, after the cabinet referred the case of a truck carrying explosives seized at a checkpoint in Dahr al-Baidar, east of Beirut, to the Judicial Council, Lebanon’s highest exceptional criminal court whose rulings cannot be appealed.</p>\n\n<p>The truck, stopped on 5 October, was carrying around 780kg of explosives, including TNT and C4.</p>\n\n<p>Hezbollah has acknowledged that the shipment was its own and said it was intended for use against <a href=\"https://www.middleeasteye.net/countries/israel\">Israeli </a>forces occupying parts of southern Lebanon. The military judiciary has charged 13 people in the case.</p>\n\n<p>The referral, the first of its kind against the group, was approved despite a walkout by Hezbollah’s two ministers. Its ally, the Amal Movement, voted against the decision but did not leave the session or join the street protests.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>For Hezbollah, the case is no longer about a single shipment of explosives.</p>\n\n<p>According to a senior Hezbollah official, “the state had not understood, up until Naim Qassem’s speech, that the party had decided to overturn the status quo, and that the protests were only the beginning.\"</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/how-israel-war-lebanon-water-has-become-existential\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/lebanon-water-insaf-faour-debaal-august-2026-mee-zaynab-mayladan.jpg.webp?itok=46xgxVv5\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">How Israel's war on Lebanon's water has become existential</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/how-israel-war-lebanon-water-has-become-existential\">Read More »</a>\n</div>\n\n<p>In a televised speech on Saturday, Qassem announced what he called a movement “to defend our existence”, vowing to keep protesting “indefinitely” through peaceful, political and popular means. </p>\n\n<p>He demanded that the government reverse the referral and release the detained members, accusing the authorities of acting on US orders.</p>\n\n<p>“We are not mobilising only over the Judicial Council,” he said, while insisting the group had no intention of clashing with the army.</p>\n\n<p>The party views the referral as part of a regional and US decision to “decapitate” Hezbollah, and as a continuation of the government’s decision of 2 March, which banned the group’s military and security activities and restricted it to political work. </p>\n\n<p>“We had to put an end to this path. Everyone thinks that we are weak. They will have to revisit this assumption,” the official told Middle East Eye.</p>\n\n<p>Another Hezbollah official said the party’s position had hardened since the referral.</p>\n\n<p>“Before this decision was taken, the party was willing to reach a middle-ground solution. After the last one, we will not back down before the 2 March decision is reversed,” he told MEE.</p>\n\n<h3>Government holds its ground</h3>\n\n<p>The government has shown no willingness to retreat. Prime Minister Nawaf Salam has repeatedly said the government will defend its decisions, and has condemned the violence that accompanied the protests, warning that they were no longer peaceful but were taking on military dimensions.</p>\n\n<p>On Friday, the army said it had arrested 13 people for throwing hand grenades, firing weapons and hurling makeshift explosives, fireworks and stones at soldiers during the protests. </p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/hezbollah-draws-red-line-lebanon-pushes-ahead-explosive-case\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/beirut-hezbopllah-protest-police-2026-12-02-reuters.jpg.webp?itok=-EKunOEI\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Hezbollah draws red line as Lebanon pushes ahead with explosives case</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/hezbollah-draws-red-line-lebanon-pushes-ahead-explosive-case\">Read More »</a>\n</div>\n\n<p>Three soldiers were wounded in a grenade attack on the airport road.</p>\n\n<p>Salam later said around 80 security personnel had been injured since the protests began. On the first day, army Sergeant Wissam al-Ali was killed after being run over on the airport road.</p>\n\n<p>President Joseph Aoun has also voiced concern at the escalation, saying the protests are no longer peaceful.</p>\n\n<p>“Lebanon belongs to all of us, not to a single community, camp or party,” he said last week.</p>\n\n<p>“What is the purpose of these street protests? How much longer must we witness other people’s wars being fought on our soil?”</p>\n\n<p>A senior government official told MEE that the country had entered a new political phase.</p>\n\n<p>“We are in a phase of potential paralysis, and we don’t know where it will lead. The government will not back down, and neither will Hezbollah,” the official said.</p>\n\n<h3>The airport warning</h3>\n\n<p>On Sunday night, Hezbollah supporters closed the main roads leading to Rafic Hariri International Airport for the first time, after days of blocking peripheral roads. The army reopened them after about two hours.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>A field source told MEE the closure was a warning. “This could become a permanent closure, and all escalatory measures are on the table,” the source said.</p>\n\n<div class=\"mee-readmore mee-readmore-article-opinion mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/opinion/beirut-fragments-captures-horror-israel-keeps-inflicting-lebanon\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/000_SAPA980414401910%282%29.jpg.webp?itok=HFw6TACA\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">'Beirut Fragments' captures the horror Israel keeps inflicting on Lebanon</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/opinion/beirut-fragments-captures-horror-israel-keeps-inflicting-lebanon\">Read More »</a>\n</div>\n\n<p>So far, air traffic has not been disrupted. The head of Rafic Hariri International Airport told MEE that, despite the unrest, no flights to or from Beirut had been halted, with around 8,000 passengers arriving and 7,600 leaving each day. </p>\n\n<p>The turmoil comes at a sensitive time for Lebanon’s economy, which has yet to recover from a financial collapse that began in 2019 and two devastating wars with Israel. The country has relied heavily on the holiday season and the spending of visiting expatriates for some economic relief.</p>\n\n<p>Aoun himself has spoken of great anticipation for the holidays, with around 600,000 visitors expected.</p>\n\n<p>Salam has defended the timing of the decision, saying the government had discussed postponing it until after the holidays, but reports of additional trucks of explosives being smuggled pushed it to act.</p>\n\n<p>Hotel owners are watching closely.</p>\n\n<p>Pierre Achkar, head of the hotel owners’ syndicate, told MEE the sector was worried but that the impact had so far been limited.</p>\n\n<p>“Cancellations are within expectations, and we haven’t registered more than 20 percent,” he said. “But if the situation continues, it might be a catastrophe for the only remaining economic sector in the country.”</p>\n\n<p>With Hezbollah tying any de-escalation to reversing the 2 March decision, and the government insisting it will not retreat, the coming days may determine whether the standoff remains in the street or spills further into the country’s institutions and economy.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/lebanon-protests\" hreflang=\"en\">Lebanon Protests</a></div>\n                  <div class=\"field field-field-article-location\">Beirut</div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
-      "link": "https://www.middleeasteye.net/news/hezbollah-street-campaign-enters-second-week-lebanon-braces-prolonged-standoff",
-      "published": "Mon, 07 Dec 2026 16:07:55 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "The Oil Lesson Warren Buffett Wrote in 1979",
-      "summary": "Warren Buffett, who died last Tuesday at 96, spent four decades arguing that a government can print money but cannot create oil, a conviction the war with Iran put to the test in his final year. In his 1979 letter to Berkshire Hathaway shareholders, Buffett measured the company's book value against gold and wrote that \"a similar comparison could be drawn with Middle Eastern oil.\" The government, he wrote, \"has been exceptionally able in printing money and creating promises, but is unable to print gold or create oil.\" In the letter he published…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Lesson-Warren-Buffett-Wrote-in-1979.html",
-      "published": "Mon, 07 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "UKMTO says tanker hit by 'unknown projectile' in Hormuz",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz\" rel=\"bookmark\">\n<span class=\"field field-title\">UKMTO says tanker hit by 'unknown projectile' in Hormuz</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The United Kingdom Maritime Trade Operations (UKMTO) said on Monday that a tanker had been hit by an unknown projectile in the southern Strait of Hormuz.</p>\n\n<p>No casualties or environmental damage was reported, according to UKMTO.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz",
-      "published": "Mon, 07 Dec 2026 15:35:15 +0000",
-      "source": "Middle East Eye"
-    },
-    {
       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
       "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
       "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
@@ -168,74 +273,11 @@
       "source": "BBC News"
     },
     {
-      "title": "Arab, Iranian leaders weigh post-Netanyahu Middle East at Doha Forum",
-      "summary": "<img align=\"right\" alt=\"Iran\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1593,w_2287/749668\" /><br />Those who have been talking with Gulf officials said the region would judge Israel’s next government by what it does in Gaza and the West Bank rather than simply by who leads it.<br />",
-      "link": "https://www.jpost.com/middle-east/article-917407",
-      "published": "Mon, 07 Dec 2026 14:58:09 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-      "summary": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 14:24:12 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-      "summary": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
-      "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 14:13:15 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-      "summary": "Of Iran's nearly 88 million people, approximately 3.5 million are university students.",
-      "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
-      "published": "Mon, 07 Dec 2026 13:29:16 +0000",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "Weatherford expands subsea intervention deal with Petrobras",
       "summary": "<p>US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention systems to Weatherford’s existing scope of work in Brazil’s deepwater oil and gas sector. Operations under the expanded agreement are scheduled to begin …</p>\n</p>",
       "link": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
       "published": "Mon, 07 Dec 2026 12:00:00 +0000",
       "source": "Splash247"
-    },
-    {
-      "title": "Shipping’s green lull is a gift to owners who use it",
-      "summary": "<p>Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping’s decarbonisation might unfold. Most believed the industry was living in what we called Swells: short-term returns first, slow progress, then pent-up pressure forcing faster, far costlier corrections. …</p>\n</p>",
-      "link": "https://splash247.com/shippings-green-lull-is-a-gift-to-owners-who-use-it/",
-      "published": "Mon, 07 Dec 2026 11:27:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
-      "summary": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route (NSR) and involvement in the 2023 Balticconnector pipeline incident.",
-      "link": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/",
-      "published": "Mon, 07 Dec 2026 11:04:42 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "LNG Shipping Market Under Pressure",
-      "summary": "The LNG market remained under pressure this week, with December getting off to a quiet start amid limited firm requirements and continued weakness across both basins. The Atlantic remained particularly subdued, with increased competition from owners and limited arbitrage opportunities continuing to weigh on freight rates. On the BLNG1 Gladstone–Tokyo route, rates declined $7,200 week-on-week ...",
-      "link": "https://www.hellenicshippingnews.com/lng-shipping-market-under-pressure-2/",
-      "published": "Mon, 07 Dec 2026 11:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "The Risk That Shipping’s Transition Will Be Driven By A Patchwork Of Regional Regulation Has Increased, As The IMO Defers Adoption of The Net Zero Framework For The Second Time",
-      "summary": "The IMO’s 85th Marine Environment Protection Committee has deferred adoption of the NZF for the second time and has concluded without a draft legal text. The earliest date that a new IMO policy could enter into effect is now 1st January 2030 – adding another year of delay. Several weakening concepts gained ground and will ...",
-      "link": "https://www.hellenicshippingnews.com/the-risk-that-shippings-transition-will-be-driven-by-a-patchwork-of-regional-regulation-has-increased-as-the-imo-defers-adoption-of-the-net-zero-framework-for-the-second-time/",
-      "published": "Mon, 07 Dec 2026 11:00:57 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Proposed Changes To IMO’s Net-Zero Framework Threaten Progress On Shipping Decarbonization",
-      "summary": "The International Maritime Organization’s (IMO) repeated delay in adopting the Net-Zero Framework (NZF) leaves international shipping’s decarbonization pathway uncertain. This raises serious questions about whether the sector will meet its agreed indicative checkpoints toward net-zero greenhouse gas (GHG) emissions by or around 2050. The NZF was designed as a set of mid-term measures to guide ...",
-      "link": "https://www.hellenicshippingnews.com/proposed-changes-to-imos-net-zero-framework-threaten-progress-on-shipping-decarbonization/",
-      "published": "Mon, 07 Dec 2026 11:00:55 +0000",
-      "source": "Hellenic Shipping News"
     },
     {
       "title": "U.S. Navy Chief Reviews Blackbeard Hypersonic Maritime Strike Missile",
@@ -252,46 +294,11 @@
       "source": "BBC News"
     },
     {
-      "title": "HTK Shipping expands handysize fleet",
-      "summary": "<p>Vietnam’s HTK Shipping & Import Export has emerged as an active buyer in the handysize S&P market, snapping up its third 2013-built bulker this year. Its latest acquisition is the HTK Sunflower (ex-Ansac Pride), acquired from Uni-Asia Shipping and built at Japan’s Onomichi Dockyard. The deal follows the reported $18.3m purchase in October of its …</p>\n</p>",
-      "link": "https://splash247.com/htk-shipping-expands-handysize-fleet/",
-      "published": "Mon, 07 Dec 2026 10:14:00 +0000",
-      "source": "Splash247"
-    },
-    {
       "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
       "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
       "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 09:34:52 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "Suzhou Port enters boxship ownership with two newbuilds",
-      "summary": "<p>China’s Suzhou Port and Shipping Group is expanding into larger-scale containership ownership, contracting two feeder vessels at Jiangsu Haizhongzhou Shipping Industry for a combined RMB400.8m ($60m). The state-backed logistics group has ordered a 2,700 teu ship and a 1,600 teu vessel, with deliveries reportedly scheduled for April 2029 and July 2028, respectively. The shipyard, located …</p>\n</p>",
-      "link": "https://splash247.com/suzhou-port-enters-boxship-ownership-with-two-newbuilds/",
-      "published": "Mon, 07 Dec 2026 09:24:07 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Herzog denies Katz claim he urged Eisenkot to delay gov’t for joint Israeli-US strike on Iran",
-      "summary": "<img align=\"right\" alt=\"(R-L) Gadi Eisenkot, Israel Katz. (photo credit: Nick Paleologos/SOOC/AFP via Getty Images, YONATAN SINDEL/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749585\" title=\"(R-L) Gadi Eisenkot, Israel Katz. (photo credit: Nick Paleologos/SOOC/AFP via Getty Images, YONATAN SINDEL/FLASH90)\" /><br />Katz provided no evidence to substantiate his accusation that Eisenkot deliberately expedited the formation of a government to prevent a joint Israeli-American attack on Iran.<br />",
-      "link": "https://www.jpost.com/israel-news/defense-news/article-917361",
-      "published": "Mon, 07 Dec 2026 09:07:35 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "<p>Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security</p><p>Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.</p><p>The drone strike on Al Faisaliah Tower in Riyadh, the <a href=\"https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile\">second such attack in days</a> on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published": "Mon, 07 Dec 2026 01:05:11 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-      "summary": "<p>US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces</p><p>US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.</p><p>US Central Command (Centcom) <a href=\"https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz\">said on social media</a> on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "published": "Sun, 06 Dec 2026 23:12:36 GMT",
-      "source": "The Guardian"
     },
     {
       "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
@@ -322,13 +329,6 @@
       "source": "Defense News"
     },
     {
-      "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
-      "summary": "<p>Norway selects Leonardo UK’s AW101 for future anti-submarine warfare operations as London and Oslo advance plans for a combined 13-ship Type 26 frigate fleet, expanded Royal Marines presence, and High North maritime autonomy. The United Kingdom and Norway have unveiled a major expansion of bilateral naval and defense cooperation to counter Russian submarine activity in ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/\">UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-      "link": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
-      "published": "Fri, 04 Dec 2026 12:55:37 +0000",
-      "source": "Naval News"
-    },
-    {
       "title": "US fighter jet goes down over Strait of Hormuz",
       "summary": "A US fighter jet has gone down over the Strait of Hormuz during a routine patrol.",
       "link": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
@@ -337,15 +337,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-20 05:59",
-      "threat_level": "CRITICAL",
-      "value": 4,
-      "sentiment_score": 90,
-      "incidents": 38,
-      "brent": 89.64,
-      "usd_czk": 22.223
-    },
     {
       "date": "2026-11-20 14:41",
       "threat_level": "CRITICAL",
@@ -606,6 +597,15 @@
       "incidents": 40,
       "brent": 90.41,
       "usd_czk": null
+    },
+    {
+      "date": "2026-12-08 05:59",
+      "threat_level": "CRITICAL",
+      "value": 4,
+      "sentiment_score": 88,
+      "incidents": 40,
+      "brent": 89.75,
+      "usd_czk": 22.445
     }
   ],
   "locations": [
@@ -645,6 +645,13 @@
       "name_en": "Oman"
     },
     {
+      "key": "Gulf of Aden",
+      "lat": 12.0,
+      "lon": 47.0,
+      "name_cs": "Adenský záliv",
+      "name_en": "Gulf of Aden"
+    },
+    {
       "key": "Iran",
       "lat": 32.4279,
       "lon": 53.688,
@@ -657,6 +664,205 @@
       "lon": 34.9519,
       "name_cs": "Ejlat",
       "name_en": "Eilat"
+    },
+    {
+      "key": "Egypt",
+      "lat": 26.8206,
+      "lon": 30.8025,
+      "name_cs": "Egypt",
+      "name_en": "Egypt"
+    },
+    {
+      "key": "Washington",
+      "lat": 38.9,
+      "lon": -77.04,
+      "name_cs": "Washington, D.C.",
+      "name_en": "Washington",
+      "auto": true
+    },
+    {
+      "key": "New York",
+      "lat": 40.71,
+      "lon": -74,
+      "name_cs": "New York",
+      "name_en": "New York",
+      "auto": true
+    },
+    {
+      "key": "California",
+      "lat": 36.8,
+      "lon": -119.4,
+      "name_cs": "Kalifornie",
+      "name_en": "California",
+      "auto": true
+    },
+    {
+      "key": "Texas",
+      "lat": 31,
+      "lon": -99,
+      "name_cs": "Texas",
+      "name_en": "Texas",
+      "auto": true
+    },
+    {
+      "key": "Florida",
+      "lat": 27.8,
+      "lon": -81.7,
+      "name_cs": "Florida",
+      "name_en": "Florida",
+      "auto": true
+    },
+    {
+      "key": "Arizona",
+      "lat": 34.2,
+      "lon": -111.7,
+      "name_cs": "Arizona",
+      "name_en": "Arizona",
+      "auto": true
+    },
+    {
+      "key": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "name_cs": "Kanada",
+      "name_en": "Canada",
+      "auto": true
+    },
+    {
+      "key": "Venezuela",
+      "lat": 7,
+      "lon": -66,
+      "name_cs": "Venezuela",
+      "name_en": "Venezuela",
+      "auto": true
+    },
+    {
+      "key": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "name_cs": "Brazílie",
+      "name_en": "Brazil",
+      "auto": true
+    },
+    {
+      "key": "Ukrain",
+      "lat": 50.45,
+      "lon": 30.52,
+      "name_cs": "Ukrajina",
+      "name_en": "Ukrain",
+      "auto": true
+    },
+    {
+      "key": "Russia",
+      "lat": 55.75,
+      "lon": 37.62,
+      "name_cs": "Rusko",
+      "name_en": "Russia",
+      "auto": true
+    },
+    {
+      "key": "Lebanon",
+      "lat": 33.9,
+      "lon": 35.9,
+      "name_cs": "Libanon",
+      "name_en": "Lebanon",
+      "auto": true
+    },
+    {
+      "key": "Turkey",
+      "lat": 39,
+      "lon": 35,
+      "name_cs": "Turecko",
+      "name_en": "Turkey",
+      "auto": true
+    },
+    {
+      "key": "Qatar",
+      "lat": 25.3,
+      "lon": 51.2,
+      "name_cs": "Katar",
+      "name_en": "Qatar",
+      "auto": true
+    },
+    {
+      "key": "India",
+      "lat": 20.6,
+      "lon": 79,
+      "name_cs": "Indie",
+      "name_en": "India",
+      "auto": true
+    },
+    {
+      "key": "Afghanistan",
+      "lat": 33.9,
+      "lon": 67.7,
+      "name_cs": "Afghánistán",
+      "name_en": "Afghanistan",
+      "auto": true
+    },
+    {
+      "key": "Australia",
+      "lat": -25.3,
+      "lon": 133.8,
+      "name_cs": "Austrálie",
+      "name_en": "Australia",
+      "auto": true
+    },
+    {
+      "key": "London",
+      "lat": 51.5,
+      "lon": -0.12,
+      "name_cs": "Londýn",
+      "name_en": "London",
+      "auto": true
+    },
+    {
+      "key": "Germany",
+      "lat": 52.52,
+      "lon": 13.4,
+      "name_cs": "Berlín",
+      "name_en": "Germany",
+      "auto": true
+    },
+    {
+      "key": "France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "name_cs": "Paříž",
+      "name_en": "France",
+      "auto": true
+    },
+    {
+      "key": "Ethiopia",
+      "lat": 9.1,
+      "lon": 40.5,
+      "name_cs": "Etiopie",
+      "name_en": "Ethiopia",
+      "auto": true
+    },
+    {
+      "key": "Somalia",
+      "lat": 5.2,
+      "lon": 46.2,
+      "name_cs": "Somálsko",
+      "name_en": "Somalia",
+      "auto": true
+    },
+    {
+      "key": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
+      "name_cs": "Jihoafrická republika",
+      "name_en": "South Africa",
+      "auto": true
+    },
+    {
+      "key": "Colombia",
+      "lat": 4.57,
+      "lon": -74.3,
+      "name_cs": "Kolumbie",
+      "name_en": "Colombia",
+      "auto": true
     }
   ],
   "location_counts": {
@@ -669,19 +875,19 @@
     "Irák": 5,
     "Bab-el-Mandeb": 44,
     "Suezský průplav": 2,
-    "Yemen": 158,
-    "Red Sea": 93,
-    "Hormuz": 154,
+    "Yemen": 159,
+    "Red Sea": 94,
+    "Hormuz": 155,
     "Mecca": 48,
-    "Saudi Arabia": 157,
-    "Oman": 83,
+    "Saudi Arabia": 158,
+    "Oman": 84,
     "Iraq": 66,
     "Suez": 47,
     "Mokha": 18,
     "Los Angeles": 1,
     "Kalifornie": 1,
-    "Ukrajina": 1,
-    "Rusko": 4,
+    "Ukrajina": 3,
+    "Rusko": 2,
     "Írán": 4,
     "Katar": 2,
     "Jižní Korea": 1,
@@ -689,19 +895,19 @@
     "Indonésie": 1,
     "Singapur": 1,
     "Etiopie": 1,
-    "Kolumbie": 1,
-    "Washington, D.C.": 2,
+    "Kolumbie": 2,
+    "Washington, D.C.": 8,
     "Brazílie": 1,
     "Argentina": 1,
     "Izrael": 1,
-    "Egypt": 22,
-    "Londýn": 4,
+    "Egypt": 23,
+    "Londýn": 1,
     "Paříž": 2,
     "Súdán": 1,
     "Somálsko": 2,
     "Eritrea": 10,
-    "Iran": 123,
-    "Eilat": 115,
+    "Iran": 124,
+    "Eilat": 116,
     "Maine": 1,
     "Kanada": 1,
     "Venezuela": 1,
@@ -713,14 +919,14 @@
     "New York": 1,
     "Chicago": 1,
     "Mexiko": 1,
-    "Turecko": 2,
+    "Turecko": 1,
     "Austrálie": 1,
-    "Gulf of Aden": 36,
+    "Gulf of Aden": 37,
     "Texas": 1,
     "Boston": 1,
-    "Libanon": 3,
+    "Libanon": 1,
     "Japonsko": 3,
-    "Berlín": 2,
+    "Berlín": 1,
     "Madrid": 1,
     "Chile": 2,
     "Florida": 1,
@@ -761,17 +967,9 @@
     "key": "Yemen",
     "name_cs": "Jemen",
     "name_en": "Yemen",
-    "count": 158
+    "count": 159
   },
   "archive": [
-    {
-      "date": "2026-11-30 05:59",
-      "threat_level": "HIGH",
-      "security_status_cs": "Hútíové hrozí útoky na saúdské přístavy v Rudém moři, zatímco USA zničily íránské plavidlo pokládající miny v Hormuzském průlivu. Regionální napětí zůstává vysoké a ohrožuje klíčové námořní tepny i energetickou infrastrukturu.",
-      "security_status_en": "The Houthis are threatening strikes on Saudi Red Sea ports, while the US destroyed an Iranian mine-laying vessel in the Strait of Hormuz. Regional tensions remain elevated, threatening critical maritime choke points and energy infrastructure.",
-      "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou ostražitost v oblasti Perského zálivu a Rudého moře, přičemž ceny ropy budou vykazovat citlivost na jakékoli nové incidenty v námořních koridorech.",
-      "forecast_en": "Increased vigilance in the Persian Gulf and Red Sea is expected over the coming days, with oil prices remaining sensitive to any new incidents along maritime corridors."
-    },
     {
       "date": "2026-11-30 17:56",
       "threat_level": "HIGH",
@@ -875,21 +1073,32 @@
       "security_status_en": "The security situation in the region is escalating sharply following Houthi attacks on critical infrastructure in Saudi Arabia and vessels in the Red Sea and the Persian Gulf. Simultaneously, incidents in the Strait of Hormuz and acute tensions surrounding political developments in Israel and Iran are compounding risks.",
       "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající vysokou volatilitu na energetických trzích a nutnost maximální ostražitosti námořní dopravy v reakci na hrozby v Rudém moři a Perském zálivu.",
       "forecast_en": "High volatility in energy markets and the need for maximum vigilance in maritime transport are expected over the coming days in response to threats in the Red Sea and the Persian Gulf."
+    },
+    {
+      "date": "2026-12-08 05:59",
+      "threat_level": "CRITICAL",
+      "security_status_cs": "Bezpečnostní situace v oblasti Rudého moře a Perského zálivu zůstává extrémně napjatá kvůli opakovaným útokům Houthiů na ropné tankery a strategickou infrastrukturu včetně úderů v Saúdské Arábii. Současné incidenty, jako jsou útoky v Hormuzském průlivu a přetrvávající geopolitické třenice s Íránem, nadále vážně ohrožují globální námořní logistiku a dodávky energií.",
+      "security_status_en": "The security situation in the Red Sea and Persian Gulf remains extremely tense due to repeated Houthi attacks on oil tankers and strategic infrastructure, including strikes within Saudi Arabia. Current incidents, such as attacks in the Strait of Hormuz and persistent geopolitical friction with Iran, continue to severely threaten global maritime logistics and energy supplies.",
+      "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající vysokou volatilitu na energetických trzích a zvýšená bezpečnostní opatření v námořní dopravě kvůli pokračujícím útokům v oblasti Perského zálivu.",
+      "forecast_en": "High volatility in energy markets and increased security measures in maritime transport are expected over the coming days due to ongoing attacks in the Persian Gulf region."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× CRITICAL, 2× HIGH.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 5× CRITICAL, 2× HIGH.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× CRITICAL, 1× HIGH.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 6× CRITICAL, 1× HIGH.",
   "oil_prices": {
     "brent": {
-      "value": 90.41,
-      "date": "2026-12-07",
+      "value": 89.75,
+      "date": "2026-12-08",
       "cached": false
     },
     "wti": {
-      "value": 81.96,
-      "date": "2026-12-07",
+      "value": 81.43,
+      "date": "2026-12-08",
       "cached": false
     }
   },
-  "usd_czk": null
+  "usd_czk": {
+    "value": 22.445,
+    "date": "2026-12-07"
+  }
 }
