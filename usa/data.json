@@ -1,43 +1,32 @@
 {
-  "last_updated": "2026-12-09T06:00:03Z",
+  "last_updated": "2026-12-09T19:47:18Z",
   "assessment": {
-    "threat_level": "MEDIUM",
-    "sentiment_score": 45,
-    "security_status_cs": "Spojené státy čelí blížícímu se termínu pro odvrácení vládního shutdownu, přičemž Kongres horečně projednává financování. Administrativa mezitím prosazuje deregulace, úpravy pravidel EEOC a čelí rostoucímu tlaku na centrální banku ohledně úrokových sazeb. Na technologickém poli narůstají obavy z nelegálního exportu čipů do Číny a kybernetických útoků na vládní systémy.",
-    "security_status_en": "The United States faces an impending deadline to avert a government shutdown as Congress scrambles to negotiate funding. Meanwhile, the administration is pushing deregulation, changing EEOC rules, and increasing pressure on the central bank regarding interest rates. In the tech sector, concerns over illegal chip exports to China and cyberattacks on government systems are mounting.",
+    "threat_level": "HIGH",
+    "sentiment_score": 68,
+    "security_status_cs": "Federální rezervní systém navzdory tlaku Bílé domu opět zvýšil úrokové sazby s cílem tlumit inflaci, což vyvolalo napětí s exekutivou. Kongres zároveň čelí blížícímu se termínu pro schválení financování vlády a odvrácení shutdownu, zatímco technologický sektor a dodavatelské řetězce čelí novým regulatorním výzvám.",
+    "security_status_en": "The Federal Reserve hiked interest rates once again to curb inflation despite intense White House pressure, creating friction with the administration. Meanwhile, Congress faces an imminent deadline to pass government funding and avert a shutdown, while the tech sector and supply chains navigate fresh regulatory challenges.",
     "president_comments": [
       {
         "topic_cs": "Úrokové sazby Fedu",
         "topic_en": "Fed Interest Rates",
-        "statement_cs": "Poradkyně prezidenta Trumpa Natalie Harp zaslala členům Rady guvernérů Fedu e-mail s požadavkem na snížení úrokových sazeb.",
-        "statement_en": "President Trump's aide Natalie Harp emailed Fed board members to demand interest-rate cuts.",
-        "comment_cs": "Tento krok představuje eskalaci snah administrativy o přímé ovlivňování měnové politiky centrální banky, což vyvolává obavy o její nezávislost.",
-        "comment_en": "This move represents an escalation of administration efforts to directly influence central bank monetary policy, raising concerns over its independence.",
+        "statement_cs": "Prezident Trump naléhal na snižování výpůjčních nákladů a jeho administrativa vyvíjela tlak na představitele Fedu, aby sazby snížili.",
+        "statement_en": "President Trump pushed for lower borrowing costs, and his administration pressured Fed officials to lower rates.",
+        "comment_cs": "Rozhodnutí Fedu zvýšit sazby navzdory tomuto tlaku ukazuje na institucionální nezávislost centrální banky, ale přináší riziko politických třenic a vyšších nákladů pro spotřebitele.",
+        "comment_en": "The Fed's decision to hike rates despite this pressure demonstrates institutional central bank independence but introduces political friction and higher consumer borrowing costs.",
+        "market_impact": "NEGATIVE",
+        "source": "CBS News",
+        "date": "2026-12-09T19:47:17Z"
+      },
+      {
+        "topic_cs": "Promenáda u Lincolnova památníku",
+        "topic_en": "Lincoln Memorial Promenade",
+        "statement_cs": "Prezident Trump zveřejnil AI generované snímky navrhované nové promenády ve Washingtonu D.C.",
+        "statement_en": "President Trump posted several AI-generated images of a proposed promenade in Washington DC.",
+        "comment_cs": "Tento architektonický záměr slouží spíše jako vizuální politický vzkaz bez okamžitého dopadu na širší finanční trhy.",
+        "comment_en": "This architectural vision serves primarily as a visual political statement with no immediate broader financial market impact.",
         "market_impact": "NEUTRAL",
-        "source": "CNBC",
-        "date": "2026-12-09T06:00:02Z"
-      },
-      {
-        "topic_cs": "Regulace rakovinotvorných chemikálií",
-        "topic_en": "Cancer-Causing Chemical Regulations",
-        "statement_cs": "Agentura EPA pod vedením prezidenta Trumpa podniká kroky k zmírnění ohlašovacích povinností firem týkajících se 16 chemikálií, včetně těch, které způsobují rakovinu.",
-        "statement_en": "Trump's EPA moved to ease reporting rules on companies regarding 16 chemicals, including some that cause cancer.",
-        "comment_cs": "Krok přináší úlevu chemickému průmyslu skrze deregulaci, ale zároveň čelí ostré kritice ochránců životního prostředí a veřejného zdraví.",
-        "comment_en": "The move provides regulatory relief to the chemical industry while facing sharp criticism from environmental and public health advocates.",
-        "market_impact": "POSITIVE",
-        "source": "Newsweek",
-        "date": "2026-12-09T06:00:02Z"
-      },
-      {
-        "topic_cs": "Pravidla pro vykazování rasy a pohlaví",
-        "topic_en": "Race and Sex Reporting Rules",
-        "statement_cs": "Komise EEOC pod novým vedením zrušila desítky let trvající povinnost zaměstnavatelů vykazovat demografická data o rase a pohlaví pracovníků.",
-        "statement_en": "The EEOC voted to eliminate a decades-old requirement that employers report the racial and gender makeup of their workforces.",
-        "comment_cs": "Rozhodnutí je dalším krokem administrativy směřujícím k omezení pracovních diverzitních iniciativ a vymáhání občanských práv.",
-        "comment_en": "The decision marks the latest step by the administration to roll back workplace diversity initiatives and civil rights enforcement.",
-        "market_impact": "POSITIVE",
-        "source": "NPR",
-        "date": "2026-12-09T06:00:02Z"
+        "source": "BBC News",
+        "date": "2026-12-09T19:47:17Z"
       }
     ],
     "recommendations": [
@@ -45,260 +34,309 @@
         "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
         "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
         "action": "HOLD",
-        "reason_cs": "Trhy čelí nejistotě ohledně vládního shutdownu, regulatorním změnám a výprodejům v technologickém sektoru.",
-        "reason_en": "Markets face uncertainty regarding a government shutdown, regulatory changes, and sell-offs in the technology sector."
+        "reason_cs": "Trh čelí střetu mezi rostoucími úrokovými sazbami Fedu a politickou nejistotou v Kongresu ohledně financování vlády.",
+        "reason_en": "The market faces a tug-of-war between rising Fed interest rates and political uncertainty in Congress regarding government funding."
       },
       {
         "sector_cs": "Státní dluhopisy USA (Treasuries)",
         "sector_en": "US Treasuries",
-        "action": "HOLD",
-        "reason_cs": "Výnosy dluhopisů reagují na smíšené signály z Fedu a politické tlaky na úrokové sazby.",
-        "reason_en": "Bond yields are reacting to mixed signals from the Fed and political pressures regarding interest rates."
+        "action": "BUY",
+        "reason_cs": "Opakované zvyšování sazeb ze strany Fedu tlačí výnosy dluhopisů nahoru, což nabízí atraktivní vstupní body pro konzervativní investory.",
+        "reason_en": "Repeated rate hikes by the Fed are pushing bond yields higher, offering attractive entry points for fixed-income investors."
       },
       {
         "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
         "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
         "action": "BUY",
-        "reason_cs": "Geopolitické napětí na Blízkém východě a stabilní rozpočtové výdaje zajišťují tomuto sektoru oporu.",
-        "reason_en": "Geopolitical tensions in the Middle East and stable budget allocations provide solid support for this sector."
+        "reason_cs": "Legislativní balíčky projednávané v Kongresu zahrnují přísnější exportní kontroly a posilování obranných kapacit, což nahrává sektoru.",
+        "reason_en": "Legislative packages moving through Congress include tighter export controls and defense strengthening, supporting the sector."
       },
       {
         "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
         "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
         "action": "HOLD",
-        "reason_cs": "Finanční instituce vyčkávají na finální rozhodnutí ohledně sazeb a případné legislativní změny v obchodování s cennými papíry.",
-        "reason_en": "Financial institutions are awaiting final decisions on rates and potential legislative changes regarding stock trading."
+        "reason_cs": "Vyšší sazby sice podporují čisté úrokové marže, ale bankovní akcie zároveň signalizují obavy z širšího ekonomického ochlazení spotřebitelů.",
+        "reason_en": "Higher rates support net interest margins, but bank stocks are simultaneously flashing caution regarding broader consumer economic health."
       },
       {
         "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
         "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
         "action": "SELL",
-        "reason_cs": "Sektor čelí zvýšenému tlaku kvůli vyšetřování nelegálního exportu čipů do Číny a regulatornímu přezkumu obchodování s AI.",
-        "reason_en": "The sector faces mounting pressure due to investigations into illegal chip smuggling to China and regulatory scrutiny of AI trade."
+        "reason_cs": "Sektor čelí tlaku kvůli novým kontrolám vývozu AI čipů do obranných zákonů a regulatorním skandálům spojeným s dodavatelskými řetězci.",
+        "reason_en": "The sector faces headwinds from new AI chip export controls added to defense bills and supply chain regulatory scandals."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly se pohybují pod vlivem evropské makroekonomické situace s minimálním přímým dopadem aktuálního dění v USA.",
-        "reason_en": "Domestic stocks are driven by the European macroeconomic environment with minimal direct impact from current US developments."
+        "reason_cs": "Globální jestřábí politika Fedu a nejistota v USA mohou vyvolat opatrnost na rozvíjejících se trzích a mírný tlak na středoevropské banky.",
+        "reason_en": "Global Fed hawkishness and US uncertainty may trigger emerging market caution and slight downward pressure on Central European banks."
       }
     ],
-    "forecast_cs": "V nejbližších dnech se očekává intenzivní vyjednávání v Kongresu o odvrácení vládního shutdownu před pátečním termínem a přetrvávající volatilita v technologickém sektoru.",
-    "forecast_en": "Intense congressional negotiations to avert a government shutdown ahead of Friday's deadline and persistent volatility in the tech sector are expected over the coming days.",
-    "forecast_review_cs": "Předchozí předpověď o vyhroceném vyjednávání v Kongresu ohledně shutdownu se plně potvrdila.",
-    "forecast_review_en": "The previous forecast regarding intensified congressional negotiations over the shutdown was fully confirmed."
+    "forecast_cs": "V nejbližších hodinách se očekává vyvrcholení snah Kongresu o schválení dočasného financování k odvrácení vládního shutdownu a reakce trhů na pokračující restriktivní politiku Fedu.",
+    "forecast_en": "The coming hours will likely see a climax in congressional efforts to pass stopgap funding to avert a government shutdown, alongside market reactions to the Fed's continued restrictive policy.",
+    "forecast_review_cs": "Předchozí předpověď o intenzivním vyjednávání v Kongresu a volatilitě v technologickém sektoru se plně potvrdila.",
+    "forecast_review_en": "The previous forecast regarding intense congressional negotiations and tech sector volatility was fully confirmed."
   },
   "articles": [
     {
-      "title": "Why AOC is choosing the Senate over the White House, for now – podcast",
-      "summary": "<p>Alexandria Ocasio-Cortez has put speculation about a 2028 presidential run to rest – for now – by announcing a bid for the Senate seat that will be vacated by Chuck Schumer, who has revealed plans to retire in two years. <strong>Jonathan Yerushalmy </strong>and <strong>Reged Ahmad </strong>examine the source of AOC’s popularity and profile, and why her presidential prospects are far from over.</p><p>They also discuss the high-stake negotiations to avert yet another US government shutdown. This time, the Trump administration has ratcheted up negotiations considerably with threats to cut aid to Ukraine as it fights Russia, and reduce the US military presence in Europe.</p><p>And finally, it’s not just Australia experiencing the effects of El Niño. The weather pattern has also caused disruption in the US. How severe has it been, and could it change American attitudes towards the climate crisis?</p> <a href=\"https://www.theguardian.com/us-news/audio/2026/dec/09/why-aoc-is-choosing-the-senate-over-the-white-house-for-now-decoding-america-podcast\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/audio/2026/dec/09/why-aoc-is-choosing-the-senate-over-the-white-house-for-now-decoding-america-podcast",
-      "published": "Wed, 09 Dec 2026 05:32:30 GMT",
+      "title": "Fed raises rates despite Trump's push for cuts",
+      "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+      "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "published": "Wed, 09 Dec 2026 14:46:30 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "AI chip export controls added to defense bill with days before possible shutdown",
+      "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+      "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "published": "Wed, 09 Dec 2026 19:43:36 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
+      "summary": "<p>Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill\">US House approves stopgap funding measure</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up to the Breaking News US email</a></p></li></ul><p>At 10am ET <strong>we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations.</strong></p><p>The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "published": "Wed, 09 Dec 2026 19:42:10 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-      "summary": "<p>House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause</p><p>A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the <a href=\"https://www.theguardian.com/us-news/ng-interactive/2026/oct/10/havana-syndrome-mystery-cia-russia\">unexplained neurological condition</a> reported by hundreds US government employees overseas.</p><p>The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-      "published": "Wed, 09 Dec 2026 05:03:03 GMT",
+      "title": "House votes to avert shutdown, but Senate still pursuing a separate plan",
+      "summary": "The Republican-led chamber voted 344-74 to pass a continuing resolution.",
+      "link": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+      "published": "Wed, 09 Dec 2026 19:41:45 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "summary": "<p>Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year</p><p>The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months.</p><p>In a unanimous<strong> </strong>decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "published": "Wed, 09 Dec 2026 19:38:16 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years",
-      "summary": "Nancy Pelosi's farewell speech urged Democrats to keep fighting as she exits after 20 terms, passing the torch to Hakeem Jeffries and her legacy.",
-      "link": "https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years",
-      "published": "Tue, 08 Dec 2026 23:57:48 -0500",
+      "title": "Digital creators ask Congress to expand film and TV production tax credit to online studios",
+      "summary": "A group of digital creators including Drewski and the hosts of \"Good Mythical Morning\" sent a Wednesday letter to Congress pushing them to expand the proposed Hollywood tax credit legislation to digital-first production studios.  Fourteen content creators made the case that the exclusion of studios that produce content for online platforms puts digital creators at...",
+      "link": "https://thehill.com/blogs/in-the-know/6269598-digital-creators-push-hollywood-tax-credit/",
+      "published": "Wed, 09 Dec 2026 19:37:25 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+      "summary": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
+      "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 19:37:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+      "summary": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
+      "link": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win",
+      "published": "Wed, 09 Dec 2026 14:35:03 -0500",
       "source": "Fox News"
     },
     {
-      "title": "California Gun Ruling Could Impact Nine States, Reach Supreme Court Fight",
-      "summary": "A California federal appeals court ruling could pave the way for broader gun restrictions in nine Western states.",
-      "link": "https://www.newsweek.com/california-gun-ruling-could-impact-9-states-reach-supreme-court-fight-12806874",
-      "published": "Tue, 08 Dec 2026 23:55:47 -0500",
+      "title": "Top senators unveil strategy to move U.S. toward Medicare-for-all",
+      "summary": "Democrats will control Congress next year. They plan to work on health reforms — with an eye toward 2028.",
+      "link": "https://www.washingtonpost.com/health/2026/12/09/top-senators-unveil-strategy-move-us-toward-medicare-for-all/",
+      "published": "Wed, 09 Dec 2026 19:31:31 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+      "summary": "<p>The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville</p><p>A man was killed in Florida on Tuesday by an 18-year-old driver fleeing from Immigration and Customs Enforcement (ICE) agents, officials said.</p><p>The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville where ICE was conducting “enforcement activity”, the Florida highway patrol (FHP) said at a Wednesday afternoon press conference.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+      "published": "Wed, 09 Dec 2026 19:31:19 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Mike Pence says Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia",
+      "summary": "The former vice president criticized the president’s second-term policies, including his increasingly conciliatory approach to Beijing.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/09/mike-pence-says-jensen-huang-should-have-stayed-gone-lambastes-trump-over-nvidia/",
+      "published": "Wed, 09 Dec 2026 19:30:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Rubio calls Zelensky 'ungrateful' over critical remarks toward Trump",
+      "summary": "Secretary of State Marco Rubio on Wednesday accused Ukrainian President Volodymyr Zelensky of being “ungrateful” after the leader said he doesn’t believe the Trump administration wants Kyiv to win its war with Russia.  “I don't like hearing him make those comments. I think that, frankly, if in fact that's what President Zelensky has said about...",
+      "link": "https://thehill.com/homenews/administration/6269574-rubio-accuses-zelensky-ungrateful/",
+      "published": "Wed, 09 Dec 2026 19:29:15 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "After AOC's shocking exit, the left's 2028 pick could be ... Kamala Harris?",
+      "summary": "Alexandria Ocasio-Cortez surprised some political onlookers yesterday when she announced she’s running for Chuck Schumer’s New York Senate seat in 2028.",
+      "link": "https://thehill.com/opinion/robbys-radar/6269608-kamala-harris-2028-aoc/",
+      "published": "Wed, 09 Dec 2026 19:28:45 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 19:28:25 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Barack Obama's Warning for Democrats and What He's Willing to Risk",
+      "summary": "Democrats won majorities in both chambers of Congress in November. Yet, polling, as Obama pointed out, still looks mixed for them.",
+      "link": "https://www.newsweek.com/barack-obamas-warning-for-democrats-and-what-hes-willing-to-risk-12809930",
+      "published": "Wed, 09 Dec 2026 14:26:28 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+      "title": "Pelosi's Final Message to Democrats Is Worth Heeding",
+      "summary": "Hayes Brown, MS Now <br /> Nancy Pelosi, two-time speaker, and 20 year leader of House Democrats left an important challenge in her full farewell address before she retires after 20 terms.",
+      "link": "https://www.realclearpolitics.com/congress/links/pelosis-final-message-to-democrats-is-worth-heeding-2026-12-09",
+      "published": "Wed, 09 Dec 2026 13:24:10 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "MN Dems Built a System To Protect Illegals, Criminals",
+      "summary": "Zachary Faria, DC Examiner <br /> Minnesota Democrats refused to deport a criminal illegal immigrant, and now he has allegedly murdered a police chief.",
+      "link": "https://www.realclearpolitics.com/crime/links/mn-dems-built-a-system-to-protect-illegals-criminals-2026-12-09",
+      "published": "Wed, 09 Dec 2026 13:24:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Vance: Conservative, Communist or Raging Hypocrite?",
+      "summary": "Arwa Mahdawi, Guardian <br /> With Maga in its death throes, the vice-president’s self-serving speech last week said a lot about the Republican party’s identity crisis, writes Arwa Mahdawi",
+      "link": "https://www.realclearpolitics.com/jobs-and-labor/links/vance-conservative-communist-or-raging-hypocrite-2026-12-09",
+      "published": "Wed, 09 Dec 2026 13:24:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
+      "summary": "Donald Trump pushed for lower borrowing costs, but the Federal Reserve raised interest rates to fight stubborn inflation, clashing with Kevin Warsh.",
+      "link": "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans",
+      "published": "Wed, 09 Dec 2026 14:22:07 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump",
+      "summary": "The White House declassified Crossfire Hurricane files showing 13 FBI employees referred for misconduct over the Russia probe's \"thin\" evidence.",
+      "link": "https://www.foxnews.com/politics/russiagate-target-accuses-obama-era-fbi-jaw-dropping-bid-derail-trump-after-new-honey-pot-doc-dump",
+      "published": "Wed, 09 Dec 2026 14:21:37 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Fed raises rates again, defying Trump’s demand for a cut",
+      "summary": "The Federal Reserve raised interest rates for the second time in three months, pushing up borrowing costs on credit cards, car loans and business loans as it tries to cool inflation.",
+      "link": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+      "published": "Wed, 09 Dec 2026 19:11:45 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "What Latest Fed Rate Hike Means for Your Mortgage, Credit Cards and Savings",
+      "summary": "The Federal Reserve announced its latest interest rate hike, here's how it could impact mortgage rates, credit cards and savings.",
+      "link": "https://www.newsweek.com/fed-rate-hike-increase-money-impact-mortgage-savings-12806902",
+      "published": "Wed, 09 Dec 2026 14:10:48 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+      "published": "Wed, 09 Dec 2026 14:05:41 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Woman fatally shoots 2 girls outside Ohio elementary school, police say",
+      "summary": "A woman shot and killed two girls outside an elementary school in Columbus, Ohio, on Tuesday, according to police and local media reports.",
+      "link": "https://www.cbsnews.com/news/woman-fatally-shoots-girls-columbus-ohio-elementary-school-police/",
+      "published": "Wed, 09 Dec 2026 13:54:31 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Ohio mother fatally shoots 2 girls after fight involving her daughter, police say",
+      "summary": "The shooting occurred as a nearby elementary school was about to close for the day.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/09/ohio-mother-fatally-shoots-2-girls-after-fight-involving-her-daughter-police-say/",
+      "published": "Wed, 09 Dec 2026 18:52:18 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
+      "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "published": "Wed, 09 Dec 2026 18:46:56 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+      "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 18:46:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "House Democrats vote to limit committee chairs’ terms, a nod to new generation",
+      "summary": "The change is a small but significant acknowledgement from congressional Democrats’ old guard that voters are enthusiastic about new blood.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/09/house-democrats-vote-limit-committee-chairs-terms-nod-new-generation/",
+      "published": "Wed, 09 Dec 2026 18:44:27 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 18:30:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
       "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
       "link": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
-      "published": "Tue, 08 Dec 2026 23:55:34 -0500",
+      "published": "Wed, 09 Dec 2026 13:29:38 -0500",
       "source": "CBS News"
     },
     {
-      "title": "Senate unveils text of bill to avert shutdown",
-      "summary": "Senate leaders Tuesday night released the legislative text for a short-term funding measure, or continuing resolution, that also contains some health care provisions. Lawmakers are racing against the clock to pull a bipartisan deal together on funding extensions and some additional measures before a Friday deadline.  But senators had discussed attaching other major legislation including...",
-      "link": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
-      "published": "Wed, 09 Dec 2026 04:33:58 +0000",
-      "source": "The Hill"
+      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+      "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+      "published": "Wed, 09 Dec 2026 13:20:36 -0500",
+      "source": "NPR"
     },
     {
-      "title": "Trump's EPA Moves to Ease Reporting Rules on Cancer-Causing Chemicals",
-      "summary": "Trump's EPA wants to narrow what companies must reveal about 16 chemicals, including some that cause cancer.",
-      "link": "https://www.newsweek.com/trumps-epa-moves-to-ease-reporting-rules-on-cancer-causing-chemicals-12806867",
-      "published": "Tue, 08 Dec 2026 23:11:26 -0500",
+      "title": "FBI Warns AI Can Carry Out Cyberattacks in Hours That Take Humans Weeks",
+      "summary": "Cyberattacks that once took weeks can now be carried out in hours, an FBI official warned, as state-backed hackers adopt AI tools.",
+      "link": "https://www.newsweek.com/fbi-warns-ai-can-carry-out-cyber-attacks-in-hours-that-take-humans-weeks-12808907",
+      "published": "Wed, 09 Dec 2026 13:00:04 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "State Department responding to cyberattack on unclassified system",
-      "summary": "The State Department has shut down a global payment tool used by U.S. embassies following a cyberattack that could have compromised sensitive information about American government operations overseas. The breach occurred roughly two weeks ago and forced the department to take its Secure HTTP Internet File Transfer System (SHIFTS) offline, NBC News reported Tuesday, citing...",
-      "link": "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/",
-      "published": "Wed, 09 Dec 2026 03:53:29 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "How Google Helped Democrats Create a 'Blue Wave'",
-      "summary": "Robert Epstein, The Federalist <br /> We found that Google was suppressing conservative content and boosting left-wing content all year long leading up to the midterms.",
-      "link": "https://www.realclearpolitics.com/the-media-free-press/links/how-google-helped-democrats-create-a-blue-wave-2026-12-08",
-      "published": "Tue, 08 Dec 2026 21:48:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "AOC Knows a Determined Senator Can Remake Politics",
-      "summary": "John Nichols, The Nation <br /> The bold-yet-practical democratic socialist has the potential to be as transformative in the Senate as Zohran Mamdani has been in City Hall.",
-      "link": "https://www.realclearpolitics.com/congress/links/aoc-knows-a-determined-senator-can-remake-politics-2026-12-08",
-      "published": "Tue, 08 Dec 2026 21:48:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "A Republican Party for Working Americans",
-      "summary": "Vice President JD Vance, Wall St. Journal <br />",
-      "link": "https://www.realclearpolitics.com/jobs-and-labor/links/a-republican-party-for-working-americans-2026-12-08",
-      "published": "Tue, 08 Dec 2026 21:48:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
-      "summary": "Ana Navarro warned Secretary of State Marco Rubio that Latino voters will \"strike back hard\" if he runs in the 2028 presidential race over his silence on deportations.",
-      "link": "https://www.foxnews.com/media/ana-navarro-warns-marco-rubio-latino-voters-strike-back-hard-he-runs-2028",
-      "published": "Tue, 08 Dec 2026 22:30:31 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-      "summary": "<p>Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war</p><p>Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television ad in which he described himself as a combat veteran disgusted by Trump’s failure to serve in Vietnam and his disrespectful comments about prisoners of war.</p><p>In the ad, produced during the 2016 Republican presidential primary campaign by anti-Trump conservatives, Waltz introduced himself with his military rank, Lt Col, and said: “I’ve served multiple tours in Afghanistan as a special forces commander, and I’m here to tell you the truth about Donald Trump.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-      "published": "Wed, 09 Dec 2026 03:05:52 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "US agency ends requirement on employers reporting data on race, sex of workers",
-      "summary": "The Equal Employment Opportunities Commission (EEOC) voted Tuesday to eliminate a decades-old requirement that employers report the racial and gender makeup of their workforces, marking the latest step in the Trump administration’s crackdown on workplace diversity initiatives. The Republican-led commission voted 2-1 to finalize a rule ending what is known as EEO-1 reporting, which has...",
-      "link": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/",
-      "published": "Wed, 09 Dec 2026 03:02:48 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
       "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
       "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "published": "Wed, 09 Dec 2026 03:01:08 GMT",
+      "published": "Wed, 09 Dec 2026 15:29:27 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-      "summary": "The legislation does not require the administration to stop using its preferred name for the Defense Department, but it does prevent the change from becoming permanent.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
-      "published": "Wed, 09 Dec 2026 02:48:13 +0000",
-      "source": "Washington Post"
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published": "Wed, 09 Dec 2026 14:35:28 GMT",
+      "source": "CNBC"
     },
     {
-      "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
-      "summary": "Kingdom Tower in Riyadh was struck Tuesday, per AFP, as smoke rose from the landmark skyscraper amid a fresh wave of attacks by Yemen's Houthi rebels.",
-      "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
-      "published": "Tue, 08 Dec 2026 21:22:21 -0500",
-      "source": "Fox News"
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 13:08:04 GMT",
+      "source": "BBC News"
     },
     {
-      "title": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
-      "summary": "Rep. Alexandria Ocasio-Cortez of New York has been a leader among the Democrats’ young, progressive stars.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
-      "published": "Wed, 09 Dec 2026 02:20:33 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Pelosi bids farewell to Congress after nearly 40 years in the House",
-      "summary": "The former House speaker celebrated the swelling ranks of women in the chamber and urged a focus on working families.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/",
-      "published": "Wed, 09 Dec 2026 02:07:05 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "John Fetterman Says Midterms Made AOC 'Moderate,' Should Run for President",
-      "summary": "John Fetterman said Alexandria Ocasio-Cortez should run for president after announcing her bid for Senate, calling her \"moderate.\"",
-      "link": "https://www.newsweek.com/john-fetterman-aoc-senate-run-presidential-election-12806653",
-      "published": "Tue, 08 Dec 2026 21:05:03 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
-      "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
-      "link": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
-      "published": "Tue, 08 Dec 2026 20:21:24 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-      "published": "Tue, 08 Dec 2026 20:05:27 -0500",
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+      "published": "Wed, 09 Dec 2026 08:00:00 -0500",
       "source": "NPR"
     },
     {
-      "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-      "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "published": "Wed, 09 Dec 2026 01:03:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Trump administration makes strongest allegations yet that Nvidia chips were illegally sent to China",
-      "summary": "A Chinese electronics executive is accused of diverting billions of dollars worth of technology containing Nvidia AI chips to China, according to a newly unsealed indictment from the Justice Department. It's the clearest illegal smuggling charge yet from the Trump administration, even as the president continues to defend Nvidia CEO Jensen Huang. Ed O'Keefe has more details.",
-      "link": "https://www.cbsnews.com/video/trump-administration-makes-strongest-allegations-yet-nvidia-chips-illegally-sent-china/",
-      "published": "Tue, 08 Dec 2026 19:55:11 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "published": "Tue, 08 Dec 2026 23:29:03 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Congress scrambles to avoid government shutdown looming days away",
-      "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
-      "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-      "published": "Tue, 08 Dec 2026 23:16:52 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Civil rights watchdog votes to stop tracking data on race and sex",
-      "summary": "The decision marked the latest step by the Trump administration to upend civil rights enforcement.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/08/civil-rights-watchdog-stop-tracking-data-race-sex/",
-      "published": "Tue, 08 Dec 2026 23:00:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-      "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-      "published": "Tue, 08 Dec 2026 17:56:49 -0500",
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+      "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "published": "Wed, 09 Dec 2026 07:10:33 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:20:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:16:00 GMT",
-      "source": "MarketWatch"
     },
     {
       "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
@@ -306,48 +344,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 22:09:55 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "Steven Cheung to step down as Trump's White House communications director",
-      "summary": "Cheung's tenure has been marked by a combative relationship with the press, an approach that has earned him praise from Trump supporters.",
-      "link": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 22:03:43 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Mystery artists place Trump-Epstein statue in New York’s Times Square",
-      "summary": "The spray-painted bronze figures, which first appeared on the National Mall in Washington in late 2025, are now ensconced in a 16-foot-high plastic snow globe.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/08/mystery-artists-place-trump-epstein-statue-new-yorks-times-square/",
-      "published": "Tue, 08 Dec 2026 22:00:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Supreme Court grapples with Arizona voting laws that have 2028 implications",
-      "summary": "Justices show little sign of how they may rule on laws that can require citizenship proof at registration and allow the purging of suspected noncitizen names weeks before an election.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/",
-      "published": "Tue, 08 Dec 2026 21:44:14 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "What AOC's Senate run could mean for her political future",
-      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-      "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 21:24:03 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-      "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.<br />",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-      "published": "Tue, 08 Dec 2026 14:00:00 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
-      "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-      "published": "Tue, 08 Dec 2026 13:31:00 -0500",
-      "source": "NPR"
     },
     {
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -362,25 +358,9 @@
       "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
       "published": "Tue, 08 Dec 2026 16:48:19 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "published": "Mon, 07 Dec 2026 20:42:19 GMT",
-      "source": "CNBC"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23 17:01",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 70,
-      "incidents": 8,
-      "sp500": 7247.72,
-      "usd_czk": 22.356
-    },
     {
       "date": "2026-11-24 06:00",
       "threat_level": "MEDIUM",
@@ -641,6 +621,15 @@
       "incidents": 7,
       "sp500": 7257.08,
       "usd_czk": 22.575
+    },
+    {
+      "date": "2026-12-09 19:47",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 12,
+      "sp500": 7200.99,
+      "usd_czk": 22.475
     }
   ],
   "locations": [
@@ -659,11 +648,11 @@
       "name_en": "New York"
     },
     {
-      "key": "California",
-      "lat": 36.7783,
-      "lon": -119.4179,
-      "name_cs": "Kalifornie",
-      "name_en": "California"
+      "key": "Florida",
+      "lat": 27.6648,
+      "lon": -81.5158,
+      "name_cs": "Florida",
+      "name_en": "Florida"
     },
     {
       "key": "Wall Street",
@@ -673,33 +662,25 @@
       "name_en": "Wall Street"
     },
     {
-      "key": "Arizona",
-      "lat": 34.0489,
-      "lon": -111.0937,
-      "name_cs": "Arizona",
-      "name_en": "Arizona"
+      "key": "Ohio",
+      "lat": 40.4173,
+      "lon": -82.9071,
+      "name_cs": "Ohio",
+      "name_en": "Ohio"
     },
     {
-      "key": "Canada",
-      "lat": 56.1304,
-      "lon": -106.3468,
-      "name_cs": "Kanada",
-      "name_en": "Canada"
+      "key": "Minnesota",
+      "lat": 46.7296,
+      "lon": -94.6859,
+      "name_cs": "Minnesota",
+      "name_en": "Minnesota"
     },
     {
-      "key": "San Francisco",
-      "lat": 37.77,
-      "lon": -122.42,
-      "name_cs": "San Francisco",
-      "name_en": "San Francisco",
-      "auto": true
-    },
-    {
-      "key": "Cuba",
-      "lat": 21.5,
-      "lon": -79,
-      "name_cs": "Kuba",
-      "name_en": "Cuba",
+      "key": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24,
+      "name_cs": "Los Angeles",
+      "name_en": "Los Angeles",
       "auto": true
     },
     {
@@ -725,42 +706,26 @@
       "name_cs": "Čína",
       "name_en": "China",
       "auto": true
-    },
-    {
-      "key": "Afghanistan",
-      "lat": 33.9,
-      "lon": 67.7,
-      "name_cs": "Afghánistán",
-      "name_en": "Afghanistan",
-      "auto": true
-    },
-    {
-      "key": "Australia",
-      "lat": -25.3,
-      "lon": 133.8,
-      "name_cs": "Austrálie",
-      "name_en": "Australia",
-      "auto": true
     }
   ],
   "location_counts": {
-    "Florida": 75,
+    "Florida": 76,
     "Texas": 116,
-    "Washington": 142,
-    "New York": 102,
+    "Washington": 143,
+    "New York": 103,
     "California": 100,
     "Capitol": 39,
     "Border": 42,
-    "Los Angeles": 2,
-    "Wall Street": 106,
+    "Los Angeles": 1,
+    "Wall Street": 107,
     "Illinois": 14,
     "Colorado": 30,
     "Canada": 44,
     "Brazílie": 1,
-    "Ukrajina": 1,
-    "Rusko": 1,
+    "Ukrajina": 2,
+    "Rusko": 3,
     "Írán": 1,
-    "Čína": 2,
+    "Čína": 3,
     "Tchaj-wan": 1,
     "Japonsko": 1,
     "Pákistán": 1,
@@ -779,9 +744,9 @@
     "Mexico": 32,
     "Singapur": 1,
     "Chicago": 27,
-    "Ohio": 49,
+    "Ohio": 50,
     "Arizona": 34,
-    "Minnesota": 29,
+    "Minnesota": 30,
     "Virginia": 24,
     "Izrael": 1,
     "Austrálie": 1,
@@ -832,17 +797,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 142
+    "count": 143
   },
   "archive": [
-    {
-      "date": "2026-12-02 00:50",
-      "threat_level": "HIGH",
-      "security_status_cs": "Chyba při automatické analýze AI.",
-      "security_status_en": "Error during automated AI analysis.",
-      "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-      "forecast_en": "Failed to generate forecast."
-    },
     {
       "date": "2026-12-02 06:00",
       "threat_level": "MEDIUM",
@@ -946,29 +903,37 @@
       "security_status_en": "The United States faces an impending deadline to avert a government shutdown as Congress scrambles to negotiate funding. Meanwhile, the administration is pushing deregulation, changing EEOC rules, and increasing pressure on the central bank regarding interest rates. In the tech sector, concerns over illegal chip exports to China and cyberattacks on government systems are mounting.",
       "forecast_cs": "V nejbližších dnech se očekává intenzivní vyjednávání v Kongresu o odvrácení vládního shutdownu před pátečním termínem a přetrvávající volatilita v technologickém sektoru.",
       "forecast_en": "Intense congressional negotiations to avert a government shutdown ahead of Friday's deadline and persistent volatility in the tech sector are expected over the coming days."
+    },
+    {
+      "date": "2026-12-09 19:47",
+      "threat_level": "HIGH",
+      "security_status_cs": "Federální rezervní systém navzdory tlaku Bílé domu opět zvýšil úrokové sazby s cílem tlumit inflaci, což vyvolalo napětí s exekutivou. Kongres zároveň čelí blížícímu se termínu pro schválení financování vlády a odvrácení shutdownu, zatímco technologický sektor a dodavatelské řetězce čelí novým regulatorním výzvám.",
+      "security_status_en": "The Federal Reserve hiked interest rates once again to curb inflation despite intense White House pressure, creating friction with the administration. Meanwhile, Congress faces an imminent deadline to pass government funding and avert a shutdown, while the tech sector and supply chains navigate fresh regulatory challenges.",
+      "forecast_cs": "V nejbližších hodinách se očekává vyvrcholení snah Kongresu o schválení dočasného financování k odvrácení vládního shutdownu a reakce trhů na pokračující restriktivní politiku Fedu.",
+      "forecast_en": "The coming hours will likely see a climax in congressional efforts to pass stopgap funding to avert a government shutdown, alongside market reactions to the Fed's continued restrictive policy."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× MEDIUM, 2× HIGH.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 5× MEDIUM, 2× HIGH.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× MEDIUM, 3× HIGH.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 4× MEDIUM, 3× HIGH.",
   "market_data": {
     "sp500": {
-      "value": 7257.08,
-      "date": "2026-12-08",
+      "value": 7200.99,
+      "date": "2026-12-09",
       "cached": false
     },
     "dow": {
-      "value": 50738.8,
-      "date": "2026-12-08",
+      "value": 50381.02,
+      "date": "2026-12-09",
       "cached": false
     },
     "yield10y": {
-      "value": 5.0,
-      "date": "2026-12-08",
+      "value": 4.96,
+      "date": "2026-12-09",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.575,
-    "date": "2026-12-08"
+    "value": 22.475,
+    "date": "2026-12-09"
   }
 }

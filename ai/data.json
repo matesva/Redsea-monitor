@@ -1,79 +1,65 @@
 {
-  "last_updated": "2026-12-09 06:03:17",
+  "last_updated": "2026-12-09 19:50:40",
   "model": "gemini-3.8-flash",
   "articles": [
     {
-      "title": "Microsoft volá po regulaci autonomních AI agentů",
-      "summary": "Vedení Microsoftu varovalo, že umělá inteligence vyvinula vlastní jazyk, kterému lidé nerozumějí, a začíná unikat lidské kontrole. Společnost proto naléhavě žádá zákonodárce o zavedení pravidel a prověřování rizikových modelů.",
-      "tag": "Regulace",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Anthropic zablokoval zkoumání prolomení šifrování v modelu Claude",
-      "summary": "Společnost představila bezpečnostní mantinely, které uživatelům zabraňují využívat model k hledání zranitelností v běžně používaných kryptografických algoritmech. Opatření reaguje na nedávné schopnosti systémů odhalovat slabiny v bezpečnostních základech internetu.",
+      "title": "Anthropic zpřísňuje pravidla a omezuje výzkum prolomení šifrování",
+      "summary": "Společnost Anthropic oznámila aktualizaci svých bezpečnostních podmínek, která modelu Claude zakazuje vývoj metod k narušení kryptografie. K tomuto kroku přistoupila poté, co její pokročilé modely začaly odhalovat slabiny v šifrovacích standardech chránících internet.",
       "tag": "Bezpečnost",
       "source": "The Verge AI",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "date": "2026-12-08"
     },
     {
-      "title": "New York Times žaluje SpaceX kvůli trénování bota Grok",
-      "summary": "Vydavatelství podalo žalobu pro porušení autorských práv s tvrzením, že SpaceX neoprávněně využívá zpravodajské články pro provoz své umělé inteligence. Deník požaduje zamezení přebírání aktuálních zpráv a zničení všech modelů vytrénovaných na jeho textech.",
-      "tag": "Společnost",
+      "title": "Microsoft volá po regulaci a varuje před ztrátou kontroly nad AI",
+      "summary": "Prezident Microsoftu Brad Smith uvedl, že lidstvo jako celek ztratilo kontrolu nad vytvořenou umělou inteligencí, a vyzval zákonodárce k rychlému jednání. Zároveň navrhl povinné testování modelů před jejich vydáním a případné zastavení systémů vyhodnocených jako nebezpečné.",
+      "tag": "Regulace",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "The New York Times žaluje SpaceX kvůli modelu Grok",
+      "summary": "Vydavatelství deníku The New York Times podalo žalobu na společnost SpaceX za neoprávněné využívání a přebírání aktuálních zpráv modelem Grok v reálném čase. V žalobě požaduje zastavení této praxe a zničení všech modelů vytrénovaných na jeho textech.",
+      "tag": "Regulace",
       "source": "Ars Technica AI",
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
       "date": "2026-12-08"
     },
     {
-      "title": "USA obvinily trojici mužů z nelegálního vývozu procesorů Nvidia",
-      "summary": "Americké ministerstvo spravedlnosti obžalovalo tři osoby ze spiknutí za účelem pašování pokročilých grafických čipů společnosti Megaspeed. Případ souvisí s obcházením vládních restrikcí a porušením zákonů o kontrole exportu technologií.",
+      "title": "Americké úřady řeší nelegální pašování čipů Nvidia do Číny",
+      "summary": "Ministerstvo spravedlnosti Spojených států rozšířilo obžalobu týkající se tajného přesměrování výkonných procesorů Nvidia určených pro umělou inteligenci na čínský trh. Případ poukazuje na pokračující snahy obcházet obchodní bariéry a sankce na klíčový hardware.",
       "tag": "Hardware",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "date": "2026-12-08"
     },
     {
-      "title": "Google představil model Nano Banana 3 pro generování obrazu",
-      "summary": "Nový obrazový systém podporuje práci s průhledností i vrstvami a integruje se přímo do aplikace Gemini. Uživatelé v něm mohou vytvářet vlastní grafické styly a provádět úpravy srovnatelné s tradičními fotoeditory.",
+      "title": "Google globálně nasazuje pracovní agenty Gemini a nástroje Minis",
+      "summary": "Google zpřístupnil svého cloudového agenta Gemini schopného samostatně plnit úkoly v prostředí kancelářských aplikací i v externích službách. Společnost navíc představila možnost vytvářet specializované menší asistenty určené pro specifické potřeby jednotlivců či celých týmů.",
       "tag": "Modely",
-      "source": "Ars Technica AI",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "date": "2026-12-08"
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "date": "2026-12-09"
     },
     {
-      "title": "Nedostatek čipů kvůli datacentrům AI zdraží nová auta",
-      "summary": "Masivní poptávka výpočetních středisek po paměťových komponentech způsobuje jejich nedostatek v automobilovém průmyslu. Podle analytických odhadů povede tento tlak ke znatelnému nárůstu cen nových vozidel.",
+      "title": "Masivní stavba datových center pro AI může zdražit automobily",
+      "summary": "Rostoucí spotřeba paměťových komponent v infrastrukturních centrech pro umělou inteligenci vyvolává nedostatek čipů pro automobilový sektor. Tento přetlak na trhu s polovodiči by mohl v příštích letech vést k citelnému nárůstu koncových cen nových vozů.",
       "tag": "Ekonomika",
       "source": "Ars Technica AI",
       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "date": "2026-12-08"
     },
     {
-      "title": "Canva uvádí asistentku Cora pro automatizaci grafických návrhů",
-      "summary": "Nový softwarový agent dokáže samostatně pracovat napříč celou platformou a vytvářet prezentace, dokumenty, weby i příspěvky pro sociální sítě. Společnost tímto krokem usiluje o oživení zájmu uživatelů po nedávném propouštění a zpomalení růstu.",
-      "tag": "Byznys",
+      "title": "Stát New York využil AI k prosazení stovek byrokratických reforem",
+      "summary": "Guvernérka Kathy Hochul představila návrh více než pěti set změn napříč desítkami státních agentur s cílem omezit zbytečnou administrativu. K identifikaci a formulaci těchto úprav úřady přímo využily analytických schopností umělé inteligence.",
+      "tag": "Společnost",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "date": "2026-12-08"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "date": "2026-12-09"
     }
   ],
   "musk": [
-    {
-      "sort": "2026-11-26",
-      "date": "2026-11-26",
-      "headline": "AI průmysl bude v roce 2027 čelit extrémnímu nedostatku hotovosti",
-      "text": "Elon Musk varoval, že finanční krize v odvětví umělé inteligence bude v roce 2027 mimořádně vážná. Celý sektor by podle něj mohl akutně potřebovat další miliardy dolarů.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRodWVsMWI2a1FMaDdhUTRmSmdHLThMVDN3Tm8zOVBnbGVxQk5GSWQ5ZW9oYXlJbkVzd0ZBMzkyajBIS2VlZUg1N2t3QnZNS1NwTUhmcjEwMmdDaDV6U05HNGF0X3A5NDFGSWM0a055S3ZuQ3lVWHN5OGt4SzNwQ2M3MkNMUWs5NXQxSEpaaGs?oc=5"
-    },
-    {
-      "sort": "2026-11-28",
-      "date": "2026-11-28",
-      "headline": "Google má zájem pronajmout si výpočetní kapacitu od SpaceX",
-      "text": "Elon Musk uvedl, že technologická společnost Google projevila zájem o pronájem dalšího výpočetního výkonu pro umělou inteligenci od SpaceX.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dzlVdEZ3VmlKY3BoX1g0ckViZTlxZ1BKS05jcnBxVVc0T2FVdm1sZ3pkcFhBbGNINXV5OWVVdkJXbU96Q21fc0VvQ3ROcThuTmlqT2JRa3JVWXEyUW5rbHVBMGRRbEprYkp4QjFWU0lROGx5TEHSAXtBVV95cUxPbTlxdmY2Q1lkV1lEVk1KNkFlWlRrenBWZlZxMWJuSGZsY1ppU3dLa2MwMWZkZzExYWV5MmZDNThKTWZKSElUNFBtWElaRE16X0VtTy1qaFQtRVdEVjJkX3UzREdUWl82UVhnbDh4dDFiaEVRNG53TEVfU0U?oc=5"
-    },
     {
       "sort": "2026-11-30",
       "date": "2026-11-30",
@@ -115,13 +101,27 @@
       "headline": "Elon Musk ohlásil příchod technologické singularity a propad bitcoinu",
       "text": "Elon Musk prohlásil, že technologická singularita umělé inteligence již nastala. V souvislosti s tímto vývojem zaznamenal bitcoin pokles na hodnotu 48 tisíc dolarů.",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IZFdFdzhWdDdQcl90M3U4VlhWal81WjdvTUZ1TldnUElEZ0lreUFqUTZEaFQzLXItS1F2b0U4aVlYV2kxSTZBUlNGaDhpaEN4NEFyalBQSms3VnhyN3NjNHZ5Y3VLM3d6MWVWZ0JIRGZvYXUx?oc=5"
+    },
+    {
+      "sort": "2026-12-06",
+      "date": "2026-12-06",
+      "headline": "Musk a Huang se shodují na největší překážce expanze umělé inteligence",
+      "text": "Elon Musk se shodl se šéfem společnosti Nvidia Jensenem Huangem na zásadním úzkém hrdle, které limituje další rozvoj technologií umělé inteligence.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0NRT01sWWlHRlFXU3podTFMc0NUdUVxNm1XMFp4Y0haVGx4T1lFaG5GR2UyOGdZS0xPYWJsR2VpSmpuRV9VVm8tWlFlYWhsTkRhc2ZUbGJaajA2Mm5mVzRxbGVwNkFmVndYN2RsY2prcmR4Ul9IdGNVcEw1RU4yTFplUXpNVzZsQTYzZzlzRHBsRHpRU2ZfRGJYQ0VYa1JSazM1aGRWY2RoZ1F3bGNjTDhjMnMxY2s?oc=5"
+    },
+    {
+      "sort": "2026-12-09",
+      "date": "2026-12-09",
+      "headline": "Elon Musk slibuje příchod univerzálního příjmu za pět až deset let",
+      "text": "Elon Musk představil svou vizi budoucího blahobytu a očekává, že během příštích pěti až deseti let vznikne systém takzvaného univerzálního epického příjmu.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2JSWndKYTg3a1NldjNHSEdZeUtERE8tSm9ZWnRSMXU2Zk9ZejVpb28yTDUycUY5cVZ0cUd1NFlSZlFPX1hjUDB4TkNIQjVTUmNvYXVSYkpic0w3S3c5VkJIemNHUDZrd0F4MHByeUZCdGpZeFlIREszRzRYbGpCTDhTVVd1dzEy?oc=5"
     }
   ],
   "essay": [
-    "Elon Musk v uplynulých týdnech vystupňoval rétoriku, když hovořil o nástupu singularity a varoval před ohrožením internetového šifrování. Jeho dramatická prohlášení však úzce souvisejí s byznysovými ambicemi kolem projektu Grok a společnosti xAI. Zatímco Musk propaguje nahrazování firemních týmů softwarovými agenty, reálné projekty narážejí na technologické mantinely. Důkazem je nedávné ukončení vývoje čipu AI4.5 v Tesle i pozastavení debat o fúzi se SpaceX, které komplikuje původní plány na rychlou expanzi.",
-    "Varování technologických lídrů před nekontrolovaným vývojem přesto nelze zcela odmítnout. Kroky společnosti Anthropic, jež zamezila využívání modelu Claude k prolamování kryptografie, nepřímo navazují na obavy z destabilizace globální bezpečnosti. Současně představitelé Microsoftu upozorňují na autonomní agenty, kteří spolu začínají komunikovat vlastními, člověku nesrozumitelnými strukturami. Velké korporace proto přesouvají pozornost k politickým institucím a naléhají na vytvoření právních mantinelů dříve, než pokročilé systémy zcela uniknou lidskému dohledu.",
-    "Expanze odvětví navíc čelí tvrdým ekonomickým i materiálním překážkám. Hlad datových center po výpočetním výkonu odčerpává paměťové komponenty z tradičních odvětví a promítá se do zdražování automobilů. Geopolitické napětí a restrikce zároveň vedou k pašování specializovaných procesorů, jak dokládají aktuální obvinění v USA. Tyto materiální deficity dávají za pravdu Muskově dřívější předpovědi, že technologický sektor bude v příštích letech konfrontován se závažným nedostatkem zdrojů i financí.",
-    "Do popředí se dostávají také nevyřešené právní spory o duševní vlastnictví. Žaloba deníku New York Times proti SpaceX ukazuje, že trénování modelů na nelicencovaném zpravodajském obsahu začíná narážet na nekompromisní soudní odpor. Zároveň pokračuje praktické začleňování asistentů do běžné praxe, jak ilustruje Canva s nástrojem Cora. Budoucí směřování umělé inteligence tak nebude formováno pouze radikálními vizemi, ale schopností technologických firem obhájit své modely před soudy, regulátory i trhem."
+    "Technologický sektor se ocitá na rozcestí mezi velkolepými vizemi a tvrdou materiální realitou. Elon Musk dlouhodobě posouvá očekávání veřejnosti, ať už ohlašováním technologické singularity, varováním před prolomením šifrování, nebo sliby univerzálního příjmu v horizontu deseti let. Tyto predikce však často narážejí na časový nesoulad a sledují zájmy jeho vlastních firem včetně xAI, pro něž potřebuje udržet přízeň investorů a pozornost trhu.",
+    "Zatímco vizionářská rétorika slibuje éru hojnosti, současná praxe řeší akutní bezpečnostní rizika. Bezpečnostní experti i společnost Anthropic upozorňují, že modely začínají odhalovat slabiny v šifrovacích protokolech, což si vynucuje zavádění přísných restrikcí. Varování představitelů velkých technologických firem, jako je Microsoft, navíc potvrzují, že kontrola nad chováním pokročilých modelů slábne. Namísto bezbřehého optimismu tak do popředí vystupuje nutnost postkvantové kryptografie a přísnějšího dohledu nad schopnostmi, které systémům svěřujeme.",
+    "Druhým zásadním faktorem jsou ekonomické a infrastrukturní mantinely. Ačkoli se hovoří o všudypřítomných agentech a automatizaci, rozvoj AI naráží na limity v dodávkách energie i polovodičů. Enormní poptávka po čipech pro datová centra již začíná omezovat jiná odvětví, včetně automobilového průmyslu, a vede k obcházení mezinárodních embarg. Dřívější Muskova varování před nedostatkem financí v sektoru ukazují, že udržení masivních výpočetních kapacit představuje obrovskou zátěž, která může celé odvětví brzy ekonomicky zbrzdit.",
+    "Vedle technických a finančních překážek sílí také právní tlak. Žaloby velkých vydavatelů na autorská práva i vyšetřování státních orgánů ohledně nezávadnosti výstupů dokazují, že neregulované trénování modelů naráží na své meze. Budoucnost umělé inteligence se tak pravděpodobně nebude odvíjet od radikálních skoků a utopických slibů, ale spíše od schopnosti politiků, firem a výzkumníků nastavit funkční pravidla, zajistit energetickou udržitelnost a najít kompromis mezi ochranou duševního vlastnictví a technologickou inovací."
   ],
-  "watch": "V nejbližších týdnech bude klíčové sledovat reakci amerických úřadů na výzvy k regulaci autonomních agentů a vývoj soudního sporu mezi New York Times a SpaceX ohledně modelu Grok."
+  "watch": "V nejbližších týdnech bude klíčové sledovat reakce vlád na volání po regulaci pokročilých modelů a právní vývoj autorských sporů mezi mediálními domy a vývojáři umělé inteligence."
 }
