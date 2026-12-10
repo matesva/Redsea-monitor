@@ -1,94 +1,178 @@
 {
-  "last_updated": "2026-12-09T19:48:31Z",
+  "last_updated": "2026-12-10T06:01:38Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 68,
-    "security_status_cs": "Region čelí rostoucímu napětí spojenému s převzetím předsednictví Mercosuru Argentinou, která se potýká s politickými spory kolem údajů o chudobě a riziky pro rok 2027. Venezuela mezitím prochází složitými jednáními o dluzích, ropných licencích a návratu opozičních představitelů, zatímco bezpečnostní situace v Andském regionu zůstává nestabilní kvůli organizovanému zločinu.",
-    "security_status_en": "The region faces rising tensions linked to Argentina assuming the Mercosur presidency amid political disputes over poverty data and 2027 electoral risks. Meanwhile, Venezuela is navigating complex debt negotiations, oil license rollouts, and the return of opposition figures, while security conditions in the Andean region remain strained by organized crime.",
+    "security_status_cs": "Jižní čelí rostoucím bezpečnostním hrozbám, včetně atentátu na kolumbijského prezidenta a rozmachu organizovaného zločinu v Ekvádoru. Ekonomickou stabilitu regionu ovlivňují nové fiskální reformy v Brazílii a radikální kroky argentinského prezidenta Mileie na centrální bance, zatímco napětí v obchodu s USA vyvolává výkyvy u komodit jako je káva.",
+    "security_status_en": "South America is facing mounting security threats, including an assassination attempt on the Colombian president and surging organized crime in Ecuador. Regional economic stability is impacted by new fiscal reforms in Brazil and radical central bank changes by Argentine President Milei, while US trade tensions drive volatility in commodities like coffee.",
     "recommendations": [
       {
         "sector_cs": "Brazilský akciový trh (Bovespa, ETF EWZ)",
         "sector_en": "Brazilian Equities (Bovespa, EWZ ETF)",
         "action": "HOLD",
-        "reason_cs": "Brazilské trhy vyčkávají na vývoj politické situace a čelí strukturálním výzvám v oblasti sociální a institucionální stability.",
-        "reason_en": "Brazilian markets are awaiting political developments and facing structural challenges regarding social and institutional stability."
+        "reason_cs": "Schválení nových daní na velké technologické firmy a bankovní zisky vyvolává obavy investorů z rostoucího státního vlivu. Na druhou stranu fiskální snaha o úpravy udržuje trhy v rovnováze.",
+        "reason_en": "Approval of new taxes on big tech and bank profits raises investor concerns over state intervention. Conversely, ongoing fiscal adjustment efforts keep markets relatively balanced."
       },
       {
         "sector_cs": "Argentina (Merval, YPF, MercadoLibre)",
         "sector_en": "Argentina (Merval, YPF, MercadoLibre)",
-        "action": "HOLD",
-        "reason_cs": "Převzetí předsednictví Mercosuru a silná rétorika prezidenta Mileie udržují vysokou volatilitu, přičemž investoři přehodnocují politická rizika roku 2027.",
-        "reason_en": "Assuming the Mercosur presidency and President Milei's sharp rhetoric keep volatility high as investors reassess 2027 political risks."
+        "action": "BUY",
+        "reason_cs": "Prezident Milei prosadil radikální reformu centrální banky zakazující financování státu a nekonvenční těžba ropy prudce roste. To posiluje důvěru investorů v dlouhodobou stabilizaci.",
+        "reason_en": "President Milei successfully enacted a central bank reform banning state financing, and unconventional oil production is surging rapidly. This strengthens investor confidence in long-term stabilization."
       },
       {
         "sector_cs": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
         "sector_en": "Mining: Copper & Lithium (Southern Copper, SQM, Freeport)",
-        "action": "BUY",
-        "reason_cs": "Globální poptávka po technologických kovech a stabilní zájem o nerostné suroviny v Jižní Americe podporují dlouhodobý růstový potenciál.",
-        "reason_en": "Global demand for tech metals and stable interest in South American mineral resources support long-term growth potential."
+        "action": "HOLD",
+        "reason_cs": "Globální poptávka po strategických kovech zůstává silná, ale regionální politická rizika v Andách a neustálé bezpečnostní incidenty omezují výraznější růstový potenciál.",
+        "reason_en": "Global demand for strategic metals remains solid, but regional political risks in the Andes and persistent security incidents limit a stronger upside potential."
       },
       {
         "sector_cs": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
         "sector_en": "Oil & Energy (Petrobras, Ecopetrol, Chevron)",
         "action": "HOLD",
-        "reason_cs": "Návrat venezuelské ropy na trhy skrze americké licence a kolísání globálních cen energie vytvářejí smíšený výhled pro regionální producenty.",
-        "reason_en": "The return of Venezuelan oil via US licenses and global energy price fluctuations create a mixed outlook for regional producers."
+        "reason_cs": "Kolumbijský sektor čelí eskalujícím bezpečnostním rizikům po útoku na prezidentský vrtulník a venezuelští představitelé čelí americkému tlaku na dodržování dohod. To zvyšuje prémii za politické riziko.",
+        "reason_en": "The Colombian sector faces escalating security risks following the attack on the presidential helicopter, and Venezuelan actors face U.S. pressure regarding oil deals, increasing political risk premiums."
       },
       {
         "sector_cs": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
         "sector_en": "Agriculture & Food (JBS, Bunge, Cosan)",
-        "action": "HOLD",
-        "reason_cs": "Ceny kávy dosahují rekordních úrovní kvůli obavám z cel, avšak celkové trhy s komoditami čelí regulatorním a klimatickým tlakům.",
-        "reason_en": "Coffee prices are hitting record levels due to tariff concerns, though broader commodity markets face regulatory and climate pressures."
+        "action": "BUY",
+        "reason_cs": "Ceny kávy dosáhly rekordních úrovní v důsledku kolísavých celních hrozeb ze strany USA vůči Kolumbii, což nahrává maržím klíčových exportérů. Poptávka po jihoamerických plodinách zůstává robustní.",
+        "reason_en": "Coffee prices hit record highs amid volatile US tariff threats against Colombia, boosting margins for key exporters. Demand for South American agricultural products remains robust."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Jižní Americe má na tyto domácí a středoevropské tituly pouze zanedbatelný a nepřímý vliv.",
-        "reason_en": "South American developments have only a negligible and indirect impact on these domestic and Central European equities."
+        "reason_cs": "Dění v Jižní Americe má na české banky a energetiku minimální přímý vliv, pozornost se soustředí na domácí makroekonomická data a globální vývoj sazeb.",
+        "reason_en": "South American developments have minimal direct impact on Czech banks and utilities, with market attention focused instead on domestic macroeconomic data and global rate trends."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat zostření diplomatických debat v rámci Mercosuru pod argentinským vedením a pokračující sledování vývoje venezuelské dluhové restrukturalizace.",
-    "forecast_en": "Over the coming days, intensified diplomatic debates within Mercosur under Argentine leadership and continued monitoring of Venezuela's debt restructuring are expected.",
-    "forecast_review_cs": "Předchozí předpověď ohledně napětí v Mercosuru a venezuelské krize byla plně potvrzena dnešními zprávami o předání předsednictví a jednáních o dluzích.",
-    "forecast_review_en": "The previous forecast regarding Mercosur tensions and the Venezuelan crisis was fully confirmed by today's news on the presidency handover and debt negotiations."
+    "forecast_cs": "V nejbližších dnech lze očekávat zostření diplomatických debat v rámci Mercosuru pod argentinským vedením a pokračující sledování bezpečnostní situace v Kolumbii a Ekvádoru.",
+    "forecast_en": "Over the coming days, intensified diplomatic debates within Mercosur under Argentine leadership and continued monitoring of the security situation in Colombia and Ecuador are expected.",
+    "forecast_review_cs": "Předchozí předpověď se potvrdila, neboť Argentina formálně převzala předsednictví v Mercosuru a rozhořely se nové regionální diplomatické i bezpečnostní debaty.",
+    "forecast_review_en": "The previous forecast was confirmed as Argentina formally assumed the Mercosur presidency and new regional diplomatic and security debates intensified."
   },
   "articles": [
     {
-      "title": "Who Gets Paid in Venezuela’s Debt Deal",
-      "summary": "<p>Venezuela’s government counts US$237.5 billion of debt, and sanctions, courts and creditors must line up first. A guide to who is owed what and the dates ahead.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-debt-restructuring-who-gets-paid/\">Who Gets Paid in Venezuela’s Debt Deal</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/venezuela-debt-restructuring-who-gets-paid/",
-      "published": "Wed, 09 Dec 2026 19:19:16 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Five Banks Hold 75% of Venezuela’s Deposits",
-      "summary": "<p>Venezuela has 25 banks, but five hold three-quarters of deposits. A guide to locked reserves, two dollar prices and a US licence for four institutions.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-banking-system-explained-2026/\">Five Banks Hold 75% of Venezuela’s Deposits</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/venezuela-banking-system-explained-2026/",
-      "published": "Wed, 09 Dec 2026 19:19:08 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Bolivia Governor Urges Path to Airline Sale",
-      "summary": "<p>Juan Pablo Velasco of Santa Cruz wants Bolivia's troubled state airline put on a path to private owners, pointing to Argentina under Milei.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/bolivia-governor-urges-path-to-airline-sale/\">Bolivia Governor Urges Path to Airline Sale</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/bolivia-governor-urges-path-to-airline-sale/",
-      "published": "Wed, 09 Dec 2026 19:18:19 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Who Pumps and Buys Venezuela’s Oil in 2026",
-      "summary": "<p>Venezuela's oil flows again under US licences. Our guide covers output, buyers, the five licences, Citgo and the scenarios analysts name.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-oil-industry-2026-output-licences-buyers/\">Who Pumps and Buys Venezuela’s Oil in 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/venezuela-oil-industry-2026-output-licences-buyers/",
-      "published": "Wed, 09 Dec 2026 19:01:04 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-      "summary": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area.",
-      "link": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 17:57:24 +0000",
+      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+      "summary": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 05:06:15 +0000",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Occidental to Study Oil Area in Algeria",
+      "summary": "<p>The Houston company signed a joint study deal in Algiers. It does not yet grant production rights, and no spending figure has been published.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/occidental-sonatrach-el-ouabed-study/\">Occidental to Study Oil Area in Algeria</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/occidental-sonatrach-el-ouabed-study/",
+      "published": "Thu, 10 Dec 2026 04:36:13 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Rubio warns it would be 'very destructive' for Venezuela to break oil deals with the US",
+      "summary": "<p>\n\t   \t      <img alt=\"Rubio warned that Venezuela would face serious consequences if a future government broke the oil agreements signed with Washington.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112390/100x80/marcorubio.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         US Secretary of State Marco Rubio warned on Wednesday that it \"would be very destructive for Venezuela\" if a future government led by opposition leader María Corina Machado failed to honour the oil agreements reached between Washington and the government of acting President Delcy Rodríguez.</p>",
+      "link": "https://en.mercopress.com/2026/12/10/rubio-warns-it-would-be-very-destructive-for-venezuela-to-break-oil-deals-with-the-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Thu, 10 Dec 2026 04:33:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Ecuador Crime Yields Up to US$2.97bn a Year",
+      "summary": "<p>A new national risk study estimates that drug trafficking, extortion, illegal mining and other crimes in Ecuador generate up to US$2.97 billion a year.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/ecuador-crime-money-risk-study-2026/\">Ecuador Crime Yields Up to US$2.97bn a Year</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/ecuador-crime-money-risk-study-2026/",
+      "published": "Thu, 10 Dec 2026 04:29:00 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Venezuela Sees Monthly Inflation Below 5%",
+      "summary": "<p>The head of Venezuela's central bank expects monthly price rises of no more than 5% in 2027 and an end to the wide gap between exchange rates.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-central-bank-inflation-goal-2027/\">Venezuela Sees Monthly Inflation Below 5%</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/venezuela-central-bank-inflation-goal-2027/",
+      "published": "Thu, 10 Dec 2026 04:28:50 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Milei signs Central Bank reform banning it from financing the state",
+      "summary": "<p>\n\t   \t      <img alt=\"Milei signed the Central Bank charter reform barring it from financing the state, at a ceremony outside its headquarters in Buenos Aires.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112388/100x80/milei.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Argentine President Javier Milei on Wednesday signed into law a reform of the charter of the Central Bank of Argentina (BCRA) at a ceremony outside the bank's headquarters. The reform limits the bank's mandate to \"preserving the value of the currency\" and bars it from financing the public sector.</p>",
+      "link": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Thu, 10 Dec 2026 04:27:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Brazil's lower house approves tax on big tech and higher levy on banks",
+      "summary": "<p>\n\t   \t      <img alt=\"Brazil's Chamber of Deputies approved a bill taxing big tech revenue and raising the levy on bank profits as part of a new fiscal adjustment.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112384/100x80/brasil.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Brazil's Chamber of Deputies on Wednesday night approved the bill implementing the revenue-raising part of the new stage of President Luiz Inácio Lula da Silva's fiscal adjustment, creating a 5% tax on the revenue of large digital platforms in the country and raising the levy on bank profits from 20% to 25%. The government expects to raise some 18 billion reais in 2027. The bill now goes to the Senate.</p>",
+      "link": "https://en.mercopress.com/2026/12/10/brazil-s-lower-house-approves-tax-on-big-tech-and-higher-levy-on-banks?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Thu, 10 Dec 2026 04:14:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 04:08:43 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "summary": "Hezbollah supporters clashed overnight with riot police near Beirut's Grand Serail, the official HQ of Lebanon's PM.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 01:16:11 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+      "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 01:15:44 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "‘Kirchnerite charter, out!’ – Milei hails Central Bank charter reform with rally",
+      "summary": "<p><img alt=\"Images from President Javier Milei's event at the Central Bank on December 9, 2026.\" src=\"https://fotos.perfil.com/2026/12/10/trim/540/304/images-from-president-javier-mileis-event-at-the-central-bank-on-december-9-2026-2374381.jpg\" /></p>President holds election-style rally, sings in the rain with Las Fuerzas del Cielo after removing Kirchner-era plaque from Central Bank; While presenting the institution’s new charter, he declares an end to “decadence and the money-printing machine.”\n <a href=\"https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml",
+      "published": "Wed, 09 Dec 2026 23:44:00 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Colombia president says his helicopter targeted in drone attack",
+      "summary": "<p>One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto</p><p>Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured.</p><p>In <a href=\"https://x.com/ABDELAESPRIELLA/status/2130760434651172944\">a video</a> posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where criminal groups have a strong presence.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+      "published": "Wed, 09 Dec 2026 23:29:12 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 22:27:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "summary": "<p>Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour</p><p>Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire.</p><p>Haitians on the run told the Associated Press on Wednesday that they walked for several days to flee heavy shooting and drone attacks, saying that gangs were beating people and charging them money as they tried to leave.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "published": "Wed, 09 Dec 2026 22:21:04 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Argentina’s industrial output fell 2.7% year-on-year in October, reports INDEC",
+      "summary": "<p><img alt=\"Workers at a factory in Argentina STOCK\" src=\"https://fotos.perfil.com/2026/06/18/trim/540/304/workers-at-a-factory-in-argentina-stock-2264289.jpg\" /></p>Eight of the 16 manufacturing sectors recorded lower output than in October 2025, according to INDEC data; Construction activity also contracted, falling 3.2 percent year-on-year.\n <a href=\"https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/economy/argentinas-industrial-output-fell-27-year-on-year-in-october-reports-indec.phtml",
+      "published": "Wed, 09 Dec 2026 21:46:22 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Colombian president's helicopter targeted in drone strike, one dead",
+      "summary": "<p><img alt=\"Abelardo de la Espriella \" src=\"https://fotos.perfil.com/2026/06/22/trim/540/304/abelardo-de-la-espriella-2266582.jpg\" /></p>Abelardo de la Espriella said Wednesday that his helicopter was targeted in a drone attack near the border with Ecuador, killing one person and seriously injuring another.\n <a href=\"https://www.batimes.com.ar/news/latin-america/colombian-presidents-helicopter-targeted-in-drone-strike-one-dead.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/latin-america/colombian-presidents-helicopter-targeted-in-drone-strike-one-dead.phtml",
+      "published": "Wed, 09 Dec 2026 21:36:18 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Argentina's unconventional oil production now almost triple conventional output",
+      "summary": "<p><img alt=\"YPF plant at Vaca Muerta.\" src=\"https://fotos.perfil.com/2026/12/09/trim/540/304/ypf-plant-at-vaca-muerta-2374231.jpg\" /></p>Unconventional crude extraction rose 24.9% year-on-year in October, while conventional production fell 8.1%, reports INDEC; Overall mining output increased 8.8%. <a href=\"https://www.batimes.com.ar/news/economy/argentinas-unconventional-oil-production-now-almost-triple-conventional-output.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/economy/argentinas-unconventional-oil-production-now-almost-triple-conventional-output.phtml",
+      "published": "Wed, 09 Dec 2026 20:37:52 GMT",
+      "source": "Buenos Aires Times"
     },
     {
       "title": "Milei accuses Catholic University of politicising poverty data and calls its director a \"liar\"",
@@ -96,48 +180,6 @@
       "link": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:09:00 GMT",
       "source": "MercoPress"
-    },
-    {
-      "title": "J.P. Morgan drops Argentina from its preferred markets for 2027 citing election risk",
-      "summary": "<p>\n\t   \t      <img alt=\"J.P. Morgan has removed Argentina from its list of preferred Latin American markets for 2027, citing election-related uncertainty and macroeconomic risks.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112376/100x80/jpmorgan.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         US investment bank J.P. Morgan has dropped Argentina from its list of preferred Latin American markets for 2027, citing doubts over the economy, the government's ability to meet its financial commitments and uncertainty surrounding next October's presidential election.</p>",
-      "link": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Wed, 09 Dec 2026 17:03:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
-      "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-      "published": "Wed, 09 Dec 2026 16:58:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Does the world still need OPEC?",
-      "summary": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:41:33 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-      "summary": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:22:45 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
-      "summary": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer.",
-      "link": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:08:01 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Latin America was world's most dangerous region for journalists in 2026, RSF warns",
-      "summary": "<p><img alt=\"Front cover of the 2026 Reporters Without Borders report.\" src=\"https://fotos.perfil.com/2026/12/09/trim/540/304/front-cover-of-the-2026-reporters-without-borders-report-2373896.jpg\" /></p>Thirty-five journalists were killed this year because of their work, press freedom organisation Reporters Without Borders reveals in its annual review. <a href=\"https://www.batimes.com.ar/news/culture/latin-america-was-worlds-most-dangerous-region-for-journalists-in-2026-rsf-warns.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/culture/latin-america-was-worlds-most-dangerous-region-for-journalists-in-2026-rsf-warns.phtml",
-      "published": "Wed, 09 Dec 2026 13:03:19 GMT",
-      "source": "Buenos Aires Times"
     },
     {
       "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
@@ -154,13 +196,6 @@
       "source": "France 24"
     },
     {
-      "title": "Milei floats sovereign bond buyback after Argentina debt rout",
-      "summary": "<p><img alt=\"Milei speech Bloomberg interview NYC\" src=\"https://fotos.perfil.com/2026/09/25/trim/540/304/milei-speech-bloomberg-interview-nyc-2333727.jpg\" /></p>President says his government could explore a sovereign bond buyback if bond prices drop to levels he considers excessively low; No concrete plan, timeline, or funding source outlined.\n <a href=\"https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/economy/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout.phtml",
-      "published": "Tue, 08 Dec 2026 22:01:58 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
       "title": "Trump appears to forget US midterm elections have already happened",
       "summary": "Eighty-year-old US President Donald Trump has sparked renewed speculation about his cognitive health after appearing to forget that the US midterm elections had already happened. Some internet users even questioned whether the viral clip was AI-generated. But the video is real, and Trump appeared to acknowledge the Republican defeat earlier in the very same speech. Whether this was a slip of the tongue, confusion between two elections or an actual memory lapse is unclear, as Vedika Bahl explains in Truth or Fake.",
       "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
@@ -173,20 +208,6 @@
       "link": "https://latinamericareports.com/persecution-continues-against-venezuela-union-members-demanding-better-wages/15803/",
       "published": "Tue, 08 Dec 2026 20:33:34 +0000",
       "source": "Latin America Reports"
-    },
-    {
-      "title": "Brazil's foreign ministry evacuated over threat by man outside its Brasília headquarters",
-      "summary": "<p>\n\t   \t      <img alt=\"The man's identity and the motive for his threat have not been disclosed.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112371/100x80/canc.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Brazil's Ministry of Foreign Affairs was evacuated as a precaution on Tuesday and the Esplanade of Ministries, the broad avenue in Brasília that houses the seats of the country's political power, was closed to traffic after a man threatened to set himself on fire outside the Itamaraty Palace, the ministry's headquarters. The man eventually surrendered to police.</p>",
-      "link": "https://en.mercopress.com/2026/12/08/brazil-s-foreign-ministry-evacuated-over-threat-by-man-outside-its-brasilia-headquarters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Tue, 08 Dec 2026 18:16:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-      "summary": "<p>\n\t   \t      <img alt=\"British Minister for Latin America Chris Elmore meets with Venezuelan officials in Caracas during his visit, the first by a UK minister to the country in 16 years.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112369/100x80/ukven.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         The Venezuelan government raised the return of the 31 tonnes of gold the country holds at the Bank of England during a visit to Caracas by British Minister for Latin America Chris Elmore, the first UK minister to travel to Venezuela in 16 years.</p>",
-      "link": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:22:00 GMT",
-      "source": "MercoPress"
     },
     {
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
@@ -217,13 +238,6 @@
       "source": "France 24"
     },
     {
-      "title": "Diego Kravetz denies Santiago Caputo-SIDE links as he sets his sights on Lanús",
-      "summary": "<p><img alt=\"Diego Kravetz has gone from Milei’s SIDE intelligence agency to campaigning in Lanús.\" src=\"https://fotos.perfil.com/2026/12/08/trim/540/304/diego-kravetz-has-gone-from-mileis-side-intelligence-agency-to-campaigning-in-lanus-2373504.jpg\" /></p>After stepping down as operations secretary as Argentina's SIDE intelligence services, following Pope Leo XIV’s visit, the former Buenos Aires City police chief and security official is seeking to contest the 2027 mayoral election for the ruling party in Lanús.\n <a href=\"https://www.batimes.com.ar/news/argentina/diego-kravetz-denies-santiago-caputo-side-links-as-he-sets-his-sights-on-lanus.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/diego-kravetz-denies-santiago-caputo-side-links-as-he-sets-his-sights-on-lanus.phtml",
-      "published": "Tue, 08 Dec 2026 14:31:49 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
       "title": "Argentina assumes Mercosur presidency amid growing rift with Brazil",
       "summary": "<p>On December 4, Uruguayan President Yamandú Orsi formally handed over the Mercosur presidency to Argentinian President Javier Milei at the South American trading bloc’s summit in Montevideo.  Mercosur’s rotating leadership system means a temporary presidency normally lasts around six months.  Today’s handover took place amidst deepening divisions between Argentina and Brazil, two economic powerhouses within […]</p>\n<p>The post <a href=\"https://latinamericareports.com/argentina-assumes-mercosur-presidency-amid-growing-rift-with-brazil/15799/\">Argentina assumes Mercosur presidency amid growing rift with Brazil</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
       "link": "https://latinamericareports.com/argentina-assumes-mercosur-presidency-amid-growing-rift-with-brazil/15799/",
@@ -231,18 +245,11 @@
       "source": "Latin America Reports"
     },
     {
-      "title": "Horacio Marín: YPF chief tipped for a future role in Milei’s government",
-      "summary": "<p><img alt=\"Horacio Marín.\" src=\"https://fotos.perfil.com/2026/12/07/trim/540/304/horacio-marin-2373391.jpg\" /></p>Boss of state energy giant has won the confidence of Javier and Karina Milei, built up considerable political capital and emerged as a central figure in the government’s energy agenda. Some are already imagining him as a future Cabinet chief. <a href=\"https://www.batimes.com.ar/news/argentina/horacio-marin-ypf-chief-tipped-for-a-future-role-in-mileis-government.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/horacio-marin-ypf-chief-tipped-for-a-future-role-in-mileis-government.phtml",
-      "published": "Mon, 07 Dec 2026 21:51:26 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-      "summary": "<p>Online platform lays out in detail how white people tend to have better access to jobs and infrastructure</p><p>The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas.</p><p>They are one of only two Black families in the 20-flat building.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-      "published": "Mon, 07 Dec 2026 11:00:24 GMT",
-      "source": "The Guardian"
+      "title": "Families of Venezuela political prisoners call for liberation before Christmas",
+      "summary": "<p>As many as 400 political prisoners remain in jails despite amnesty announcements by the government.</p>\n<p>The post <a href=\"https://latinamericareports.com/families-of-venezuela-political-prisoners-call-for-liberation/15781/\">Families of Venezuela political prisoners call for liberation before Christmas</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
+      "link": "https://latinamericareports.com/families-of-venezuela-political-prisoners-call-for-liberation/15781/",
+      "published": "Mon, 07 Dec 2026 18:44:24 +0000",
+      "source": "Latin America Reports"
     },
     {
       "title": "Thousands take to Mexico's streets to protest electoral rules",
@@ -250,13 +257,6 @@
       "link": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
       "published": "Sun, 06 Dec 2026 20:35:09 GMT",
       "source": "France 24"
-    },
-    {
-      "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
-      "summary": "<p>After the rightwing’s seemingly inexorable surge across the continent, many of its leaders are starting to falter</p><p>Just a few weeks ago, the rightwing tsunami sweeping Latin America seemed unstoppable, with its biggest democracy, Brazil, poised to become the region’s 12th country to take a conservative turn in the past five years.</p><p>“We’re making tremendous progress in South America … So many of the countries [are] coming our way,” Donald Trump boasted last year shortly before <a href=\"https://www.theguardian.com/world/2025/aug/18/bolivia-presidential-election-preliminary-results\">Bolivia became the latest country to be engulfed by the “orange wave”</a> named after his bronzed complexion.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
-      "published": "Sun, 06 Dec 2026 15:11:22 GMT",
-      "source": "The Guardian"
     },
     {
       "title": "Exiled opposition leader Edmundo González returns to Venezuela",
@@ -301,17 +301,17 @@
       "source": "InSight Crime"
     },
     {
+      "title": "Sinaloa Cartel",
+      "summary": "<p><a href=\"https://insightcrime.org/mexico-organized-crime-news/sinaloa-cartel-profile/\">Sinaloa Cartel</a></p>\n<figure><img alt=\"Criminal group Sinaloa Cartel, Mexico.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"768\" src=\"https://i0.wp.com/insightcrime.org/wp-content/uploads/2026/07/Grupo-Criminal-Cartel-de-Sinaloa-Mexico.jpg?fit=1024%2C768&quality=100&ssl=1\" width=\"1024\" /></figure>\n<p>The Sinaloa Cartel: its history, its leaders, where it operates in Mexico, and the latest news about the Chapitos and Mayiza factions. All in this profile.</p>\n<p>The post <a href=\"https://insightcrime.org/mexico-organized-crime-news/sinaloa-cartel-profile/\">Sinaloa Cartel</a> appeared first on <a href=\"https://insightcrime.org\">InSight Crime</a>.</p>",
+      "link": "https://insightcrime.org/mexico-organized-crime-news/sinaloa-cartel-profile/",
+      "published": "Fri, 27 Nov 2026 18:17:39 +0000",
+      "source": "InSight Crime"
+    },
+    {
       "title": "Semiconductor chips are the new oil. Here's why",
       "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
       "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
       "published": "Thu, 26 Nov 2026 17:52:15 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-      "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
-      "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "published": "Tue, 24 Nov 2026 13:33:26 GMT",
       "source": "CNBC"
     },
     {
@@ -337,15 +337,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-22 13:55",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 68,
-      "incidents": 40,
-      "bovespa": 166376.44,
-      "brl_czk": 3.749
-    },
     {
       "date": "2026-11-23 06:00",
       "threat_level": "HIGH",
@@ -606,6 +597,15 @@
       "incidents": 40,
       "bovespa": 167458.77,
       "brl_czk": 3.951
+    },
+    {
+      "date": "2026-12-10 06:01",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 40,
+      "bovespa": 168112.33,
+      "brl_czk": 3.951
     }
   ],
   "locations": [
@@ -615,13 +615,6 @@
       "lon": -47.8828,
       "name_cs": "Brasília",
       "name_en": "Brasília"
-    },
-    {
-      "key": "Rio de Janeiro",
-      "lat": -22.9068,
-      "lon": -43.1729,
-      "name_cs": "Rio de Janeiro",
-      "name_en": "Rio de Janeiro"
     },
     {
       "key": "Buenos Aires",
@@ -636,6 +629,13 @@
       "lon": -70.6693,
       "name_cs": "Santiago",
       "name_en": "Santiago"
+    },
+    {
+      "key": "Lima",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "name_cs": "Lima",
+      "name_en": "Lima"
     },
     {
       "key": "Bogota",
@@ -687,6 +687,13 @@
       "name_en": "Atacama (lithium)"
     },
     {
+      "key": "Patagonia",
+      "lat": -41.8,
+      "lon": -68.9,
+      "name_cs": "Patagonie",
+      "name_en": "Patagonia"
+    },
+    {
       "key": "Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -701,11 +708,12 @@
       "name_en": "Washington, D.C."
     },
     {
-      "key": "Beijing",
-      "lat": 39.9042,
-      "lon": 116.4074,
-      "name_cs": "Peking",
-      "name_en": "Beijing"
+      "key": "New York",
+      "lat": 40.71,
+      "lon": -74,
+      "name_cs": "New York",
+      "name_en": "New York",
+      "auto": true
     },
     {
       "key": "California",
@@ -713,6 +721,14 @@
       "lon": -119.4,
       "name_cs": "Kalifornie",
       "name_en": "California",
+      "auto": true
+    },
+    {
+      "key": "Texas",
+      "lat": 31,
+      "lon": -99,
+      "name_cs": "Texas",
+      "name_en": "Texas",
       "auto": true
     },
     {
@@ -772,19 +788,11 @@
       "auto": true
     },
     {
-      "key": "China",
-      "lat": 35.9,
-      "lon": 104.2,
-      "name_cs": "Čína",
-      "name_en": "China",
-      "auto": true
-    },
-    {
-      "key": "London",
-      "lat": 51.5,
-      "lon": -0.12,
-      "name_cs": "Londýn",
-      "name_en": "London",
+      "key": "Lebanon",
+      "lat": 33.9,
+      "lon": 35.9,
+      "name_cs": "Libanon",
+      "name_en": "Lebanon",
       "auto": true
     },
     {
@@ -796,11 +804,11 @@
       "auto": true
     },
     {
-      "key": "Spain",
-      "lat": 40.4,
-      "lon": -3.7,
-      "name_cs": "Madrid",
-      "name_en": "Spain",
+      "key": "Peru",
+      "lat": -9.2,
+      "lon": -75.0,
+      "name_cs": "Peru",
+      "name_en": "Peru",
       "auto": true
     },
     {
@@ -813,35 +821,35 @@
     }
   ],
   "location_counts": {
-    "Brasilia": 132,
+    "Brasilia": 133,
     "Sao Paulo": 35,
     "Rio de Janeiro": 31,
-    "Buenos Aires": 130,
-    "Santiago": 108,
-    "Lima": 93,
-    "Bogota": 132,
-    "Caracas": 119,
-    "Quito": 89,
-    "La Paz": 67,
-    "Asuncion": 55,
-    "Washington": 132,
+    "Buenos Aires": 131,
+    "Santiago": 109,
+    "Lima": 94,
+    "Bogota": 133,
+    "Caracas": 120,
+    "Quito": 90,
+    "La Paz": 68,
+    "Asuncion": 56,
+    "Washington": 133,
     "New York": 1,
     "Texas": 1,
     "Colorado": 1,
-    "Kanada": 1,
-    "Mexiko": 2,
-    "Venezuela": 6,
-    "Brazílie": 5,
-    "Argentina": 6,
+    "Kanada": 2,
+    "Mexiko": 3,
+    "Venezuela": 5,
+    "Brazílie": 2,
+    "Argentina": 5,
     "Ukrajina": 1,
     "Rusko": 2,
     "Pákistán": 1,
     "Londýn": 1,
     "Paříž": 1,
     "Madrid": 1,
-    "Peru": 2,
-    "Bolívie": 4,
-    "Montevideo": 78,
+    "Peru": 1,
+    "Bolívie": 2,
+    "Montevideo": 79,
     "Falklands": 67,
     "Ohio": 1,
     "Michigan": 3,
@@ -849,7 +857,7 @@
     "Georgie (USA)": 1,
     "Maine": 1,
     "Indie": 1,
-    "Atacama": 27,
+    "Atacama": 28,
     "Beijing": 50,
     "Čína": 1,
     "Amazon": 85,
@@ -859,7 +867,7 @@
     "Ithaca (Cornell)": 2,
     "Írán": 1,
     "Berlín": 1,
-    "Panama": 20,
+    "Panama": 21,
     "Austrálie": 1,
     "Izrael": 1,
     "Detroit": 1,
@@ -871,7 +879,7 @@
     "Los Angeles": 1,
     "Paramaribo": 3,
     "Arizona": 1,
-    "Patagonia": 25,
+    "Patagonia": 26,
     "Somálsko": 1,
     "Atlanta": 1,
     "Georgetown": 13,
@@ -903,17 +911,9 @@
     "key": "Brasilia",
     "name_cs": "Brasília",
     "name_en": "Brasília",
-    "count": 132
+    "count": 133
   },
   "archive": [
-    {
-      "date": "2026-12-02 06:01",
-      "threat_level": "MEDIUM",
-      "security_status_cs": "Jižní Amerika se potýká s přetrvávajícími bezpečnostními výzvami, včetně přeshraničního organizovaného zločinu a politických napětí v Kolumbii a Venezuele, kde opozice mezitím představuje své plány na budoucí vládnutí. Regionální ekonomiky nadále čelí globálním tlakům na komoditním trhu, zejména v oblasti kávy a energetiky, zatímco úvěrové balíčky mezinárodních institucí stabilizují situaci v Argentině.",
-      "security_status_en": "South America faces persistent security challenges, including transnational organized crime and political tensions in Colombia and Venezuela, where the opposition has unveiled future governance plans. Regional economies continue to navigate global commodity market pressures, particularly in coffee and energy, while international financing packages help stabilize the situation in Argentina.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu komodit, zejména kávy a ropy, a zostřenou pozornost vůči politickým debatám v Argentině a Venezuele.",
-      "forecast_en": "Over the coming days, continued volatility in commodities, particularly coffee and oil, is expected alongside heightened focus on political debates in Argentina and Venezuela."
-    },
     {
       "date": "2026-12-03 06:02",
       "threat_level": "HIGH",
@@ -1017,13 +1017,21 @@
       "security_status_en": "The region faces rising tensions linked to Argentina assuming the Mercosur presidency amid political disputes over poverty data and 2027 electoral risks. Meanwhile, Venezuela is navigating complex debt negotiations, oil license rollouts, and the return of opposition figures, while security conditions in the Andean region remain strained by organized crime.",
       "forecast_cs": "V nejbližších dnech lze očekávat zostření diplomatických debat v rámci Mercosuru pod argentinským vedením a pokračující sledování vývoje venezuelské dluhové restrukturalizace.",
       "forecast_en": "Over the coming days, intensified diplomatic debates within Mercosur under Argentine leadership and continued monitoring of Venezuela's debt restructuring are expected."
+    },
+    {
+      "date": "2026-12-10 06:01",
+      "threat_level": "HIGH",
+      "security_status_cs": "Jižní čelí rostoucím bezpečnostním hrozbám, včetně atentátu na kolumbijského prezidenta a rozmachu organizovaného zločinu v Ekvádoru. Ekonomickou stabilitu regionu ovlivňují nové fiskální reformy v Brazílii a radikální kroky argentinského prezidenta Mileie na centrální bance, zatímco napětí v obchodu s USA vyvolává výkyvy u komodit jako je káva.",
+      "security_status_en": "South America is facing mounting security threats, including an assassination attempt on the Colombian president and surging organized crime in Ecuador. Regional economic stability is impacted by new fiscal reforms in Brazil and radical central bank changes by Argentine President Milei, while US trade tensions drive volatility in commodities like coffee.",
+      "forecast_cs": "V nejbližších dnech lze očekávat zostření diplomatických debat v rámci Mercosuru pod argentinským vedením a pokračující sledování bezpečnostní situace v Kolumbii a Ekvádoru.",
+      "forecast_en": "Over the coming days, intensified diplomatic debates within Mercosur under Argentine leadership and continued monitoring of the security situation in Colombia and Ecuador are expected."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 7× HIGH.",
   "market_data": {
     "bovespa": {
-      "value": 167458.77,
+      "value": 168112.33,
       "date": "2026-12-09",
       "cached": false
     },
@@ -1033,8 +1041,8 @@
       "cached": false
     },
     "usdbrl": {
-      "value": 5.6921,
-      "date": "2026-12-09",
+      "value": 5.6774,
+      "date": "2026-12-10",
       "cached": false
     }
   },
