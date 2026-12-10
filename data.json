@@ -1,129 +1,269 @@
 {
-  "last_updated": "2026-12-10T05:59:40Z",
+  "last_updated": "2026-12-10T21:42:36Z",
   "assessment": {
-    "threat_level": "HIGH",
-    "sentiment_score": 75,
-    "security_status_cs": "Bezpečnostní situace v regionu zůstává vysoce napjatá po sérii útoků Houthiů zaměřených na Saúdskou Arábii a pokračujících problémech v Hormuzském průlivu. Zintenzivnění úderů na Jemen a vnitřní krize v Íránu podtrhují nestabilitu klíčových energetických tras.",
-    "security_status_en": "The security situation in the region remains highly tense following a series of Houthi attacks targeting Saudi Arabia and ongoing disruptions in the Strait of Hormuz. The intensification of strikes on Yemen and Iran's domestic crisis underscore the instability of key energy routes.",
+    "threat_level": "CRITICAL",
+    "sentiment_score": 88,
+    "security_status_cs": "Bezpečnostní situace v regionu se nadále vyostřuje, přičemž Houthiové rozšířili útoky mimo Hormuzský průliv až na saúdská města a kotviště Spojených arabských emirátů. Íránská infrastruktura kolabuje pod vlivem americké blokády, což však zvyšuje riziko asymetrických útoků na globální námořní trasy.",
+    "security_status_en": "The security situation in the region continues to escalate, with the Houthis expanding attacks beyond the Strait of Hormuz to Saudi cities and UAE anchorages. Iran's infrastructure is collapsing under the US blockade, which, however, increases the risk of asymmetric attacks on global shipping lanes.",
     "recommendations": [
       {
         "sector_cs": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
         "sector_en": "Maritime Shipping (e.g. Maersk, Hapag-Lloyd, ZIM)",
         "action": "BUY",
-        "reason_cs": "Přetrvávající hrozby v Rudém moři a vysoké hodnoty indexů dry bulk zajišťují silné sazby za přepravu. Lodní společnosti těží z prodloužených tras kolem Afriky.",
-        "reason_en": "Persistent threats in the Red Sea and high dry bulk index values ensure strong freight rates. Shipping companies benefit from extended routes around Africa."
+        "reason_cs": "Přetrvávající útoky na tankery a lodní trasy udržují vysoké sazebníky přepravy a přinášejí dodatečné příjmy vlastníkům tonáže.",
+        "reason_en": "Persistent attacks on tankers and shipping routes maintain high freight rates and bring additional revenues to tonnage owners."
       },
       {
         "sector_cs": "Obranný průmysl (např. RTX, Lockheed Martin, BAE Systems)",
         "sector_en": "Defense Industry (e.g. RTX, Lockheed Martin, BAE Systems)",
         "action": "BUY",
-        "reason_cs": "Eskalace konfliktů na Blízkém východě a globální napětí udržují poptávku po obranných systémech a vojenském vybavení na maximu. Zbrojní společnosti profitují z dlouhodobých vládních kontraktů.",
-        "reason_en": "Middle East conflict escalations and global tensions keep demand for defense systems and military equipment at maximum levels. Defense contractors benefit from long-term government contracts."
+        "reason_cs": "Eskalace konfliktů na Středním východě a útoky balistickými střelami zajišťují dlouhodobě vysokou poptávku po protivzdušné obraně.",
+        "reason_en": "Escalation of conflicts in the Middle East and ballistic missile attacks ensure long-term high demand for air defense systems."
       },
       {
         "sector_cs": "Ropa a Plyn (např. Shell, BP, Chevron)",
         "sector_en": "Oil & Gas (e.g. Shell, BP, Chevron)",
-        "action": "HOLD",
-        "reason_cs": "Ceny ropy sice čelí obavám z globálního přebytku, ale geopolitická rizika a přerušení dodávek z Blízkého východu poskytují cenám pevnou podlahu. Doporučujeme vyčkat na jasnější makroekonomické signály.",
-        "reason_en": "While oil prices face concerns of a global glut, geopolitical risks and supply disruptions from the Middle East provide a strong price floor. We recommend holding and waiting for clearer macroeconomic signals."
+        "action": "BUY",
+        "reason_cs": "Narušení vývozu z Perského zálivu a útoky na infrastrukturu nadále podporují vysoké marže a cash-flow energetických gigantů.",
+        "reason_en": "Disruptions to Gulf exports and attacks on infrastructure continue to support high margins and cash flows for energy giants."
       },
       {
         "sector_cs": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
         "sector_en": "European Consumer & Automotive (e.g. Volvo, BMW)",
-        "action": "HOLD",
-        "reason_cs": "Zpoždění dodávek v důsledku delších námořních tras a rostoucí energetické tlaky vytvářejí mírný tlak na marže. Sektor se však stabilizuje.",
-        "reason_en": "Supply delays due to longer shipping routes and rising energy pressures create moderate margin pressure. However, the sector is currently stabilizing."
+        "action": "SELL",
+        "reason_cs": "Rostoucí náklady na logistiku a dodatečná rizika v námořní dopravě ohrožují dodavatelské řetězce a snižují marže.",
+        "reason_en": "Rising logistics costs and additional risks in maritime transport threaten supply chains and compress margins."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly vykazují stabilitu vůči blízkovýchodním otřesům, ale globální inflační tlaky a energetická nejistota omezují prostor pro výrazný růst. Bankovní sektor těží z úrokových sazeb.",
-        "reason_en": "Domestic equities show resilience to Middle Eastern shocks, but global inflationary pressures and energy uncertainty limit upside potential. The banking sector benefits from interest rate environments."
+        "reason_cs": "Domácí tituly jsou vůči přímým dopadům blízkovýchodního konfliktu imunnější, ale sledují globální makroekonomickou nervozitu.",
+        "reason_en": "Domestic equities are more immune to direct Middle East conflict impacts, but remain tied to global macroeconomic nervousness."
       },
       {
         "sector_cs": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "sector_en": "European blue-chips (e.g. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "action": "BUY",
-        "reason_cs": "Silná diverzifikace a expozice vůči rostoucímu obrannému sektoru a energetice poskytují těmto firmám dobrou ochranu proti aktuálním geopolitickým rizikům. Vynikající volba pro zajištění portfolia.",
-        "reason_en": "Strong diversification and exposure to the growing defense and energy sectors provide these firms with robust protection against current geopolitical risks. An excellent choice for portfolio hedging."
+        "reason_cs": "Energetické a zbrojní tituly v rámci indexu profitují z válečné konjunktury a kompenzují slabší průmyslové sektory.",
+        "reason_en": "Energy and defense equities within the index benefit from the wartime conjuncture and offset weaker industrial sectors."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu v lodní dopravě a energetickém sektoru kvůli pokračujícím útokům v regionu. Trhy budou nadále citlivě reagovat na jakékoliv zprávy o vojenské eskalaci kolem Íránu a Saúdské Arábie.",
-    "forecast_en": "In the coming days, persistent volatility in shipping and the energy sector is expected due to ongoing attacks in the region. Markets will remain sensitive to any news regarding military escalation around Iran and Saudi Arabia.",
-    "forecast_review_cs": "Předchozí předpověď o zvýšené ostražitosti v Rudém moři a volatilitě cen energií v důsledku úderů v Saúdské Arábii se plně potvrdila.",
-    "forecast_review_en": "The previous forecast regarding heightened vigilance in the Red Sea and energy price volatility due to strikes in Saudi Arabia was fully confirmed."
+    "forecast_cs": "V nejbližších dnech lze očekávat další volatilitu v energetickém sektoru a lodní dopravě kvůli rozšiřování útoků mimo Hormuzský průliv. Trhy budou nervózně sledovat reakce USA a Íránu na narůstající bezpečnostní incidenty.",
+    "forecast_en": "In the coming days, further volatility in the energy sector and shipping is expected due to the expansion of attacks beyond the Strait of Hormuz. Markets will anxiously monitor US and Iran responses to mounting security incidents.",
+    "forecast_review_cs": "Předchozí předpověď se potvrdila, neboť pokračující a eskalující útoky v regionu nadále drží trhy ve vysoké napjatosti a ovlivňují energetický i lodní sektor.",
+    "forecast_review_en": "The previous forecast was confirmed as ongoing and escalating attacks in the region continue to keep markets highly tense and impact the energy and shipping sectors."
   },
   "articles": [
     {
-      "title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
-      "summary": "Expectations of an oil glut continue to weigh on prices, leading to a reversal of an earlier climb as traders dismiss the latest Houthi attacks on Saudi Arabia and the absence of any progress in negotiations between the United States and Iran. At the time of writing, Brent crude was trading at $89.88 per barrel, and West Texas Intermediate was changing hands for $82 per barrel, as reports about ship-to-ship transfers in the Persian Gulf trump those of tanker attacks in the Strait of Hormuz that lifted prices earlier this month. “The continued…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html",
-      "published": "Wed, 09 Dec 2026 23:40:00 -0600",
+      "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
+      "summary": "U.S. LNG export capacity expansion could hit a wall in the medium term due to higher development costs and location limitations, the proponent of one of America’s newest LNG facilities warns. The current wave of U.S. LNG capacity expansion is significantly boosting global supply and offsetting part of the flows still blocked at the Strait of Hormuz. However, the next expansion wave could hit constraints, including high capital expenditures and limited places where new projects can be built, Vivek Chandra, chief executive of the proposed Gulfstream…",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
+      "published": "Thu, 10 Dec 2026 15:00:00 -0600",
       "source": "OilPrice"
     },
     {
-      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-      "summary": "Analysts say the row reflects longstanding tensions, heightened by the US-Israel war on Iran.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:03:17 +0000",
-      "source": "Al Jazeera"
+      "title": "More than 100 US mosques, Islamic schools targeted by bomb threats",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/more-50-us-mosques-islamic-schools-targeted-same-bomb-threat\" rel=\"bookmark\">\n<span class=\"field field-title\">More than 100 US mosques, Islamic schools targeted by bomb threats</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/mee-staff\" lang=\"lang\" title=\"View user profile.\">MEE staff</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-10T17:33:11+00:00\" title=\"10 December 2026 17:33 GMT\">Thu, 12/10/2026 - 17:33</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">There has been a 112 percent increase in anti-Muslim hate incidents over last year, advocacy group says</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"775\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"alt\" height=\"775\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Screenshot%202026-12-10%20at%202.53.35%E2%80%AFPM.png.jpg?itok=ud9_XA5j\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">The Islamic Society of Baltimore, in Maryland, is seen on the institution's website (Screengrab)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>Muslim-American civil society and advocacy groups are warning mosques, Islamic schools, and other Muslim institutions nationwide to be on high alert and report concerns to law enforcement after more than 100 sites received bomb threats potentially coming from a singular source.</p>\n\n<p>Both the Muslim Public Affairs Council (Mpac) and the Council on American Islamic Relations (Cair) are hosting virtual safety trainings for community members on Thursday.</p>\n\n<p>Some mosques cancelled congregational prayer services, while other sites went into lockdown when the threat was first received, according to email announcements sent to worshippers seen by Middle East Eye. </p>\n\n<p>The FBI is aware of the threats, and all institutions are working with local law enforcement, a community advocate told MEE.</p>\n\n<p>At least 50 sites received the following email, which the source also shared with MEE:</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>\"We are the terrorist group Doomsday Tomahawk, and we are writing to inform you that there are improvised explosive devices inside your building, a couple containing mercury, and many others containing RDX. Once they detonate, we will proceed to open fire on you and your children. Good luck.\"</p>\n\n<p>Variations on this message were previously sent to other sites. </p>\n\n<p>Little is known about the group except that it has been suspected of being behind the bomb threats made to European airlines last month. </p>\n\n<p>In an email on Wednesday, Mpac urged mosques to request increased patrols or security measures from law enforcement, review existing procedures, communicate effectively with congregants, and remain vigilant. </p>\n\n<h3>Increased security presence</h3>\n\n<p>The threats have so far not been deemed credible by investigators. But Muslim communities that have long faced <a href=\"https://www.mpac.org/cstp/#2026incidenttracker\">outsized hate incidents</a> are not taking chances. </p>\n\n<p>The Islamic Society of Baltimore, in Maryland, posted a message on Instagram on Wednesday telling worshippers not to panic if they see uniformed officers onsite. The mosque had received bomb threats earlier in the day.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/2026-12-06T221557Z_122500347_RC2M2PAPLNGU_RTRMADP_3_IRAN-CRISIS-FRIENDLY-FIRE-2.jpg.webp?itok=_jX0WEGC\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Congress drops plan to merge US and Israeli military elements, with caveats</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats\">Read More »</a>\n</div>\n\n<p>\"Over the next several days, you will see an increased security presence on campus. In addition, the Baltimore County Police Department will be making additional patrols and stops at ISB for the foreseeable future. These steps are there to keep every one of us safe, and we are grateful for this partnership,\" the message said.</p>\n\n<p>The state's governor, Wes Moore, said in a statement that \"all Marylanders deserve to feel safe and welcome everywhere\".</p>\n\n<p>\"I strongly condemn the recent threats and actions being made against our Muslim faith community in Maryland,\" he wrote. \"We will continue working with state and federal law enforcement agencies to keep people safe and we are in contact with local leaders to offer our continued support.\"</p>\n\n<p>The threats have targeted institutions in more than half a dozen states, from Arizona to Florida, and Michigan to Missouri. </p>\n\n<p>In Pennsylvania, Governor Josh Shapiro wrote on X on Wednesday: \"Threats like these against our Muslim communities are deeply disturbing - and Islamophobia and religious hatred of any kind have no place in our Commonwealth.\"</p>\n\n<p>\"As your Governor, I stand with our Muslim neighbors against this hate,\" he added. </p>\n\n<h3>Results of 'hateful political strategy'</h3>\n\n<p>The threats follow one of the worst years on record for anti-Muslim sentiment in the US.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>On Thursday, Cair offered a <a href=\"https://x.com/CAIRNational/status/2131028997920149775\">$5,000 reward</a> for any information \"leading to the arrest and conviction of the trespasser who left the severed heads of wild boars on the private property of the Abraham House of God, a Mississippi mosque under construction\".</p>\n\n<p>Just two weeks ago, two mosques in the Rio Grande Valley of Texas were <a href=\"https://www.middleeasteye.net/news/rights-group-calls-hate-crime-probe-after-two-texas-mosques-torched\">set ablaze</a> to a total loss.</p>\n\n<p>Last week, a Washington state mosque was <a href=\"https://www.king5.com/article/news/crime/man-accused-vandalizing-lynnwood-mosque-while-livestreaming-police-seek-publics-help/281-4246a40b-d148-4ef2-b1c8-a2be700be005\">smeared in faeces.</a> </p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/us-judge-strikes-down-trump-policy-detain-refugees-awaiting-green-card\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/2026-11-20T211548Z_1799983070_RC2UROAXVPSN_RTRMADP_3_USA-TRUMP-2.jpg.webp?itok=8UGc792n\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">US judge strikes down Trump policy of detaining refugees while awaiting Green Card</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/us-judge-strikes-down-trump-policy-detain-refugees-awaiting-green-card\">Read More »</a>\n</div>\n\n<p>Earlier this week, far-right provocateur Jake Lang <a href=\"https://www.fox32chicago.com/news/jake-lang-wheaton-protest-islamic\">burned a Quran</a> to protest against an Islamic school's expansion plans.</p>\n\n<p>On 4 December, Cair said it had documented <a href=\"https://www.cair.com/press_releases/breaking-cair-reports-sharp-spike-in-hate-targeting-u-s-mosques-with-70-incidents-this-year-alone/\">70 incidents</a> targeting Islamic places of worship nationwide in 2026 - and that was before the bomb threats came in.</p>\n\n<p>\"This represents a 112 percent increase over the 33 incidents the organization documented in 2025,\" the group said in a press release.</p>\n\n<p>\"American Muslims were said to be the boogeyman of the 2026 election cycle and our places of worship seem to be showing the results of that hateful political strategy. That said, American Muslims have not let this manufactured wave of hate prevent them from practicing their faith, engaging in politics, and contributing to our nation.\" </p>\n\n<p>Just before the 3 November midterm elections, Mpac described a \"coordinated campaign\" whereby a minority community is portrayed as a threat, followed by activists or media figures mounting public confrontations, at which point videos and allegations circulate online to amplify claims of criminality. </p>\n\n<p></p>\n\n<p>Those narratives are then used to call for more immigration enforcement, policing, surveillance, or federal intervention, its report said. </p>\n\n<p>\"As these right-wing provocateurs continue to target Muslim communities, it can contribute to a broader narrative of unrest that the Trump administration might cite to justify extraordinary federal action, such as a national emergency,\" Mpac warned.</p>\n\n<p>A <a href=\"https://www.middleeasteye.net/news/why-nearly-100-muslims-win-national-local-races-us-midterm-elections\">record number </a>of Muslim Americans won local, state and national elections. </p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/us-muslims\" hreflang=\"en\">US Muslims</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/more-50-us-mosques-islamic-schools-targeted-same-bomb-threat",
+      "published": "Thu, 10 Dec 2026 20:33:46 +0000",
+      "source": "Middle East Eye"
     },
     {
-      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-      "summary": "<p>Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought</p><p>Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence.</p><p>Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and Malmö, Sweden on behalf of a pro-Iranian “terrorist organisation”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-      "published": "Thu, 10 Dec 2026 05:00:18 GMT",
+      "title": "Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu premiership",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-parliament-approves-gadi-eisenkots-new-government-ending\" rel=\"bookmark\">\n<span class=\"field field-title\">Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu premiership</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Gadi Eisenkot's government has been approved in the <a href=\"https://www.middleeasteye.net/countries/israel\" target=\"_blank\">Israeli </a>parliament, ending Benjamin Netanyahu's tenure as prime minister.</p>\n\n<p>The leader of the Yashar party was able to pull together a broad coalition to oust the Likud leader and his far-right allies.</p>\n\n<p>On Thursday, the Knesset voted to accept the coalition - which includes ultra-Orthodox, secular nationalists, centre-left and right-wingers - as the new government.</p>\n\n<p>Speaking in the parliament prior to the vote, Eisenkot promised to \"fight terror on all fronts\" as prime minister, tackling both Hamas in Gaza and Iran.</p>\n\n<h3>Read more: <a href=\"https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership\">Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu premiership</a></h3>\n\n<div alt=\"breaking\" class=\"embedded-entity\">  <img alt=\"breaking\" height=\"855\" src=\"https://www.middleeasteye.net/sites/default/files/MEE%20BREAKING%20SLIDE_0_1.jpeg\" width=\"1400\" />\n\n</div>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-parliament-approves-gadi-eisenkots-new-government-ending",
+      "published": "Thu, 10 Dec 2026 20:27:14 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "summary": "<p>For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets</p><p>Nvidia CEO Jensen Huang expressed regret as he appeared before a classified hearing in Washington DC on Thursday after becoming embroiled in what US intelligence believes to be an international espionage scandal.</p><p>“I did not protect [my devices] the way the leader of a company like Nvidia must,” Huang said in his prepared statement before the committee, according to a copy of the testimony obtained by the Guardian. “I should have been more careful.”</p> <a href=\"https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+      "published": "Thu, 10 Dec 2026 20:24:42 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-      "summary": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 03:42:56 +0000",
+      "title": "Netanyahu is the master of the political comeback. Will this time be different?",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different\" rel=\"bookmark\">\n<span class=\"field field-title\">Netanyahu is the master of the political comeback. Will this time be different?</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/daniel-hilton\" lang=\"lang\" title=\"View user profile.\">Daniel Hilton</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-10T18:06:45+00:00\" title=\"10 December 2026 18:06 GMT\">Thu, 12/10/2026 - 18:06</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">The best weapon against Eisenkot's new government is the one he's least likely to use</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"788\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"Benjamin Netanyahu drinks water whilst giving a speech during a session at the Knesset in Jerusalem, 10 December 2026 (Abir Sultan/Reuters)\" height=\"788\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/netanyahu%20knesset%20vote%20out%20reuters.jpg.jpg?itok=GBUvXQ0M\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Benjamin Netanyahu drinks water whilst giving a speech during a session at the Knesset in Jerusalem, on 10 December 2026 (Abir Sultan/Reuters)</div>\n                  <div class=\"field field-field-wide-photo-video\">On</div>\n                  <div class=\"field field-body clearfix\"><p style=\"margin-bottom: 16px;\">Benjamin Netanyahu has, of course, been here before.</p>\n\n<p>The outgoing <a href=\"https://www.middleeasteye.net/countries/israel\">Israeli</a> prime minister has twice been ejected from his office on Balfour Street by voters, once in 1999 and again in 2021.</p>\n\n<p>Neither time did his election loss result in an end to his political career or his ability to snipe, shape and coerce from outside the corridors of power.</p>\n\n<p>It took him just a year to topple the last “government of change” that replaced him, picking off MPs from Naftali Bennett and Yair Lapid’s coalition and manufacturing crises that exposed its inherent weaknesses and contradictions.</p>\n\n<p>This time, Netanyahu again promises to “lead a vigorous opposition”. “I'm not giving up, I'll fight to the end,” he told supporters earlier this week.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>How effective he can be, however, is up for question.</p>\n\n<p>Yes, like the Bennett-Lapid administration, former army chief Gadi Eisenkot’s new government is another Frankenstein’s monster coalition of parties that bear little in common with each other.</p>\n\n<p>If anything, the introduction of ultra-Orthodox MPs from United Torah Judaism (UTJ) and the support of Palestinians in the Joint List only exacerbate tense contradictions.</p>\n\n<p>Eisenkot was unable to even stop a few rebel MPs in his own coalition from voting against the government on Thursday as it was sworn in.</p>\n\n<p>But the parliamentary mathematics are not favourable to Netanyahu.</p>\n\n<p>His bloc now contains 46 MPs in Israel’s 120-seat parliament, the Knesset. Including Bennett, whose act of right-wing <a href=\"https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt\">political harakiri</a> last week secured him a place in the opposition, that rises to 47 - still six fewer than in 2021 and far from the 61 seats needed to topple a government.</p>\n\n<p>“Netanyahu has no way of toppling the government. He just does not. He cannot really do anything with such a slim minority in the Israeli parliamentary system,” veteran Israeli political commentator Meron Rapoport tells Middle East Eye.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>“Netanyahu does not have many tools at his disposal at the moment.”</p>\n\n<h3>Under investigation</h3>\n\n<p>The Likud party leader may also find himself preoccupied.</p>\n\n<p>Netanyahu will face a deluge of investigations when out of office, on top of the corruption cases that have plagued him for years.</p>\n\n<p>An investigative committee is set to be formed next week to probe the 7 October 2023 Hamas-led attack on southern Israel and to what extent Netanyahu’s actions or inactions led to it.</p>\n\n<p>He also faces probes into “Qatargate”, where his senior advisors are accused of accepting cash from Doha to pursue the emirate’s interests, and a scandal over false military documents leaked to the German newspaper Bild that appear to have originated from the prime minister’s office.</p>\n\n<p>And then there is the issue of Netanyahu’s attempts to annul the election results using the Shin Bet intelligence service to falsely promote claims of fraud and foreign influence.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/israel-eisenkot-knesset-10-12-2026-afp.jpg.webp?itok=HYkdSPbJ\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority\">Read More »</a>\n</div>\n\n<p>“Once he leaves office, there will probably be more and more incriminating findings,” Eran Etzion, former deputy head of Israel’s National Security Council, tells MEE.</p>\n\n<p>“So, he's going to be very busy with a long list of attorneys and legal consultants. And since he's not prime minister, he's not going to get the kind of favours that he used to.”</p>\n\n<p>Netanyahu could hope that, in time, Eisenkot’s coalition will implode under the weight of its own contradictions.</p>\n\n<p>The new prime minister has promised UTJ he will push through a new quasi-constitutional law on compulsory military service, which <a href=\"https://www.walla.co.il/news/politics/383965138?utm_source=chatgpt.com\">reports suggest</a> will allow full-time yeshiva students exemption and cement ultra-Orthodox powers over the religious establishment.</p>\n\n<p>This, Etzion notes, is a “painful subject in Israeli society”, and many of Eisenkot’s allies and voters have campaigned fiercely to ensure ultra-Orthodox youths are enlisted alongside the rest of Israel’s Jewish population.</p>\n\n<p>“Eisenkot paid a very heavy price to the ultra-Orthodox, and it looks contrary to some of the coalition’s main commitments during the campaign,” says Etzion, who ran as a candidate with the Eisenkot-aligned Democrats party in the election.</p>\n\n<p>If this law is not passed to UTJ’s liking, it is likely that the party will vote against the budget, a critical threshold that the new government must pass within 145 days of taking office.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<h3>Targeting Palestinians</h3>\n\n<p>There are other potential traps ahead for the budget as well: Raam and the Joint List, parties representing Palestinian citizens of Israel, will have to vote for the budget as well, providing funds for settlements as well as the military that has waged carnage on Palestinian populations across Gaza and the occupied West Bank.</p>\n\n<p>Yet Rapoport says it’s likely that the most difficult elements of the budget will have been addressed already during coalition-building negotiations.</p>\n\n<p>“If the coalition can pass a budget that lasts for 18 months or two years, they could have a long time without a political crisis,” he says.</p>\n\n<p>The 19 MPs from Palestinian-majority parties may believe that it is worth voting for a budget that compromises their moral positions on the occupation and Gaza to lock Netanyahu and his religious-nationalist allies Itamar Ben Gvir and Bezalel Smotrich out of office.</p>\n\n<p>They could also secure far better funding, services and security for their much-neglected communities.</p>\n\n<blockquote>\n<p>'It would be really difficult for Netanyahu to create a moment where the Joint List are voting with the opposition to bring down the government'</p>\n\n<p><em>- Daniel Levy, former Israeli negotatior</em></p>\n</blockquote>\n\n<p>The problem, former Israeli negotiator Daniel Levy notes, is that the Joint List is unlikely to gain much credit for such boons as they are formally outside the government, but will face criticism for supporting an administration that will inevitably harm Palestinians.</p>\n\n<p>“They are really caught between a rock and a hard place. But it would be really difficult for Netanyahu to create a moment where the Joint List are voting with the opposition to bring down the government,” he tells MEE.</p>\n\n<p>For Netanyahu, this participation by Palestinian parties could be a vulnerability to exploit from the opposition.</p>\n\n<p>He retains the loyalty of major media outlets, such as Channel 14 and popular tabloid Israel Hayom, which Rapoport says “incite from morning to night against Arabs and against those who cooperate with Arabs”.</p>\n\n<p>This incitement campaign, which Rapoport believes is more vicious than at any time since the assassination of Yitzhak Rabin in 1995, could be used to delegitimise the government and pressure MPs within the coalition who are naturally hostile to Palestinians.</p>\n\n<p>It could also, he warns, provoke political violence and even assassination attempts against MPs or Eisenkot.</p>\n\n<p>Already, Netanyahu’s anti-Arab rhetoric has forced Eisenkot to exclude the Palestinian-majority parties from the official government.</p>\n\n<h3>Wielding influence</h3>\n\n<p>Netanyahu’s command over the media landscape is renowned, and two issues on the horizon will give him other opportunities to set the agenda.</p>\n\n<p>The US will urge Eisenkot to move to the second stage of US President Donald Trump’s Gaza peace plan by withdrawing Israeli troops from the Palestinian enclave and allowing an international force to take control.</p>\n\n<p>“To many Israelis - certainly those who voted for the right but also many who voted for the centrist parties - a withdrawal from Gaza will be symbolic as a defeat, even if Hamas lays down its arms,” says Rapoport.</p>\n\n<p>There is also mounting pressure from Washington and the international community to tackle Israeli settler violence in the West Bank.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/israel-new-government-ministers-record-Palestine\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/gadi-eisenkot-november-2026-israel-elections-reuters.jpg.webp?itok=ajW9sQtC\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Israel’s new government: Five key ministers and their records on Palestine</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/israel-new-government-ministers-record-Palestine\">Read More »</a>\n</div>\n\n<p>A confrontation between the military and armed settlers could have explosive social connotations, especially since there are settlers and former settlers within Eisenkot’s coalition.</p>\n\n<p>“I would say maybe the biggest challenge is whether the army units in the West Bank will obey. That should not be taken for granted,” warns Rapoport.</p>\n\n<p>Indeed, Netanyahu’s touch can be felt across the security establishment.</p>\n\n<p>Mossad and the Shin Bet, Israel’s foreign and domestic intelligence services, are both headed by Netanyahu loyalists.</p>\n\n<p>Commentators are divided on whether Netanyahu can continue to influence them once they are reporting to Eisenkot, but the Likud leader will nonetheless enjoy confidential security briefings as leader of the opposition.</p>\n\n<p>David Zini, the Shin Bet chief, has already proved his willingness to blatantly pursue Netanyahu’s political interests by backing claims of electoral fraud.</p>\n\n<p>Meanwhile, Mossad head Roman Gofman is <a href=\"https://www.timesofisrael.com/mossad-researchers-see-no-urgency-for-iran-strike-as-chief-pushes-military-action-report/amp/?utm_source=chatgpt.com\">reportedly pressing</a> for Israel to resume attacks on Iran, which would reignite Netanyahu’s regional forever wars that both suit his political narrative and would place further strain on military reservists, highlighting the ultra-Orthodox conscription conundrum.</p>\n\n<p>Eisenkot is believed to want to sack both figures. But, says Levy, “Netanyahu has people across the state security establishment”.</p>\n\n<p>“It's not just two guys. Once you remove them, the problem is not solved.”</p>\n\n<h3>To stay or to go?</h3>\n\n<p>There is a truism in Israeli politics that the only thing Netanyahu’s opponents have in common is the man himself.</p>\n\n<p>But he is certainly a galvanising figure, and it is notable that on Thursday an outgoing Likud minister told Netanyahu to stand down from his party and allow it a chance to join a unity government.</p>\n\n<p>A bill has begun to be pushed through the Knesset that <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-916103?utm_source=chatgpt.com\">would limit</a> anyone who has served eight consecutive years as prime minister from taking the office again without an eight-year gap in between.</p>\n\n<p>That, as well as provisions barring indicted figures from office, would disqualify Netanyahu.</p>\n\n<p>But it may prove unconstitutional, and the corruption cases against Netanyahu are in the balance after judges last month expressed doubts over the prosecution’s prospects.</p>\n\n<p>Netanyahu is 77. He has had health issues and earlier this year was treated for early-stage prostate cancer.</p>\n\n<p>His greatest chance of unravelling Eisenkot’s unwieldy coalition could be to retire from political life altogether and allow his opponents to turn on each other instead. Will he take it?</p>\n\n<p>“I'm not going home after a month or two,” he told supporters on Tuesday. “I will lead a vigorous opposition.”</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/analysis\" hreflang=\"en\">Analysis</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different",
+      "published": "Thu, 10 Dec 2026 20:23:34 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu's premiership",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership\" rel=\"bookmark\">\n<span class=\"field field-title\">Israeli parliament approves Gadi Eisenkot's new government, ending Netanyahu's premiership</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/sean-mathews\" lang=\"lang\" title=\"View user profile.\">Sean Mathews</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-10T15:04:04+00:00\" title=\"10 December 2026 15:04 GMT\">Thu, 12/10/2026 - 15:04</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">Opposition leader wins enough support to form coalition comprising wide range of parties</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"675\" type=\"image/webp\" width=\"1200\" />\n                  <img alt=\"alt\" height=\"675\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Eizenkot-December-2026-AFP.jpg.jpg?itok=onNYgDzj\" width=\"1200\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Former army chief Gadi Eisenkot is greeted by lawmakers after his speech at the Israeli parliament, the Knesset, in Jerusalem, on 10 December 2026 (Abir Sultan/Pool/AFP)<br />\n</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>Gadi Eisenkot's government has been approved in the <a href=\"https://www.middleeasteye.net/countries/israel\">Israeli </a>parliament, ending Benjamin Netanyahu's tenure as prime minister.</p>\n\n<p>The leader of the Yashar party was able to pull together a broad coalition to oust the Likud leader and his far-right allies.</p>\n\n<p>On Thursday, the Knesset voted to accept the coalition - which includes ultra-Orthodox, secular nationalists, centre-left and right-wingers - as the new government. The vote was 58 for and 50 against in the 120-seat parliament. </p>\n\n<p>Speaking in the parliament prior to the vote, Eisenkot promised to \"fight terror on all fronts\" as prime minister, tackling Hamas in Gaza, and Iran.</p>\n\n<p>\"Within five months, the government will approve a security strategy... We will prevent the Iranian regime from acquiring nuclear capability,\" he said.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>Eisenkot was able to deliver a rare blow to Netanyahu, who first served as prime minister of Israel from 1996 to 1999. He came to power in 2009 and remained in office until Thursday, with one brief interlude in opposition from June 2021 to December 2022. </p>\n\n<p>The parliament descended into chaos when Netanyahu took the podium to speak before the vote. He hurled insults at Eisenkot and slammed the members of parliament who are Palestinian citizens of Israel. </p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/netanyahu%20knesset%20vote%20out%20reuters.jpg.webp?itok=IJ_ot_VR\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Netanyahu is the master of the political comeback. Will this time be different?</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different\">Read More »</a>\n</div>\n\n<p>“You will not survive a week without them. They control you; you depend on them. They have veto power, and they are already using it,” he said. \"Ben-Gurion would never have done what you are doing,\" he said. </p>\n\n<p>Together, the United Arab List and Joint List parties hold 19 seats in Israel's parliament. Mansour Abbas's United Arab List voted in favour of Eisenkot's government despite not having joined his coalition. </p>\n\n<p>Joint List leader Yousef Jabareen said his party would not join Eisenkot's coalition, \"but we will certainly not be part of the opposition alongside Netanyahu, Ben-Gvir and Smotrich\".</p>\n\n<p>Eisenkot will have to focus on maintaining his coalition as well. He was able to oust Netanyahu from power by signing a coalition deal with United Torah Judaism, which previously backed Netanyahu.</p>\n\n<p>Eisenkot promised to exempt some Haredi Jews from the draft, a lightning rod issue in Israel where military service is mandatory. Israeli forces are deployed in Syria, Lebanon and Gaza, waging a genocide against Palestinians. </p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/israeli-elections\" hreflang=\"en\">Israeli Elections</a></div>\n            <div class=\"field field-field-coauthor\">\n              <div><a href=\"https://www.middleeasteye.net/users/alex-macdonald\" hreflang=\"en\">Alex MacDonald</a></div>\n          </div>\n        <div class=\"field field-field-coauthor-location\">\n              <div> </div>\n          </div>\n              <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership",
+      "published": "Thu, 10 Dec 2026 20:22:14 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "summary": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 20:12:28 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "China’s Crude Buying Spree May Be Short-Lived",
-      "summary": "China imported in November the highest volumes of crude oil since the start of the Middle East conflict, which disrupted flows through the Strait of Hormuz. Lower oil prices at the time when the shipments for November were arranged, most probably in August, and the rebound in oil exports through the Strait of Hormuz since late summer pushed Chinese crude oil imports in November up by 24% from October to 50.31 million tons, or the equivalent of 12.2 million barrels per day (bpd).  Import volumes this high were last seen in February 2026, just…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Crude-Buying-Spree-May-Be-Short-Lived.html",
-      "published": "Wed, 09 Dec 2026 19:00:00 -0600",
-      "source": "OilPrice"
+      "title": "Who pays for shipping’s cocaine problem?",
+      "summary": "<p>Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances recorded in 1,414 maritime seizure events in 2025 by CMCON, the International Centre for Research and Analysis Against Maritime …</p>\n</p>",
+      "link": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
+      "published": "Thu, 10 Dec 2026 19:46:00 +0000",
+      "source": "Splash247"
     },
     {
-      "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-      "summary": "US President Trump says US is \"winning the war with Iran\" and cannot \"bring home the troops and quit\".",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+      "summary": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
+      "link": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
+      "published": "Thu, 10 Dec 2026 19:29:04 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "What’s the impact of renewed violence in Somalia?",
+      "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 19:03:48 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Trump says US 'perhaps' attack Iran’s Pickaxe Mountain",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-perhaps-attack-irans-pickaxe-mountain\" rel=\"bookmark\">\n<span class=\"field field-title\">Trump says US 'perhaps' attack Iran’s Pickaxe Mountain</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>US President Trump has reiterated that the US could attack Iran’s Pickaxe Mountain.</p>\n\n<p>“We knocked out their weapons, we did sites that nobody thought were accessible”, Trump told reporters in the White House during a Hanukkah party.</p>\n\n<p>“We perhaps have another one to do: Pickaxe Mountain”.</p>\n\n<p>“I am guaranteeing you now, as president, Iran will not have a nuclear weapon”, Trump added.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-perhaps-attack-irans-pickaxe-mountain",
-      "published": "Wed, 09 Dec 2026 23:39:16 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Iranian embassy in London slams UK accusations of spying",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying\" rel=\"bookmark\">\n<span class=\"field field-title\">Iranian embassy in London slams UK accusations of spying</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The embassy has “strongly rejected” British allegations that a British-Iranian dual national spied on the UK Foreign Office at the behest of an Iran-based handler.</p>\n\n<p>“It emphasises that attributing an individual’s actions to the Iranian Government or its official institutions, without providing credible evidence, is unjustified,” the diplomatic mission said on X.</p>\n\n<p>“Regrettably, over recent years, the British Government has pursued a confrontational policy and adopted hostile measures against the Islamic Republic of Iran, contributing to growing mistrust and undermining bilateral relations,\" the embassy said.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying",
-      "published": "Wed, 09 Dec 2026 23:08:54 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
-      "summary": "The United States is reportedly seeking help from commodity traders to boost the outflow of crude from the Middle East amid continuing tanker attacks in the Strait of Hormuz. The report comes from Bloomberg and cites an unnamed Department of Energy official, in fresh evidence that the naval blockade and bombing of Iranian sites have not succeeded in the goal of subduing Tehran into reopening Hormuz. Since the United States and Israel first attacked Iran on February 28th, global crude oil supply has shrunk by some 2.8 billion barrels as well as…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html",
-      "published": "Wed, 09 Dec 2026 17:00:00 -0600",
+      "title": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power",
+      "summary": "On December 1, Ilham Aliyev visited the White House, where he and Donald Trump signed a Comprehensive Strategic Partnership Charter. Trump also used the occasion to permanently lift the Section 907 restrictions on US assistance to Azerbaijan. The same day, the two governments agreed to build the Alat Strategic Materials and Supply Chain Hub, a center on Azerbaijan's Caspian coast for storing and processing critical minerals from Central Asia.  Later this month, Aliyev will take his seat at the G20 summit in Miami as more than the leader of…",
+      "link": "https://oilprice.com/Geopolitics/Asia/Azerbaijan-Looks-Beyond-Oil-in-Its-Bid-to-Become-a-Eurasian-Middle-Power.html",
+      "published": "Thu, 10 Dec 2026 13:00:00 -0600",
       "source": "OilPrice"
     },
     {
-      "title": "Congress drops plan to merge US and Israeli military elements, with caveats",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats\" rel=\"bookmark\">\n<span class=\"field field-title\">Congress drops plan to merge US and Israeli military elements, with caveats</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>After months of back-and-forth between lawmakers in the House of Representatives and the Senate, a widely criticised provision fusing elements of the US and Israeli militaries in the annual defence budget has been dropped, the <a href=\"https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf\" target=\"_blank\">latest version</a> of the bill shows. </p>\n\n<p>It was made public late on Tuesday.</p>\n\n<p>Israel will not gain an \"executive agent\" inside the Pentagon or obligate the US military to share its own intelligence. Its weapons will also not be part of a co-production process with the Pentagon.</p>\n\n<p>These are not initiatives that are being halted. They were proposals for a new framework that would take the US-Israeli defence relationship to a new level.</p>\n\n<h3>Read more: <a href=\"https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats\">Congress drops plan to merge US and Israeli military elements, with caveats</a></h3>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"The Pentagon building is seen in Arlington, Virginia, on 9 October 2020 (Reuters/Carlos Barria)\" class=\"embedded-entity\">  <img alt=\"The Pentagon building is seen in Arlington, Virginia, on 9 October 2020 (Reuters/Carlos Barria)\" height=\"1080\" src=\"https://www.middleeasteye.net/sites/default/files/images-story/2026-12-06T221557Z_122500347_RC2M2PAPLNGU_RTRMADP_3_IRAN-CRISIS-FRIENDLY-FIRE-2.jpg\" width=\"1920\" />\n\n</div>\n\n    <figcaption>The Pentagon building is seen in Arlington, Virginia, on 9 October 2020 (Reuters/Carlos Barria)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/congress-drops-plan-merge-us-and-israeli-military-elements-caveats",
-      "published": "Wed, 09 Dec 2026 22:29:00 +0000",
-      "source": "Middle East Eye"
+      "title": "Navigator and Milaha line up world-first ammonia shipping pool",
+      "summary": "<p>New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the mid-sized gas carrier segment, with plans to establish what they describe as the world’s first …</p>\n</p>",
+      "link": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
+      "published": "Thu, 10 Dec 2026 18:46:13 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue",
+      "summary": "The U.S. naval blockade of Iran has deprived Tehran of more than $35 billion in oil revenue, according to Central Command chief Admiral Brad Cooper, who said Thursday that Iran is heading into 2027 with virtually no oil income left. That's quite a claim, considering Iran has been finding ways to get at least some of its oil and fuel to buyers despite the blockade. Cooper put the lost revenue at more than $25 billion in October. That estimate has grown by roughly $10 billion in less than two months, according to the military's calculations. \"Iran…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html",
+      "published": "Thu, 10 Dec 2026 12:30:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 18:26:24 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Israel learns from Iran wars, must prepare for future threats, IDF officers tell 'Post'",
+      "summary": "<img align=\"right\" alt=\" Iranian flags fly as fire and smoke from an Israeli attack on Sharan Oil depot rise, following Israeli strikes on Iran, in Tehran, Iran, June 15, 2025.  (photo credit: MAJID ASGARIPOUR/WANA/REUTERS)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1969,w_2966/672403\" title=\" Iranian flags fly as fire and smoke from an Israeli attack on Sharan Oil depot rise, following Israeli strikes on Iran, in Tehran, Iran, June 15, 2025.  (photo credit: MAJID ASGARIPOUR/WANA/REUTERS)\" /><br />If we ever make peace with Iran, we'll need to be ready for the next threat; each time we attack Iran, we improve our ability to target them effectively, the operations officers told the 'Post.'<br />",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-917782",
+      "published": "Thu, 10 Dec 2026 18:06:27 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Korea to support shipping companies relocating to Busan in 2027",
+      "summary": "Starting next year, support for shipping companies that have relocated to Busan will begin in earnest. The support will cover shipbuilding costs, rental and lease deposit costs to help employees settle in, and scholarships for their children. The Ministry of Oceans and Fisheries said on the 10th that it had worked with the Busan city ...",
+      "link": "https://www.hellenicshippingnews.com/korea-to-support-shipping-companies-relocating-to-busan-in-2027/",
+      "published": "Thu, 10 Dec 2026 18:00:53 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "summary": "Secretary of State Marco Rubio warned Venezuela’s opposition against cancelling oil deals negotiated by the U.S. if they win a future election. “We would counsel very strongly against it and if it undermines American interests, they would have a problem with us,” Rubio told reporters during a press conference at the State Department. The senior ...",
+      "link": "https://www.hellenicshippingnews.com/rubio-warns-venezuela-opposition-against-cancelling-u-s-oil-deals/",
+      "published": "Thu, 10 Dec 2026 18:00:47 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "<p>Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban-on-entries-from-eritrea\">Tell us: are you affected by UK’s ban on entries from Eritrea?</a></p><p></p></li></ul><p>All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations.</p><p>The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.</p><p>The picture on this article was changed on 10 December 2026 to better reflect the details of the story.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "published": "Thu, 10 Dec 2026 17:42:51 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "OOCL splashes $1.7bn on boxship dozen",
+      "summary": "<p>Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdings revealed in regulatory filings that OOCL had signed contracts with the Shanghai shipyard and China Shipbuilding Trading for a …</p>\n</p>",
+      "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "published": "Thu, 10 Dec 2026 17:32:01 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
+      "summary": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to signing an agreement to take over operations at Venezuela's Petrocarabobo 1 oil project, according to anonymous sources who spoke to Bloomberg. The deal could be announced before the end of December, although the terms are still being worked out. Venezuela's state-owned PDVSA currently operates the Orinoco Belt project with a 71% stake. Repsol and ONGC Videsh each own 11%, with Indian Oil and Oil India holding another 3.5% apiece. The proposed agreement would give the foreign…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html",
+      "published": "Thu, 10 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+      "summary": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
+      "link": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+      "published": "Thu, 10 Dec 2026 17:11:50 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "summary": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
+      "link": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+      "published": "Thu, 10 Dec 2026 16:37:56 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+      "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 16:34:04 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Hamas, Iran, settlements: Eisenkot's national security plans leave key questions unanswered",
+      "summary": "<img align=\"right\" alt=\"Yashar party chairman Gadi Eisenkot attends a plenum debate at the Knesset in Jerusalem, December 9, 2026. (photo credit: YONATAN SINDEL/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2378,w_3567/750009\" title=\"Yashar party chairman Gadi Eisenkot attends a plenum debate at the Knesset in Jerusalem, December 9, 2026. (photo credit: YONATAN SINDEL/FLASH90)\" /><br />Eisenkot pledges to dismantle Hamas's military and political power while implementing Trump's Gaza plan, a balancing act Netanyahu failed to achieve.<br />",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-917811",
+      "published": "Thu, 10 Dec 2026 16:30:56 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+      "summary": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
+      "link": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
+      "published": "Thu, 10 Dec 2026 16:30:55 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "WATCH: Gadi Eisenkot becomes prime minister as Knesset approves Israel's 38th government",
+      "summary": "<img align=\"right\" alt=\"Prime Minister Gadi Eisenkot is sworn into office, December 10, 2026. (photo credit: MARC ISRAEL SELLEM/THE JERUSALEM POST)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/750251\" title=\"Prime Minister Gadi Eisenkot is sworn into office, December 10, 2026. (photo credit: MARC ISRAEL SELLEM/THE JERUSALEM POST)\" /><br />Eisenkot: Loyalty will be to the kingdom, not the king • Netanyahu: Bringing down Iranian regime is top priority, will support mission from opposition<br />",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+      "published": "Thu, 10 Dec 2026 15:10:39 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Who are the 10 women set to make history in Eisenkot's record-breaking cabinet? - explainer",
+      "summary": "<img align=\"right\" alt=\"MK Liran Avisar Ben-Horin sits in a Knesset Arrangments Committee meeting on November 16, 2026. (photo credit: MARC ISRAEL SELLEM/THE JERUSALEM POST)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3392,w_5088/746736\" title=\"MK Liran Avisar Ben-Horin sits in a Knesset Arrangments Committee meeting on November 16, 2026. (photo credit: MARC ISRAEL SELLEM/THE JERUSALEM POST)\" /><br />More than half a century after Golda Meir became prime minister, Israel could have its first woman finance minister. Three women are also in line for a vote on military decisions.<br />",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784",
+      "published": "Thu, 10 Dec 2026 13:48:52 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Hunter Group kicks off move to Oslo main board",
+      "summary": "<p>Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board had approved plans to transfer its listing from Euronext Expand to Euronext Oslo Børs, targeting …</p>\n</p>",
+      "link": "https://splash247.com/hunter-group-kicks-off-move-to-oslo-main-board/",
+      "published": "Thu, 10 Dec 2026 12:22:00 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+      "summary": "India has relaxed rules for state-run oil companies Indian Oil Corp. Ltd., Bharat Petroleum Corp. Ltd. and Hindustan Petroleum Corp. Ltd. to charter Chinese- and Hong Kong-flagged, owned or operated vessels to transport crude oil, LPG and LNG from Persian Gulf ports amid the ongoing Middle East conflict, according to a government order. The finance ...",
+      "link": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/",
+      "published": "Thu, 10 Dec 2026 11:00:57 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+      "summary": "Six vessels in nine days have been struck by unknown projectiles while at anchor or in ship-to-ship transfer zones off the UAE’s east coast, five of them between December 4 and 6. This appears to be a new campaign by Iran to disrupt oil shipments after tankers have sailed through the Strait of Hormuz via ...",
+      "link": "https://www.hellenicshippingnews.com/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/",
+      "published": "Thu, 10 Dec 2026 11:00:55 +0000",
+      "source": "Hellenic Shipping News"
     },
     {
       "title": "Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
@@ -131,104 +271,6 @@
       "link": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/",
       "published": "Wed, 09 Dec 2026 22:15:43 +0000",
       "source": "Defense News"
-    },
-    {
-      "title": "Iranian oil minister calls US remarks on Iran’s oil ‘fantasies’",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iranian-oil-chief-dismisses-us-remarks-irans-oil-fantasies\" rel=\"bookmark\">\n<span class=\"field field-title\">Iranian oil minister calls US remarks on Iran’s oil ‘fantasies’</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>We earlier reported that US Secretary of State Marco Rubio said that Washington is defending global oil shipments through the Strait of Hormuz, and the only oil that is not leaving is Iranian.</p>\n\n<p>Iran’s acting oil minister Hamid Bovard responded to Rubio's remarks, saying that “Washington appears to be holding a bluster competition\".</p>\n\n<p>“The reality of Iran’s oil is different from these fantasies,” Bovard said in a post on X.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"zxx\">https://t.co/xnBZmeRMB9</p>\n— Hamid Bovard (@Bovard_ir) <a href=\"https://x.com/Bovard_ir/status/2130746426967708025?ref_src=twsrc%5Etfw\">December 9, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-oil-chief-dismisses-us-remarks-irans-oil-fantasies",
-      "published": "Wed, 09 Dec 2026 22:13:18 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Trump hints at another Iran strike at White House Hanukkah reception",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump attends a Hanukkah reception in the East Room of the White House on December 09, 2026 in Washington, DC. President Trump held the reception to celebrate the Jewish \"Festival of Lights\" holiday. (photo credit: Alex Wong/Getty Images)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2000,w_3000/750047\" title=\"US President Donald Trump attends a Hanukkah reception in the East Room of the White House on December 09, 2026 in Washington, DC. President Trump held the reception to celebrate the Jewish \"Festival of Lights\" holiday. (photo credit: Alex Wong/Getty Images)\" /><br />The president reiterated his pledge that Iran would not obtain a nuclear weapon and honored the families of Israeli-American soldiers Omer Neutra and Itay Chen.<br />",
-      "link": "https://www.jpost.com/international/article-917685",
-      "published": "Wed, 09 Dec 2026 22:12:26 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Before committing a methanol-fuelled ship to the Hong Kong–Piraeus route",
-      "summary": "Hong Kong and the Port of Piraeus have agreed to establish a green shipping corridor. For an owner considering a methanol-fuelled ship on that route, I would start with the fuel supply. Where can the ship bunker on a regular service, and can the supplier deliver the volumes the ship will need? Those answers matter ...",
-      "link": "https://www.hellenicshippingnews.com/before-committing-a-methanol-fuelled-ship-to-the-hong-kong-piraeus-route/",
-      "published": "Wed, 09 Dec 2026 22:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Baltic Dry Index Lingers at Over 2-Month High",
-      "summary": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, was up for a second session on Wednesday, rising by 0.6% to a fresh high since September 25 at 3,357 points. The capesize index, reflecting rates for vessels that typically carry around 150,000-ton cargoes, including iron ore and ...",
-      "link": "https://www.hellenicshippingnews.com/baltic-dry-index-lingers-at-over-2-month-high/",
-      "published": "Wed, 09 Dec 2026 22:00:57 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "DNV and NTUA highlight potential for nuclear propulsion in commercial shipping at Athens industry roundtable",
-      "summary": "Nuclear propulsion is most likely to reach commercial shipping first on ships with high power demand, high utilization and predictable routes, according to research presented at a roundtable held by DNV and the National Technical University of Athens (NTUA) in Athens on 1 December. The roundtable brought Greek shipowners and managers together with DNV specialists ...",
-      "link": "https://www.hellenicshippingnews.com/dnv-and-ntua-highlight-potential-for-nuclear-propulsion-in-commercial-shipping-at-athens-industry-roundtable/",
-      "published": "Wed, 09 Dec 2026 22:00:57 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Joint Statement: Seafarers serve the world. The world must protect them",
-      "summary": "Joint Statement by the Director-General of the International Labour Organization (ILO), the Secretary-General of the International Maritime Organization (IMO), and the United Nations High Commissioner for Human Rights. We are deeply concerned by continuing attacks against merchant ships and their crews in several regions of the world, including in the Strait of Hormuz, the Red ...",
-      "link": "https://www.hellenicshippingnews.com/joint-statement-seafarers-serve-the-world-the-world-must-protect-them/",
-      "published": "Wed, 09 Dec 2026 22:00:55 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Eisenkot must change policy to repair ties with Democrats, former US amb. says - interview",
-      "summary": "<img align=\"right\" alt=\"Former US ambassador to Israel Dan Shapiro seen at a fare-well session in the Israeli parliament, as he in a few days leaves his position as US ambassador. january 17, 2017. (photo credit: MIRIAM ALSTER/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2950,w_4425/750027\" title=\"Former US ambassador to Israel Dan Shapiro seen at a fare-well session in the Israeli parliament, as he in a few days leaves his position as US ambassador. january 17, 2017. (photo credit: MIRIAM ALSTER/FLASH90)\" /><br />\"Netanyahu is a completely toxic figure to pretty much all Democrats, quite a few Republicans these days, because the Iran war that he's associated with is so unpopular,\" Shapiro said.<br />",
-      "link": "https://www.jpost.com/american-politics/article-917674",
-      "published": "Wed, 09 Dec 2026 21:01:54 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
-      "summary": "The U.S. may not yet have won the war against Iran, but it is determined to win the peace, and a vital part of this is moving Iran’s key regional ally, Iraq, into Washington’s sphere of influence. A critical part of this process was seen in last week’s agreement between Iraq and core Western ally Egypt to explore a memorandum of understanding (MoU) covering oil and gas projects, including engineering, construction and technical services, and cooperation in the power sector. Washington sees each of these measures as likely to deepen…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
-      "published": "Wed, 09 Dec 2026 15:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
-      "summary": "<p>Police to take no further action against four of five men detained close to Gloucestershire base in September</p><p>Four of the five men arrested near RAF Fairford in September have been cleared of criminal wrongdoing by counter-terrorism detectives.</p><p>Armed police arrested the group near the military base in the early hours of 27 September. The US withdrew bombers it had housed in RAF Fairford and used to attack Iran shortly after the incident.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-      "published": "Wed, 09 Dec 2026 19:36:54 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
-      "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from...",
-      "link": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
-      "published": "Wed, 09 Dec 2026 19:31:16 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-      "summary": "<p>Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week</p><p>Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom.</p><p>Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "published": "Wed, 09 Dec 2026 19:00:14 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-      "summary": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world’s largest class of container vessels. The COSCO SHIPPING...",
-      "link": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
-      "published": "Wed, 09 Dec 2026 17:35:47 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
-      "summary": "Swedish authorities have cleared the suspected Russian shadow fleet tanker Jin Hui to leave the country more than seven months after it was detained in the Baltic Sea on suspicion of sailing...",
-      "link": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
-      "published": "Wed, 09 Dec 2026 17:31:35 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
-      "summary": "Shams, who has acquired British citizenship, helped design a critical part of Iran’s multibillion-dollar oil sanctions-evasion machine, the global web of hundreds of expatriate Iranians, known as trustees, a Reuters investigation of the network has found.",
-      "link": "https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
-      "published": "Wed, 09 Dec 2026 17:27:06 +0000",
-      "source": "gCaptain"
     },
     {
       "title": "Iranian man denies spying on UK Foreign Office staff",
@@ -243,41 +285,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 12:49:43 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "summary": "<p>President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs\">People in Iran: how are you affected by soaring costs?</a></p></li></ul><p>Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel.</p><p>The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "published": "Wed, 09 Dec 2026 12:32:30 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "China Merchants plots $750m boxship expansion",
-      "summary": "<p>China Merchants Energy Shipping (CMES) is stepping up its container shipping ambitions with plans to invest up to RMB5bn ($749m) in nine newbuildings through its recently acquired subsidiary Antong Holdings. The Shanghai-listed shipping heavyweight has approved a programme covering five 6,000 teu vessels and four 4,300 teu ships, representing a combined 47,200 teu of capacity. …</p>\n</p>",
-      "link": "https://splash247.com/china-merchants-plots-750m-boxship-expansion/",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Weatherford swoops on Norwegian well technology specialist",
-      "summary": "<p>US oilfield services firm Weatherford has agreed to acquire Norwegian production optimisation technology specialist InflowControl in an all-cash transaction. The acquisition will expand Weatherford’s well construction and completions business by adding technology designed to increase hydrocarbon recovery while reducing unwanted water and gas production. InflowControl’s autonomous inflow control valves are installed along the reservoir section …</p>\n</p>",
-      "link": "https://splash247.com/weatherford-swoops-on-norwegian-well-technology-specialist/",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Saverys makes final move to take Exmar private",
-      "summary": "<p>Belgian shipowner Nicolas Saverys is closing in on taking Exmar private after more than three years of efforts to gain full control of the Antwerp-based gas shipping and infrastructure group. The Saverys family’s investment vehicle Saverex has unveiled plans for a public squeeze-out bid at €12.50 ($13.56) per share, valuing Exmar’s remaining minority shareholding at …</p>\n</p>",
-      "link": "https://splash247.com/saverys-makes-final-move-to-take-exmar-private/",
-      "published": "Wed, 09 Dec 2026 11:23:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "COSCO clears out older tanker tonnage",
-      "summary": "<p>Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet. The Shanghai- and Hong Kong-listed owner’s board has approved plans for its subsidiary, COSCO PetroChina Shipping, to sell the Liao You 121, Liao You 123 and Kun Lun You …</p>\n</p>",
-      "link": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
-      "published": "Wed, 09 Dec 2026 11:12:00 +0000",
-      "source": "Splash247"
     },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -302,15 +309,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-23 05:59",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 75,
-      "incidents": 34,
-      "brent": 90.31,
-      "usd_czk": 22.265
-    },
     {
       "date": "2026-11-24 05:59",
       "threat_level": "CRITICAL",
@@ -571,6 +569,15 @@
       "incidents": 35,
       "brent": 87.83,
       "usd_czk": 22.475
+    },
+    {
+      "date": "2026-12-10 21:42",
+      "threat_level": "CRITICAL",
+      "value": 4,
+      "sentiment_score": 88,
+      "incidents": 36,
+      "brent": 89.65,
+      "usd_czk": 22.546
     }
   ],
   "locations": [
@@ -596,11 +603,25 @@
       "name_en": "Saudi Arabia"
     },
     {
-      "key": "Iraq",
-      "lat": 33.2232,
-      "lon": 43.6793,
-      "name_cs": "Irák",
-      "name_en": "Iraq"
+      "key": "Oman",
+      "lat": 21.4735,
+      "lon": 55.9754,
+      "name_cs": "Omán",
+      "name_en": "Oman"
+    },
+    {
+      "key": "Eritrea",
+      "lat": 15.3229,
+      "lon": 38.9251,
+      "name_cs": "Eritrea",
+      "name_en": "Eritrea"
+    },
+    {
+      "key": "Gulf of Aden",
+      "lat": 12.0,
+      "lon": 47.0,
+      "name_cs": "Adenský záliv",
+      "name_en": "Gulf of Aden"
     },
     {
       "key": "Iran",
@@ -617,18 +638,19 @@
       "name_en": "Eilat"
     },
     {
-      "key": "Egypt",
-      "lat": 26.8206,
-      "lon": 30.8025,
-      "name_cs": "Egypt",
-      "name_en": "Egypt"
-    },
-    {
       "key": "Washington",
       "lat": 38.9,
       "lon": -77.04,
       "name_cs": "Washington, D.C.",
       "name_en": "Washington",
+      "auto": true
+    },
+    {
+      "key": "New York",
+      "lat": 40.71,
+      "lon": -74,
+      "name_cs": "New York",
+      "name_en": "New York",
       "auto": true
     },
     {
@@ -640,11 +662,35 @@
       "auto": true
     },
     {
-      "key": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "name_cs": "Kanada",
-      "name_en": "Canada",
+      "key": "Florida",
+      "lat": 27.8,
+      "lon": -81.7,
+      "name_cs": "Florida",
+      "name_en": "Florida",
+      "auto": true
+    },
+    {
+      "key": "Arizona",
+      "lat": 34.2,
+      "lon": -111.7,
+      "name_cs": "Arizona",
+      "name_en": "Arizona",
+      "auto": true
+    },
+    {
+      "key": "Michigan",
+      "lat": 44.3,
+      "lon": -85.6,
+      "name_cs": "Michigan",
+      "name_en": "Michigan",
+      "auto": true
+    },
+    {
+      "key": "Venezuela",
+      "lat": 7,
+      "lon": -66,
+      "name_cs": "Venezuela",
+      "name_en": "Venezuela",
       "auto": true
     },
     {
@@ -664,6 +710,30 @@
       "auto": true
     },
     {
+      "key": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "name_cs": "Sýrie",
+      "name_en": "Syria",
+      "auto": true
+    },
+    {
+      "key": "Lebanon",
+      "lat": 33.9,
+      "lon": 35.9,
+      "name_cs": "Libanon",
+      "name_en": "Lebanon",
+      "auto": true
+    },
+    {
+      "key": "Qatar",
+      "lat": 25.3,
+      "lon": 51.2,
+      "name_cs": "Katar",
+      "name_en": "Qatar",
+      "auto": true
+    },
+    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
@@ -680,6 +750,14 @@
       "auto": true
     },
     {
+      "key": "India",
+      "lat": 20.6,
+      "lon": 79,
+      "name_cs": "Indie",
+      "name_en": "India",
+      "auto": true
+    },
+    {
       "key": "London",
       "lat": 51.5,
       "lon": -0.12,
@@ -693,6 +771,22 @@
       "lon": 13.4,
       "name_cs": "Berlín",
       "name_en": "Germany",
+      "auto": true
+    },
+    {
+      "key": "Spain",
+      "lat": 40.4,
+      "lon": -3.7,
+      "name_cs": "Madrid",
+      "name_en": "Spain",
+      "auto": true
+    },
+    {
+      "key": "Somalia",
+      "lat": 5.2,
+      "lon": 46.2,
+      "name_cs": "Somálsko",
+      "name_en": "Somalia",
       "auto": true
     },
     {
@@ -714,61 +808,61 @@
     "Irák": 5,
     "Bab-el-Mandeb": 44,
     "Suezský průplav": 2,
-    "Yemen": 163,
+    "Yemen": 164,
     "Red Sea": 96,
-    "Hormuz": 159,
+    "Hormuz": 160,
     "Mecca": 48,
-    "Saudi Arabia": 162,
-    "Oman": 85,
+    "Saudi Arabia": 163,
+    "Oman": 86,
     "Iraq": 68,
     "Suez": 50,
     "Mokha": 18,
     "Los Angeles": 1,
     "Kalifornie": 1,
     "Ukrajina": 1,
-    "Rusko": 2,
+    "Rusko": 1,
     "Írán": 4,
-    "Katar": 1,
+    "Katar": 2,
     "Jižní Korea": 1,
     "Pákistán": 1,
     "Indonésie": 1,
     "Singapur": 3,
     "Etiopie": 1,
-    "Kolumbie": 1,
-    "Washington, D.C.": 5,
+    "Kolumbie": 2,
+    "Washington, D.C.": 4,
     "Brazílie": 1,
     "Argentina": 1,
     "Izrael": 1,
     "Egypt": 3,
-    "Londýn": 5,
+    "Londýn": 2,
     "Paříž": 1,
     "Súdán": 1,
-    "Somálsko": 2,
-    "Eritrea": 10,
-    "Iran": 128,
-    "Eilat": 120,
+    "Somálsko": 1,
+    "Eritrea": 11,
+    "Iran": 129,
+    "Eilat": 121,
     "Maine": 1,
     "Kanada": 1,
-    "Venezuela": 1,
-    "Čína": 3,
-    "Indie": 1,
+    "Venezuela": 2,
+    "Čína": 2,
+    "Indie": 2,
     "Djibouti": 11,
     "Jeddah": 29,
     "Port Sudan": 17,
-    "New York": 3,
+    "New York": 1,
     "Chicago": 1,
     "Mexiko": 1,
     "Turecko": 1,
     "Austrálie": 1,
-    "Gulf of Aden": 38,
+    "Gulf of Aden": 39,
     "Texas": 1,
     "Boston": 1,
-    "Libanon": 2,
+    "Libanon": 1,
     "Japonsko": 3,
     "Berlín": 1,
     "Madrid": 1,
     "Chile": 2,
-    "Florida": 1,
+    "Florida": 2,
     "Michigan": 1,
     "Brusel": 2,
     "Georgie (USA)": 1,
@@ -806,17 +900,9 @@
     "key": "Yemen",
     "name_cs": "Jemen",
     "name_en": "Yemen",
-    "count": 163
+    "count": 164
   },
   "archive": [
-    {
-      "date": "2026-12-03 05:59",
-      "threat_level": "CRITICAL",
-      "security_status_cs": "Bezpečnostní situace v oblasti Rudého moře a Perského zálivu zůstává kritická kvůli pokračujícím útokům Houthiů a incidentům v Hormuzském průlivu. Zásahy raket a dronů v Saúdské Arábii potvrzují vysokou míru eskalace a přímé ohrožení regionální infrastruktury.",
-      "security_status_en": "The security situation in the Red Sea and Gulf region remains critical due to ongoing Houthi attacks and incidents in the Strait of Hormuz. Missile and drone impacts in Saudi Arabia confirm a high degree of escalation and a direct threat to regional infrastructure.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující vojenské akce v Jemenu a diplomatické manévry kolem Íránu, což udrží ceny energií a napětí v lodní dopravě na zvýšené úrovni.",
-      "forecast_en": "Over the coming days, continued military actions in Yemen and diplomatic maneuvers surrounding Iran are expected, keeping energy prices and shipping tensions elevated."
-    },
     {
       "date": "2026-12-04 05:59",
       "threat_level": "CRITICAL",
@@ -920,24 +1006,32 @@
       "security_status_en": "The security situation in the region remains highly tense following a series of Houthi attacks targeting Saudi Arabia and ongoing disruptions in the Strait of Hormuz. The intensification of strikes on Yemen and Iran's domestic crisis underscore the instability of key energy routes.",
       "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu v lodní dopravě a energetickém sektoru kvůli pokračujícím útokům v regionu. Trhy budou nadále citlivě reagovat na jakékoliv zprávy o vojenské eskalaci kolem Íránu a Saúdské Arábie.",
       "forecast_en": "In the coming days, persistent volatility in shipping and the energy sector is expected due to ongoing attacks in the region. Markets will remain sensitive to any news regarding military escalation around Iran and Saudi Arabia."
+    },
+    {
+      "date": "2026-12-10 21:42",
+      "threat_level": "CRITICAL",
+      "security_status_cs": "Bezpečnostní situace v regionu se nadále vyostřuje, přičemž Houthiové rozšířili útoky mimo Hormuzský průliv až na saúdská města a kotviště Spojených arabských emirátů. Íránská infrastruktura kolabuje pod vlivem americké blokády, což však zvyšuje riziko asymetrických útoků na globální námořní trasy.",
+      "security_status_en": "The security situation in the region continues to escalate, with the Houthis expanding attacks beyond the Strait of Hormuz to Saudi cities and UAE anchorages. Iran's infrastructure is collapsing under the US blockade, which, however, increases the risk of asymmetric attacks on global shipping lanes.",
+      "forecast_cs": "V nejbližších dnech lze očekávat další volatilitu v energetickém sektoru a lodní dopravě kvůli rozšiřování útoků mimo Hormuzský průliv. Trhy budou nervózně sledovat reakce USA a Íránu na narůstající bezpečnostní incidenty.",
+      "forecast_en": "In the coming days, further volatility in the energy sector and shipping is expected due to the expansion of attacks beyond the Strait of Hormuz. Markets will anxiously monitor US and Iran responses to mounting security incidents."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× CRITICAL, 1× HIGH.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 6× CRITICAL, 1× HIGH.",
   "oil_prices": {
     "brent": {
-      "value": 87.83,
+      "value": 89.65,
       "date": "2026-12-10",
       "cached": false
     },
     "wti": {
-      "value": 82.09,
+      "value": 81.45,
       "date": "2026-12-10",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.475,
-    "date": "2026-12-09"
+    "value": 22.546,
+    "date": "2026-12-10"
   }
 }
