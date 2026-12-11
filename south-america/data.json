@@ -1,94 +1,176 @@
 {
-  "last_updated": "2026-12-11T06:01:34Z",
+  "last_updated": "2026-12-11T22:44:03Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 68,
-    "security_status_cs": "Jižní čelí rostoucímu napětí v důsledku eskalující bezpečnostní krize v Kolumbii, kde byl terčem dronového útoku vrtulník prezidenta, a pokračujících násilností drogových kartelů v Ekvádoru. Politická nestabilita a pokles podpory vládních představitelů v Argentině a Chile vytvářejí nejisté prostředí pro ekonomické reformy. Na druhou stranu Brazílie vykazuje fiskální disciplínu schválením přebytkového rozpočtu na rok 2027 a posiluje ekonomickou vazbu s Čínou vydáním panda dluhopisů.",
-    "security_status_en": "South America is facing rising tensions driven by an escalating security crisis in Colombia, where the president's helicopter was targeted in a drone attack, and ongoing cartel violence in Ecuador. Political instability and declining public support for leaders in Argentina and Chile create an uncertain environment for economic reforms. Conversely, Brazil demonstrates fiscal discipline by advancing its 2027 surplus target and strengthening economic ties with China through panda bond issuance.",
+    "security_status_cs": "Jižní čelí silnému tlaku v důsledku eskalace bezpečnostních rizik v Kolumbii, kde po dronovém útoku na prezidentský vrtulník následoval tvrdý zásah proti FARC. V Ekuadoru se mezitím hrotí situace kolem organizovaného zločinu spojeného s brutálními kartely a ekologickými katastrofami, zatímco Argentina řeší politickou nestabilitu před nadcházejícími volbami a propad popularity prezidenta Mileie.",
+    "security_status_en": "South America is facing intense pressure due to escalating security risks in Colombia, where a drone attack on the presidential helicopter was followed by a heavy military crackdown against FARC dissidents. Meanwhile, Ecuador is grappling with severe organized crime and ecological disasters, and Argentina is navigating political instability ahead of upcoming elections alongside falling approval ratings for President Milei.",
     "recommendations": [
       {
-        "sector_cs": "Brazilský akciový trh (Bovespa, EWZ)",
+        "sector_cs": "Brazilský akciový trh (Bovespa, ETF EWZ)",
         "sector_en": "Brazilian Equities (Bovespa, EWZ ETF)",
         "action": "HOLD",
-        "reason_cs": "Pokrok v schvalování rozpočtového přebytku a stabilní dividendové toky Petrobrasu podporují trh, ale globální protivětry a silná regulace hazardu vytvářejí smíšený sentiment.",
-        "reason_en": "Progress on surplus targets and solid dividend flows from Petrobras support the market, but global headwinds and strict betting regulations keep sentiment mixed."
+        "action_cs": "HOLD",
+        "action_en": "HOLD",
+        "reason_cs": "Brazílie se připravuje na MS ve fotbale 2027 a politické výzvy, avšak makroekonomická volatilita doporučuje opatrnost a vyčkávání.",
+        "reason_en": "Brazil is preparing for the 2027 World Cup and domestic political challenges, but macroeconomic volatility warrants a cautious waiting approach."
       },
       {
         "sector_cs": "Argentina (Merval, YPF, MercadoLibre)",
         "sector_en": "Argentina (Merval, YPF, MercadoLibre)",
-        "action": "HOLD",
-        "reason_cs": "Prezident Milei čelí prudkému poklesu popularity pod 40 % a stagnující ekonomice při blížících se volbách, což zvyšuje politické riziko pro investice.",
-        "reason_en": "President Milei faces a sharp drop in popularity below 40% and a stagnant economy ahead of elections, elevating political risks for investments."
+        "action": "BUY",
+        "action_cs": "BUY",
+        "action_en": "BUY",
+        "reason_cs": "Investoři využívají prudkého propadu cen a hledají výhodné nákupy v naději na pokračování Mileiových reforem navzdory jeho poklesu popularity.",
+        "reason_en": "Bargain hunters are stepping in to snap up beaten-down stocks, betting on potential eye-watering returns if President Milei's reform agenda survives."
       },
       {
         "sector_cs": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
         "sector_en": "Mining: Copper & Lithium (Southern Copper, SQM, Freeport)",
         "action": "HOLD",
-        "reason_cs": "Globální poptávka po čipech a technologiích tlačí komodity vzhůru, avšak lokální ekologické protesty a politická nestabilita v Ekvádoru a Chile zvyšují provozní rizika.",
-        "reason_en": "Global tech demand supports metal prices, but local environmental protests and political friction in Ecuador and Chile heighten operational risks."
+        "action_cs": "HOLD",
+        "action_en": "HOLD",
+        "reason_cs": "Trhy s kovy čelí lokálním protestům a rizikům v Ekuadoru a regionálních dolech, což kompenzuje stabilní globální poptávku po průmyslových surovinách.",
+        "reason_en": "Metal markets face local protests and operational risks in Ecuador, which balance out steady global industrial demand for raw materials."
       },
       {
         "sector_cs": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
         "sector_en": "Oil & Energy (Petrobras, Ecopetrol, Chevron)",
-        "action": "BUY",
-        "reason_cs": "Petrobras potvrzuje silné dividendové výnosy a stabilní vývoz ropy navzdory globálním sankcím, což atraktivně oceňuje energetický sektor.",
-        "reason_en": "Petrobras confirms strong dividend yields and stable crude exports despite global sanctions, keeping the energy sector attractively valued."
+        "action": "HOLD",
+        "action_cs": "HOLD",
+        "action_en": "HOLD",
+        "reason_cs": "Kolumbijské bezpečnostní krize a zásahy USA v oblasti venezuelských příjmů z ropy vytvářejí smíšený regulační a geopolitický obraz.",
+        "reason_en": "Colombian security crises and ongoing US control over Venezuelan oil revenue mechanisms create a mixed regulatory and geopolitical picture."
       },
       {
         "sector_cs": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
         "sector_en": "Agriculture & Food (JBS, Bunge, Cosan)",
         "action": "HOLD",
-        "reason_cs": "Ceny arabiky dosáhly rekordů kvůli kolísání obchodních tenzí a cel, zatímco lokální klimatické jevy jako El Niño v Ekvádoru ohrožují dodávky.",
-        "reason_en": "Arabica coffee prices hit records amid trade tension volatility, while regional climate events like El Niño in Ecuador threaten supply chains."
+        "action_cs": "HOLD",
+        "action_en": "HOLD",
+        "reason_cs": "Ceny kávy Arabica reagovaly na kolísavou obchodní rétoriku a celní hrozby vůči Kolumbii, což vyžaduje obezřetnost v zemědělském sektoru.",
+        "reason_en": "Arabica coffee prices have reacted to volatile trade rhetoric and tariff threats regarding Colombia, requiring caution in the agricultural sector."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Jižní Americe má na tyto středoevropské tituly zanedbatelný přímý vliv; banky a energetika se řídí domácími makroekonomickými faktory.",
-        "reason_en": "South American developments have negligible direct impact on these Central European stocks, with banks and energy driven by domestic macro factors."
+        "action_cs": "HOLD",
+        "action_en": "HOLD",
+        "reason_cs": "Dění v Jižní Americe má na tyto středoevropské tituly minimální přímý vliv, banky a energetika se řídí primárně domácími a unijními faktory.",
+        "reason_en": "South American developments have minimal direct impact on these Central European stocks, with banks and utilities driven primarily by domestic and EU factors."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat zostřenou bezpečnostní reakci v Kolumbii po dronovém útoku na prezidentský vrtulník a zvýšenou nervozitu investorů na argentinských trzích kvůli propadu Mileiho popularity.",
-    "forecast_en": "Over the coming days, heightened security crackdowns in Colombia following the drone attack on the presidential helicopter and increased investor nervousness in Argentine markets due to Milei's falling popularity are expected.",
-    "forecast_review_cs": "Předchozí předpověď o zostřené rétorice v Kolumbii a reakcích trhů v Argentině byla zcela potvrzena událostmi posledních 24 hodin.",
-    "forecast_review_en": "The previous forecast regarding heightened security rhetoric in Colombia and market reactions in Argentina was fully confirmed by the events of the last 24 hours."
+    "forecast_cs": "V nejbližších dnech lze očekávat pokračující bezpečnostní operace v Kolumbii a zvýšenou nervozitu investorů na argentinských trzích kvůli propadu Mileiho popularity.",
+    "forecast_en": "Over the coming days, continued security operations in Colombia and elevated investor nervousness in Argentine markets due to Milei's falling popularity are expected.",
+    "forecast_review_cs": "Předchozí předpověď se zcela potvrdila, neboť eskalace v Kolumbii po dronovém útoku i napětí na argentinských trzích zůstávají hlavními hybateli regionu.",
+    "forecast_review_en": "The previous forecast was fully confirmed, as the escalation in Colombia following the drone attack and market tensions in Argentina remain the region's main drivers."
   },
   "articles": [
     {
-      "title": "Brazil Sues Ten Influencers Over Betting Ads",
-      "summary": "<p>Brazil's federal law office sued ten influencers on 9 December for promoting banned betting sites, seeking US$5.1 million in damages for society.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brazil-sues-ten-influencers-betting-ads/\">Brazil Sues Ten Influencers Over Betting Ads</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/brazil-sues-ten-influencers-betting-ads/",
-      "published": "Fri, 11 Dec 2026 05:26:46 +0000",
-      "source": "The Rio Times"
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+      "published": "Fri, 11 Dec 2026 17:05:31 -0500",
+      "source": "NPR"
     },
     {
-      "title": "Brazil Committee Backs 2027 Surplus Target",
-      "summary": "<p>A joint committee approved Brazil's 2027 budget-guidelines law with a US$12.7 billion surplus target, and the final vote is rescheduled for 15 December.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brazil-committee-backs-2027-budget-guidelines-law/\">Brazil Committee Backs 2027 Surplus Target</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/brazil-committee-backs-2027-budget-guidelines-law/",
-      "published": "Fri, 11 Dec 2026 05:26:28 +0000",
-      "source": "The Rio Times"
+      "title": "Stories that caught our eye: December 4 to 11",
+      "summary": "<p><img alt=\"President Javier Milei in a downpour outside the Central Bank.\" src=\"https://fotos.perfil.com/2026/12/11/trim/540/304/president-javier-milei-in-a-downpour-outside-the-central-bank-2374858.jpg\" /></p>A selection of the stories that caught our eye over the last seven days in Argentina. <a href=\"https://www.batimes.com.ar/news/argentina/stories-that-caught-our-eye-december-4-to-11.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/argentina/stories-that-caught-our-eye-december-4-to-11.phtml",
+      "published": "Fri, 11 Dec 2026 21:59:00 GMT",
+      "source": "Buenos Aires Times"
     },
     {
-      "title": "Brazil Pays 25.4M Workers Bonus From Feb 15",
-      "summary": "<p>Brazil's labour ministry set the 2027 abono salarial calendar: 25.4 million low-paid workers get the bonus between 15 February and 16 August.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/brazil-2027-worker-bonus-calendar-starts-february-15/\">Brazil Pays 25.4M Workers Bonus From Feb 15</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/brazil-2027-worker-bonus-calendar-starts-february-15/",
-      "published": "Fri, 11 Dec 2026 05:22:25 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Petrobras Fixes Tax Form of US$2.7B Payout",
-      "summary": "<p>Petrobras said on 10 December 2026 that the first tranche of its US$2.67 billion third-quarter payout is entirely interest on equity, a taxed form.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/petrobras-sets-form-of-us2-7-billion-payout-december-2026/\">Petrobras Fixes Tax Form of US$2.7B Payout</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/petrobras-sets-form-of-us2-7-billion-payout-december-2026/",
-      "published": "Fri, 11 Dec 2026 05:22:08 +0000",
-      "source": "The Rio Times"
-    },
-    {
-      "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-      "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 05:11:05 +0000",
+      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 21:57:05 +0000",
       "source": "Al Jazeera"
+    },
+    {
+      "title": "Argentina’s beaten-down stocks get second look from investors",
+      "summary": "<p><img alt=\"Javier Milei, Argentina’s president, in New York on September 24, 2026.\" src=\"https://fotos.perfil.com/2026/12/11/trim/540/304/javier-milei-argentinas-president-in-new-york-on-september-24-2026-2375177.jpg\" /></p>Bargain hunters are looking to snap up stocks, drawn by the possibility of eye-wateringly cheap returns should President Milei win re-election. <a href=\"https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/economy/argentinas-beaten-down-stocks-get-second-look-from-investors.phtml",
+      "published": "Fri, 11 Dec 2026 19:56:44 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published": "Fri, 11 Dec 2026 19:52:02 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
+      "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:34:57 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
+      "summary": "USA and Sweden headline the group-stage games, while hosts Brazil open FIFA Women's World Cup 2027 against New Zealand.",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:15:51 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Bolivia Police Say Two Blockades Have Paused",
+      "summary": "<p>Police say protesters at Cuatro Cañadas and Villa Paraíso suspended road blockades, while Yapacaní stayed among the active points.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/bolivia-police-say-two-blockades-have-paused/\">Bolivia Police Say Two Blockades Have Paused</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/bolivia-police-say-two-blockades-have-paused/",
+      "published": "Fri, 11 Dec 2026 18:11:44 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Bolivia’s Judiciary Council Chief Arrested",
+      "summary": "<p>Carlos Spencer Arancibia, who oversees Bolivia's judges, was detained at Santa Cruz airport on his former wife's complaint, which prosecutors are investigating.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/bolivia-judiciary-council-chief-arrested/\">Bolivia’s Judiciary Council Chief Arrested</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/bolivia-judiciary-council-chief-arrested/",
+      "published": "Fri, 11 Dec 2026 18:11:30 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Landslide Buries Ecuador Gold Mining Camp",
+      "summary": "<p>Paquisha's mayor gives a latest official balance of two dead and five injured after a landslide hit a gold-mining camp, while a mining leader claims five dead.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/ecuador-paquisha-mining-camp-landslide-2026/\">Landslide Buries Ecuador Gold Mining Camp</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/ecuador-paquisha-mining-camp-landslide-2026/",
+      "published": "Fri, 11 Dec 2026 18:10:39 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Argentina Deputies Meet Dec 16 on Primaries",
+      "summary": "<p>Deputies in Argentina's lower house meet on 16 December to vote on suspending the 2027 party primaries, a Falklands sovereignty law and a biofuels reform.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/argentina-deputies-special-session-primaries-dec-16/\">Argentina Deputies Meet Dec 16 on Primaries</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/argentina-deputies-special-session-primaries-dec-16/",
+      "published": "Fri, 11 Dec 2026 18:10:33 +0000",
+      "source": "The Rio Times"
+    },
+    {
+      "title": "Argentine lawyer detained in Venezuela sentenced to 30 years in prison",
+      "summary": "<p><img alt=\"Germán Darío Giuliani.\" src=\"https://fotos.perfil.com/2026/12/11/trim/540/304/german-dario-giuliani-2375042.jpg\" /></p>Germán Giuliani was arrested in May 2025, days before Venezuela’s legislative elections; Sister claims he has been sentenced to three decades in jail “without evidence.”\n <a href=\"https://www.batimes.com.ar/news/latin-america/argentine-lawyer-detained-in-venezuela-sentenced-to-30-years-in-prison.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/latin-america/argentine-lawyer-detained-in-venezuela-sentenced-to-30-years-in-prison.phtml",
+      "published": "Fri, 11 Dec 2026 15:51:07 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Plenty of suspects, few trials – new report crunches numbers on corruption cases",
+      "summary": "<p><img alt=\"The Comodoro Py federal courthouse in Retiro, Buenos Aires.\" src=\"https://fotos.perfil.com/2026/12/11/trim/540/304/the-comodoro-py-federal-courthouse-in-retiro-buenos-aires-2374983.jpg\" /></p>New ACIJ report finds that just one in five corruption cases reaches oral trial, with investigations lasting an average of almost nine years; Julio De Vido, Cristina Fernández de Kirchner and Mauricio Macri top the ranking of most-investigated figures. <a href=\"https://www.batimes.com.ar/news/argentina/plenty-of-suspects-few-trials-new-report-crunches-numbers-on-corruption-cases.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/argentina/plenty-of-suspects-few-trials-new-report-crunches-numbers-on-corruption-cases.phtml",
+      "published": "Fri, 11 Dec 2026 12:55:31 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "summary": "<p>Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management</p><p>The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes.</p><p>The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats <a href=\"https://casten.house.gov/media/press-releases/casten-12-house-dems-warn-oil-companies-of-legal-and-civil-risks-of-venezuela-markets\">warned</a> oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "published": "Fri, 11 Dec 2026 12:00:06 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "summary": "<p>Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter</p><p>Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.</p><p>The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "published": "Fri, 11 Dec 2026 06:23:16 GMT",
+      "source": "The Guardian"
     },
     {
       "title": "4.6-magnitude tremor sparks panic in Venezuela months after twin earthquakes",
@@ -126,32 +208,11 @@
       "source": "MercoPress"
     },
     {
-      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 23:32:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-      "summary": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 23:07:06 +0000",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "Deadly El Niño floods affect nearly 180,000 people in Ecuador",
       "summary": "<p>Heavy downpours in recent weeks have triggered flooding and landslides in both coastal and highland provinces.</p>\n<p>The post <a href=\"https://latinamericareports.com/deadly-el-nino-floods-affect-nearly-180000-people-in-ecuador/15811/\">Deadly El Niño floods affect nearly 180,000 people in Ecuador</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
       "link": "https://latinamericareports.com/deadly-el-nino-floods-affect-nearly-180000-people-in-ecuador/15811/",
       "published": "Thu, 10 Dec 2026 20:58:27 +0000",
       "source": "Latin America Reports"
-    },
-    {
-      "title": "Benjamin Netanyahu, Israel's polarising political survivor, checkmated by newcomer",
-      "summary": "<p><img alt=\"Israeli leader Benjamin Netanyahu\" src=\"https://fotos.perfil.com/2026/12/10/trim/540/304/israeli-leader-benjamin-netanyahu-2374697.jpg\" /></p>Benjamin Netayahu has made it clear that he will not leave office quietly – and, after a controversial election campaign, few expect him to.\n <a href=\"https://www.batimes.com.ar/news/world/benjamin-netanyahu-israels-polarising-political-survivor-checkmated-by-newcomer.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/world/benjamin-netanyahu-israels-polarising-political-survivor-checkmated-by-newcomer.phtml",
-      "published": "Thu, 10 Dec 2026 20:19:46 GMT",
-      "source": "Buenos Aires Times"
     },
     {
       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
@@ -168,38 +229,10 @@
       "source": "InSight Crime"
     },
     {
-      "title": "Milei’s approval rating falls to 35%, says poll",
-      "summary": "<p><img alt=\"Images from President Javier Milei's event at the Central Bank on December 9, 2026.\" src=\"https://fotos.perfil.com/2026/12/10/trim/540/304/images-from-president-javier-mileis-event-at-the-central-bank-on-december-9-2026-2374384.jpg\" /></p>President’s approval rating has dropped by almost 12 percentage points over the past year; Poll also puts Peronism ahead of La Libertad Avanza in voting intentions ahead of the 2027 presidential election.\n <a href=\"https://www.batimes.com.ar/news/argentina/mileis-approval-rating-falls-to-35-says-poll.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/mileis-approval-rating-falls-to-35-says-poll.phtml",
-      "published": "Thu, 10 Dec 2026 19:37:10 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Three years on, Milei's economic model under scrutiny",
-      "summary": "<p><img alt=\"President Javier Milei / smiling, happy STOCK\" src=\"https://fotos.perfil.com/2026/12/10/trim/540/304/president-javier-milei-smiling-happy-stock-2374675.jpg\" /></p>Easing inflation and the fiscal surplus touted by the government contrast with sluggish consumer spending as households grapple with declining purchasing power. Economic activity remains stagnant as next year's elections loom on the horizon. <a href=\"https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml",
-      "published": "Thu, 10 Dec 2026 19:23:00 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Macri: Talks over PRO alliance with La Libertad Avanza ‘on standby’",
-      "summary": "<p><img alt=\"Former president Mauricio Macri talks to the press.\" src=\"https://fotos.perfil.com/2026/12/10/trim/540/304/former-president-mauricio-macri-talks-to-the-press-2374534.jpg\" /></p>PRO leader speaks to press after a party meeting; Speculation persists over whether ex-president’s force will team up with ruling La Libertad Avanza party for next year’s elections.\n <a href=\"https://www.batimes.com.ar/news/argentina/macri-talks-over-pro-alliance-with-la-libertad-avanza-on-standby.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/macri-talks-over-pro-alliance-with-la-libertad-avanza-on-standby.phtml",
-      "published": "Thu, 10 Dec 2026 16:15:05 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
       "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
-      "summary": "<p>As the government embraces foreign-owned open-pit mines, Indigenous communities say SilverCorp is polluting the water – and trampling on their cultural identity</p><p>In <a href=\"https://www.theguardian.com/world/ecuador\">Ecuador</a>’s Bolívar province, between the highlands and the coast, an ancestral Indigenous legend tells of a rock that once roared and spontaneously burst into flames during the summer. “The <em>Piedra Negra</em> [Black Rock], is an enchanted mountain,” says Fausto Arechua, pointing into the distance at what remains of the dark natural formation his community considers a sacred protector.</p><p>Today, the only sound at the top of the mountain is the backhoe loaders and diggers working nonstop to create a new mine.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands\">Continue reading...</a>",
+      "summary": "<p>As the government embraces foreign-owned open-pit mines, rural communities say SilverCorp is polluting the water – and trampling on their cultural identity</p><p>In <a href=\"https://www.theguardian.com/world/ecuador\">Ecuador</a>’s Bolívar province, between the highlands and the coast, an ancestral Indigenous legend tells of a rock that once roared and spontaneously burst into flames during the summer. “The <em>Piedra Negra</em> [Black Rock], is an enchanted mountain,” says Fausto Arechua, pointing into the distance at what remains of the dark natural formation his community considers a sacred protector.</p><p>Today, the only sound at the top of the mountain is the backhoe loaders and diggers working nonstop to create a new mine.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands\">Continue reading...</a>",
       "link": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
       "published": "Thu, 10 Dec 2026 13:00:27 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Chileans turn on far-right president who took power after election landslide",
-      "summary": "<p>José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism\">Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow</a></p></li></ul><p>Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency.</p><p>Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-      "published": "Thu, 10 Dec 2026 11:00:26 GMT",
       "source": "The Guardian"
     },
     {
@@ -229,13 +262,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 00:27:48 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "Colombia president says his helicopter targeted in drone attack",
-      "summary": "<p>One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto</p><p>Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured.</p><p>In <a href=\"https://x.com/ABDELAESPRIELLA/status/2130760434651172944\">a video</a> posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where criminal groups have a strong presence.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-      "published": "Wed, 09 Dec 2026 23:29:12 GMT",
-      "source": "The Guardian"
     },
     {
       "title": "'I'm awake', says runner injured in Colombia crash",
@@ -273,13 +299,6 @@
       "source": "InSight Crime"
     },
     {
-      "title": "Mexico confirms recruitment of Mexican nationals for Russia-Ukraine War",
-      "summary": "<p>Mexico City, Mexico — President Claudia Sheinbaum confirmed that Mexican nationals are being recruited to fight in the Russia-Ukraine war, acknowledging that authorities are aware of at least 80 cases involving individuals who have been recruited, either voluntarily or involuntarily. During her morning press conference on December 3, Sheinbaum said her administration was reaching out […]</p>\n<p>The post <a href=\"https://latinamericareports.com/mexico-confirms-recruitment-of-mexican-nationals-for-russia-ukraine-war/15808/\">Mexico confirms recruitment of Mexican nationals for Russia-Ukraine War</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
-      "link": "https://latinamericareports.com/mexico-confirms-recruitment-of-mexican-nationals-for-russia-ukraine-war/15808/",
-      "published": "Tue, 08 Dec 2026 15:49:22 +0000",
-      "source": "Latin America Reports"
-    },
-    {
       "title": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
       "summary": "US congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for Senate in 2028 – ending speculation that she may run for the US presidency that year – in a bid to replace Senator Chuck Schumer, who will not seek re-election.",
       "link": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
@@ -298,13 +317,6 @@
       "summary": "<p><a href=\"https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/\">Wilmer Geovanny Chavarría Barré, alias ‘Pipo’</a></p>\n<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"768\" src=\"https://i0.wp.com/insightcrime.org/wp-content/uploads/2026/12/Perfil-criminal-Pipos.jpeg?fit=1024%2C768&quality=100&ssl=1\" width=\"1024\" /></figure>\n<p>Wilmer Geovanny Chavarría Barré, alias “Pipo,” is the principal leader of the Lobos, one of Ecuador’s most powerful criminal groups. The United States has designated the group a terrorist organization. Its rapid rise made Pipo one of Ecuador’s most wanted criminals.</p>\n<p>The post <a href=\"https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/\">Wilmer Geovanny Chavarría Barré, alias ‘Pipo’</a> appeared first on <a href=\"https://insightcrime.org\">InSight Crime</a>.</p>",
       "link": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
       "published": "Thu, 03 Dec 2026 15:17:55 +0000",
-      "source": "InSight Crime"
-    },
-    {
-      "title": "Bolivia’s Renewed DEA Ties Unlikely to Curb Drug Trafficking",
-      "summary": "<p><a href=\"https://insightcrime.org/news/bolivias-renewed-dea-ties-unlikely-to-curb-drug-trafficking/\">Bolivia’s Renewed DEA Ties Unlikely to Curb Drug Trafficking</a></p>\n<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"576\" src=\"https://i0.wp.com/insightcrime.org/wp-content/uploads/2026/11/Bolivia-Drug-Trafficking-United-States.jpg?fit=1024%2C576&quality=100&ssl=1\" width=\"1024\" /></figure>\n<p>Bolivia has resumed counter-narcotics cooperation with the United States Drug Enforcement Administration (DEA), made major arrests, and unveiled a new security plan. But criminal networks continue to expand, and coca cultivation in one of the world’s three major cocaine-producing countries has reached record levels.</p>\n<p>The post <a href=\"https://insightcrime.org/news/bolivias-renewed-dea-ties-unlikely-to-curb-drug-trafficking/\">Bolivia’s Renewed DEA Ties Unlikely to Curb Drug Trafficking</a> appeared first on <a href=\"https://insightcrime.org\">InSight Crime</a>.</p>",
-      "link": "https://insightcrime.org/news/bolivias-renewed-dea-ties-unlikely-to-curb-drug-trafficking/",
-      "published": "Mon, 30 Nov 2026 16:14:22 +0000",
       "source": "InSight Crime"
     },
     {
@@ -337,15 +349,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25 06:01",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 72,
-      "incidents": 40,
-      "bovespa": 164089.81,
-      "brl_czk": 3.796
-    },
     {
       "date": "2026-11-26 06:01",
       "threat_level": "HIGH",
@@ -606,6 +609,15 @@
       "incidents": 40,
       "bovespa": 165566.44,
       "brl_czk": null
+    },
+    {
+      "date": "2026-12-11 22:44",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 40,
+      "bovespa": 165174.38,
+      "brl_czk": 3.946
     }
   ],
   "locations": [
@@ -615,13 +627,6 @@
       "lon": -47.8828,
       "name_cs": "Brasília",
       "name_en": "Brasília"
-    },
-    {
-      "key": "Sao Paulo",
-      "lat": -23.5505,
-      "lon": -46.6333,
-      "name_cs": "São Paulo",
-      "name_en": "São Paulo"
     },
     {
       "key": "Buenos Aires",
@@ -680,18 +685,19 @@
       "name_en": "Washington, D.C."
     },
     {
-      "key": "Beijing",
-      "lat": 39.9042,
-      "lon": 116.4074,
-      "name_cs": "Peking",
-      "name_en": "Beijing"
-    },
-    {
       "key": "California",
       "lat": 36.8,
       "lon": -119.4,
       "name_cs": "Kalifornie",
       "name_en": "California",
+      "auto": true
+    },
+    {
+      "key": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "name_cs": "Kanada",
+      "name_en": "Canada",
       "auto": true
     },
     {
@@ -727,14 +733,6 @@
       "auto": true
     },
     {
-      "key": "Ukrain",
-      "lat": 50.45,
-      "lon": 30.52,
-      "name_cs": "Ukrajina",
-      "name_en": "Ukrain",
-      "auto": true
-    },
-    {
       "key": "Russia",
       "lat": 55.75,
       "lon": 37.62,
@@ -751,11 +749,11 @@
       "auto": true
     },
     {
-      "key": "China",
-      "lat": 35.9,
-      "lon": 104.2,
-      "name_cs": "Čína",
-      "name_en": "China",
+      "key": "India",
+      "lat": 20.6,
+      "lon": 79,
+      "name_cs": "Indie",
+      "name_en": "India",
       "auto": true
     },
     {
@@ -776,34 +774,34 @@
     }
   ],
   "location_counts": {
-    "Brasilia": 135,
+    "Brasilia": 136,
     "Sao Paulo": 36,
     "Rio de Janeiro": 31,
-    "Buenos Aires": 133,
-    "Santiago": 111,
+    "Buenos Aires": 134,
+    "Santiago": 112,
     "Lima": 95,
-    "Bogota": 135,
-    "Caracas": 122,
-    "Quito": 92,
-    "La Paz": 70,
+    "Bogota": 136,
+    "Caracas": 123,
+    "Quito": 93,
+    "La Paz": 71,
     "Asuncion": 57,
-    "Washington": 135,
+    "Washington": 136,
     "New York": 1,
     "Texas": 1,
     "Colorado": 1,
-    "Kanada": 2,
-    "Mexiko": 3,
-    "Venezuela": 3,
-    "Brazílie": 4,
-    "Argentina": 2,
+    "Kanada": 1,
+    "Mexiko": 2,
+    "Venezuela": 5,
+    "Brazílie": 3,
+    "Argentina": 6,
     "Ukrajina": 1,
-    "Rusko": 2,
+    "Rusko": 1,
     "Pákistán": 1,
     "Londýn": 1,
     "Paříž": 1,
     "Madrid": 1,
     "Peru": 2,
-    "Bolívie": 1,
+    "Bolívie": 2,
     "Montevideo": 80,
     "Falklands": 67,
     "Ohio": 1,
@@ -822,9 +820,9 @@
     "Ithaca (Cornell)": 2,
     "Írán": 1,
     "Berlín": 1,
-    "Panama": 23,
+    "Panama": 24,
     "Austrálie": 1,
-    "Izrael": 3,
+    "Izrael": 2,
     "Detroit": 1,
     "Etiopie": 1,
     "Nigérie": 1,
@@ -866,17 +864,9 @@
     "key": "Brasilia",
     "name_cs": "Brasília",
     "name_en": "Brasília",
-    "count": 135
+    "count": 136
   },
   "archive": [
-    {
-      "date": "2026-12-04 06:42",
-      "threat_level": "HIGH",
-      "security_status_cs": "Jižní čelí hlubokému napětí po napjatém summitu Mercosuru a hrozbách jednostranných obchodních kroků, zatímco se venezuelská opozice pod vedením Edmunda Gonzáleze vrací z exilu. Bezpečnostní rizika prohlubuje expanze zločineckých kartelů v brazilském Amazonu, útoky na energetickou infrastrukturu v Kolumbii a finanční otřesy v Paraguayi.",
-      "security_status_en": "South America faces deep tensions following a fraught Mercosur summit and threats of unilateral trade actions, alongside the return from exile of Venezuelan opposition leader Edmundo González. Security risks are compounded by the expansion of criminal cartels in the Brazilian Amazon, attacks on energy infrastructure in Colombia, and financial turbulence in Paraguay.",
-      "forecast_cs": "V nejbližších dnech se očekává intenzivní diplomatický tlak kolem budoucnosti Mercosuru a reakce trhů na politický návrat opozice ve Venezuele.",
-      "forecast_en": "Intense diplomatic pressure surrounding the future of Mercosur and market reactions to the political return of the opposition in Venezuela are expected over the coming days."
-    },
     {
       "date": "2026-12-05 06:02",
       "threat_level": "HIGH",
@@ -980,14 +970,22 @@
       "security_status_en": "South America is facing rising tensions driven by an escalating security crisis in Colombia, where the president's helicopter was targeted in a drone attack, and ongoing cartel violence in Ecuador. Political instability and declining public support for leaders in Argentina and Chile create an uncertain environment for economic reforms. Conversely, Brazil demonstrates fiscal discipline by advancing its 2027 surplus target and strengthening economic ties with China through panda bond issuance.",
       "forecast_cs": "V nejbližších dnech lze očekávat zostřenou bezpečnostní reakci v Kolumbii po dronovém útoku na prezidentský vrtulník a zvýšenou nervozitu investorů na argentinských trzích kvůli propadu Mileiho popularity.",
       "forecast_en": "Over the coming days, heightened security crackdowns in Colombia following the drone attack on the presidential helicopter and increased investor nervousness in Argentine markets due to Milei's falling popularity are expected."
+    },
+    {
+      "date": "2026-12-11 22:44",
+      "threat_level": "HIGH",
+      "security_status_cs": "Jižní čelí silnému tlaku v důsledku eskalace bezpečnostních rizik v Kolumbii, kde po dronovém útoku na prezidentský vrtulník následoval tvrdý zásah proti FARC. V Ekuadoru se mezitím hrotí situace kolem organizovaného zločinu spojeného s brutálními kartely a ekologickými katastrofami, zatímco Argentina řeší politickou nestabilitu před nadcházejícími volbami a propad popularity prezidenta Mileie.",
+      "security_status_en": "South America is facing intense pressure due to escalating security risks in Colombia, where a drone attack on the presidential helicopter was followed by a heavy military crackdown against FARC dissidents. Meanwhile, Ecuador is grappling with severe organized crime and ecological disasters, and Argentina is navigating political instability ahead of upcoming elections alongside falling approval ratings for President Milei.",
+      "forecast_cs": "V nejbližších dnech lze očekávat pokračující bezpečnostní operace v Kolumbii a zvýšenou nervozitu investorů na argentinských trzích kvůli propadu Mileiho popularity.",
+      "forecast_en": "Over the coming days, continued security operations in Colombia and elevated investor nervousness in Argentine markets due to Milei's falling popularity are expected."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 7× HIGH.",
   "market_data": {
     "bovespa": {
-      "value": 165566.44,
-      "date": "2026-12-10",
+      "value": 165174.38,
+      "date": "2026-12-11",
       "cached": false
     },
     "merval": {
@@ -996,10 +994,13 @@
       "cached": false
     },
     "usdbrl": {
-      "value": 5.7779,
+      "value": 5.7445,
       "date": "2026-12-11",
       "cached": false
     }
   },
-  "brl_czk": null
+  "brl_czk": {
+    "value": 3.946,
+    "date": "2026-12-11"
+  }
 }
