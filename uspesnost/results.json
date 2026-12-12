@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11T11:32",
+ "updated": "2026-12-12T11:50",
  "band": {
   "7": 2.0,
   "30": 5.0
  },
- "signals_total": 508,
+ "signals_total": 515,
  "summary": {
   "7": {
    "ALL": {
-    "n": 445,
-    "ok": 203,
-    "avg": -0.94
+    "n": 449,
+    "ok": 205,
+    "avg": -0.96
    },
    "BUY": {
     "n": 157,
@@ -18,50 +18,50 @@
     "avg": -0.65
    },
    "SELL": {
-    "n": 65,
-    "ok": 42,
-    "avg": -2.02
+    "n": 66,
+    "ok": 43,
+    "avg": -2.04
    },
    "HOLD": {
-    "n": 223,
-    "ok": 85,
-    "avg": -0.82
+    "n": 226,
+    "ok": 86,
+    "avg": -0.87
    }
   },
   "30": {
    "ALL": {
-    "n": 291,
-    "ok": 124,
-    "avg": -6.19
+    "n": 298,
+    "ok": 126,
+    "avg": -6.21
    },
    "BUY": {
-    "n": 102,
-    "ok": 31,
-    "avg": -5.69
+    "n": 106,
+    "ok": 32,
+    "avg": -5.65
    },
    "SELL": {
-    "n": 40,
-    "ok": 35,
-    "avg": -7.72
+    "n": 41,
+    "ok": 36,
+    "avg": -7.7
    },
    "HOLD": {
-    "n": 149,
+    "n": 151,
     "ok": 58,
-    "avg": -6.13
+    "avg": -6.2
    }
   }
  },
  "by_monitor": {
   "Rudé moře": {
    "7": {
-    "n": 64,
+    "n": 65,
     "ok": 36,
-    "avg": 0.96
+    "avg": 0.86
    },
    "30": {
-    "n": 39,
+    "n": 40,
     "ok": 21,
-    "avg": 0.79
+    "avg": 0.64
    }
   },
   "USA": {
@@ -71,16 +71,16 @@
     "avg": 0.17
    },
    "30": {
-    "n": 39,
-    "ok": 21,
-    "avg": -2.54
+    "n": 40,
+    "ok": 22,
+    "avg": -2.43
    }
   },
   "Evropa": {
    "7": {
     "n": 50,
     "ok": 19,
-    "avg": 0.58
+    "avg": 0.56
    },
    "30": {
     "n": 32,
@@ -95,9 +95,9 @@
     "avg": 0.4
    },
    "30": {
-    "n": 25,
+    "n": 26,
     "ok": 11,
-    "avg": 0.34
+    "avg": 0.06
    }
   },
   "Čína a Asie": {
@@ -107,8 +107,8 @@
     "avg": -1.95
    },
    "30": {
-    "n": 61,
-    "ok": 29,
+    "n": 62,
+    "ok": 30,
     "avg": -8.23
    }
   },
@@ -126,18 +126,91 @@
   },
   "Jižní Amerika": {
    "7": {
-    "n": 115,
-    "ok": 37,
-    "avg": -2.38
+    "n": 118,
+    "ok": 39,
+    "avg": -2.39
    },
    "30": {
-    "n": 70,
+    "n": 73,
     "ok": 15,
-    "avg": -14.9
+    "avg": -14.7
    }
   }
  },
  "signals": [
+  {
+   "monitor": "Čína a Asie",
+   "sector": "Polovodiče (TSMC, Samsung, ASML)",
+   "action": "HOLD",
+   "date": "2026-12-12",
+   "tickers": [
+    "TSM",
+    "005930.KS",
+    "ASML"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Automobilový průmysl (Toyota, Honda)",
+   "action": "BUY",
+   "date": "2026-12-12",
+   "tickers": [
+    "7203.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Argentina (Merval, YPF, MercadoLibre)",
+   "action": "HOLD",
+   "date": "2026-12-12",
+   "tickers": [
+    "^MERV",
+    "MELI",
+    "YPF"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
+   "action": "BUY",
+   "date": "2026-12-12",
+   "tickers": [
+    "CVX",
+    "PBR",
+    "EC"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
+   "action": "BUY",
+   "date": "2026-12-12",
+   "tickers": [
+    "JBS",
+    "BG",
+    "CSAN"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
   {
    "monitor": "Rudé moře",
    "sector": "Ropa a Plyn (např. Shell, BP, Chevron)",
@@ -171,6 +244,34 @@
   },
   {
    "monitor": "USA",
+   "sector": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
+   "action": "HOLD",
+   "date": "2026-12-11",
+   "tickers": [
+    "^GSPC"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "USA",
+   "sector": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
+   "action": "BUY",
+   "date": "2026-12-11",
+   "tickers": [
+    "LMT",
+    "RTX",
+    "NOC"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "USA",
    "sector": "Technologický sektor (Apple, Microsoft, Nvidia)",
    "action": "HOLD",
    "date": "2026-12-11",
@@ -185,42 +286,26 @@
    "ok30": null
   },
   {
+   "monitor": "Evropa",
+   "sector": "Energetika (TotalEnergies, Shell, RWE)",
+   "action": "HOLD",
+   "date": "2026-12-11",
+   "tickers": [
+    "SHEL",
+    "TTE.PA"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
    "monitor": "Blízký východ",
-   "sector": "Obranný průmysl (Elbit Systems, RTX, Lockheed Martin)",
+   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
    "action": "HOLD",
    "date": "2026-12-11",
    "tickers": [
-    "LMT",
-    "RTX"
-   ],
-   "ret7": null,
-   "ok7": null,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Polovodiče (TSMC, Samsung, ASML)",
-   "action": "HOLD",
-   "date": "2026-12-11",
-   "tickers": [
-    "TSM",
-    "005930.KS",
-    "ASML"
-   ],
-   "ret7": null,
-   "ok7": null,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Čínské akcie (ETF FXI, MCHI)",
-   "action": "SELL",
-   "date": "2026-12-11",
-   "tickers": [
-    "FXI",
-    "MCHI"
+    "CVX"
    ],
    "ret7": null,
    "ok7": null,
@@ -241,14 +326,28 @@
    "ok30": null
   },
   {
+   "monitor": "Japonsko",
+   "sector": "Technologie (Sony, SoftBank)",
+   "action": "SELL",
+   "date": "2026-12-11",
+   "tickers": [
+    "6758.T",
+    "9984.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
    "monitor": "Jižní Amerika",
-   "sector": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
+   "sector": "Argentina (Merval, YPF, MercadoLibre)",
    "action": "BUY",
    "date": "2026-12-11",
    "tickers": [
-    "CVX",
-    "PBR",
-    "EC"
+    "^MERV",
+    "MELI",
+    "YPF"
    ],
    "ret7": null,
    "ok7": null,
@@ -369,20 +468,6 @@
   },
   {
    "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, EWZ)",
-   "action": "HOLD",
-   "date": "2026-12-10",
-   "tickers": [
-    "^BVSP",
-    "EWZ"
-   ],
-   "ret7": null,
-   "ok7": null,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
    "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
    "action": "HOLD",
    "date": "2026-12-10",
@@ -405,6 +490,20 @@
     "JBS",
     "BG",
     "CSAN"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Brazilský akciový trh (Bovespa, EWZ)",
+   "action": "HOLD",
+   "date": "2026-12-10",
+   "tickers": [
+    "^BVSP",
+    "EWZ"
    ],
    "ret7": null,
    "ok7": null,
@@ -632,13 +731,12 @@
   },
   {
    "monitor": "Jižní Amerika",
-   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
-   "action": "BUY",
+   "sector": "Brazilský akciový trh (Bovespa, ETF EWZ)",
+   "action": "HOLD",
    "date": "2026-12-08",
    "tickers": [
-    "SCCO",
-    "SQM",
-    "FCX"
+    "^BVSP",
+    "EWZ"
    ],
    "ret7": null,
    "ok7": null,
@@ -647,12 +745,13 @@
   },
   {
    "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, ETF EWZ)",
-   "action": "HOLD",
+   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
+   "action": "BUY",
    "date": "2026-12-08",
    "tickers": [
-    "^BVSP",
-    "EWZ"
+    "SCCO",
+    "SQM",
+    "FCX"
    ],
    "ret7": null,
    "ok7": null,
@@ -681,6 +780,20 @@
    "tickers": [
     "6758.T",
     "9984.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Brazilský akciový trh (Bovespa, ETF EWZ)",
+   "action": "SELL",
+   "date": "2026-12-07",
+   "tickers": [
+    "^BVSP",
+    "EWZ"
    ],
    "ret7": null,
    "ok7": null,
@@ -726,20 +839,6 @@
     "JBS",
     "BG",
     "CSAN"
-   ],
-   "ret7": null,
-   "ok7": null,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, ETF EWZ)",
-   "action": "SELL",
-   "date": "2026-12-07",
-   "tickers": [
-    "^BVSP",
-    "EWZ"
    ],
    "ret7": null,
    "ok7": null,
@@ -1003,8 +1102,8 @@
     "BP",
     "CVX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -5.83,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -1017,7 +1116,7 @@
     "SHEL",
     "TTE.PA"
    ],
-   "ret7": -5.03,
+   "ret7": -5.46,
    "ok7": false,
    "ret30": null,
    "ok30": null
@@ -1032,7 +1131,7 @@
     "KOMB.PR",
     "EBS.VI"
    ],
-   "ret7": -2.72,
+   "ret7": -3.13,
    "ok7": false,
    "ret30": null,
    "ok30": null
@@ -1073,8 +1172,8 @@
     "MELI",
     "YPF"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -1.21,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1088,8 +1187,8 @@
     "SQM",
     "FCX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -4.91,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -1102,8 +1201,8 @@
     "^BVSP",
     "EWZ"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -2.96,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1191,108 +1290,6 @@
     "ASML"
    ],
    "ret7": -9.88,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Japonsko",
-   "sector": "Široký japonský akciový trh (Nikkei 225 ETF)",
-   "action": "BUY",
-   "date": "2026-12-03",
-   "tickers": [
-    "^N225"
-   ],
-   "ret7": -2.91,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Japonsko",
-   "sector": "Technologie (Sony, SoftBank)",
-   "action": "HOLD",
-   "date": "2026-12-03",
-   "tickers": [
-    "6758.T",
-    "9984.T"
-   ],
-   "ret7": -1.83,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
-   "action": "SELL",
-   "date": "2026-12-03",
-   "tickers": [
-    "SCCO",
-    "SQM",
-    "FCX"
-   ],
-   "ret7": -3.68,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
-   "action": "HOLD",
-   "date": "2026-12-03",
-   "tickers": [
-    "JBS",
-    "BG",
-    "CSAN"
-   ],
-   "ret7": -1.15,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
-   "action": "HOLD",
-   "date": "2026-12-03",
-   "tickers": [
-    "^BVSP",
-    "EWZ"
-   ],
-   "ret7": -3.42,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
-   "action": "HOLD",
-   "date": "2026-12-02",
-   "tickers": [
-    "MAERSK-B.CO",
-    "HLAG.DE",
-    "ZIM"
-   ],
-   "ret7": 4.4,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
-   "action": "BUY",
-   "date": "2026-12-02",
-   "tickers": [
-    "RHM.DE",
-    "TTE.PA",
-    "AIR.PA",
-    "ALV.DE"
-   ],
-   "ret7": 0.26,
    "ok7": true,
    "ret30": null,
    "ok30": null
