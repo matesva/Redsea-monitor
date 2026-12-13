@@ -1,101 +1,227 @@
 {
-  "last_updated": "2026-12-12T21:23:10Z",
+  "last_updated": "2026-12-13T06:00:50Z",
   "assessment": {
     "threat_level": "HIGH",
-    "sentiment_score": 72,
-    "security_status_cs": "Trhy zažívají silný šok po vstupu čínského modelu DeepSeek na scénu, což vyvolalo prudký propad v americkém a asijském sektoru AI infrastruktury a posílilo defenzivní měny jako jen a švýcarský frank. Regionální napětí mezitím roste v důsledku japonského rozmístění raket dlouhého doletu na Hokkaidu, což vyvolalo ostrou kritiku a hrozby od Severní Koreje. Připravovaný summit G20 a blížící se večeře prezidenta Trumpa s čínským protějškem Si Ťin-pchingem v Miami pak ukazují na přetrvávající obchodní a technologická tření mezi velmocemi.",
-    "security_status_en": "Markets are experiencing a severe shock following the emergence of China's DeepSeek model, triggering a sharp sell-off in US and Asian AI infrastructure sectors while boosting safe-haven currencies like the yen and Swiss franc. Meanwhile, regional tensions are escalating due to Japan's deployment of long-range missiles in Hokkaido, drawing sharp criticism and threats from North Korea. The upcoming G20 summit and President Trump's planned dinner with Chinese counterpart Xi Jinping in Miami underscore persistent trade and technological frictions between the superpowers.",
+    "sentiment_score": 75,
+    "security_status_cs": "Globální finanční trhy a technologický sektor čelí silnému tlaku v důsledku šoku způsobeného čínskou AI iniciativou DeepSeek, která vyvolala prudký výprodej amerických a asijských technologických titulů. Současně probíhající G20 summit v Miami a napětí v dodavatelských řetězcích, podtržené rostoucí inflační a deflační nestabilitou v Číně, zvyšují nervozitu investorů. Bezpečnostní rizika v regionu navíc umocňují přetrvávající geopolitické třenice a snahy o diverzifikaci technologických cest ze strany Indie a Austrálie.",
+    "security_status_en": "Global financial markets and the technology sector are facing severe pressure following a shock triggered by China's DeepSeek AI initiative, which sparked a sharp sell-off in US and Asian tech equities. The ongoing G20 summit in Miami and supply chain tensions, underscored by China's growing inflation and deflation volatility, are further escalating investor anxiety. Regional security risks are also amplified by persistent geopolitical friction and efforts by India and Australia to diversify their technology supply chains.",
     "recommendations": [
       {
         "sector_cs": "Polovodiče (TSMC, Samsung, ASML)",
         "sector_en": "Semiconductors (TSMC, Samsung, ASML)",
         "action": "SELL",
-        "reason_cs": "Zpřísňující se vývozní kontroly USA a Číny spolu s narušením ocenění po vstupu levnějších asijských modelů (DeepSeek) vytvářejí silný tlak na marže a poptávku v celém dodavatelském řetězci.",
-        "reason_en": "Tightening US-China export controls combined with valuation disruptions from cheaper Asian AI models (DeepSeek) are creating severe pressure on margins and demand across the supply chain."
+        "reason_cs": "Globální výprodej v sektoru AI a infrastruktury vyvolaný nástupem DeepSeek dramaticky zvyšuje tlak na marže a valuace výrobců čipů. Omezení a rostoucí konkurence z Číny vytvářejí krátkodobě neudržitelná rizika.",
+        "reason_en": "The global sell-off in the AI and infrastructure sector triggered by DeepSeek's emergence dramatically increases pressure on chipmaker margins and valuations. Controls and rising competition from China create unsustainable short-term risks."
       },
       {
         "sector_cs": "Čínské akcie (ETF FXI, MCHI)",
         "sector_en": "Chinese Equities (FXI, MCHI ETFs)",
-        "action": "HOLD",
-        "reason_cs": "Ačkoliv technologický pokrok ukázaný DeepSeekem posiluje pozici čínských inovací, domácí ekonomika nadále vykazuje zpomalování a riziko deflace, což neutralizuje krátkodobý optimismus.",
-        "reason_en": "While the technological progress demonstrated by DeepSeek bolsters Chinese innovation credentials, the domestic economy continues to show signs of slowdown and deflation risks, offsetting short-term optimism."
+        "action": "SELL",
+        "reason_cs": "Zpomalující ekonomika, hrozící návrat k výrobní deflaci a rostoucí potíže absolventů najít uplatnění ukazují na hlubší strukturální problémy. Nedávná politická a technologická volatilita podkopává důvěru investorů.",
+        "reason_en": "A slowing economy, looming return to producer deflation, and growing employment struggles among graduates point to deeper structural issues. Recent political and technological volatility undermines investor confidence."
       },
       {
         "sector_cs": "Japonské akcie (Nikkei 225 ETF)",
         "sector_en": "Japanese Equities (Nikkei 225 ETFs)",
         "action": "HOLD",
-        "reason_cs": "Japonský trh čelí protichůdným vlivům: na jedné straně posiluje jen jako bezpečný přístav v reakci na globální technologický výprodej, na druhou stranu roste geopolitické napětí s KLDR.",
-        "reason_en": "The Japanese market faces conflicting forces: on one hand, the yen is strengthening as a safe haven amid the global tech rout, while on the other, geopolitical tensions with North Korea are rising."
+        "reason_cs": "Trh těží z přílivu kapitálu do bezpečnějších aktiv (safe havens) a silného cestovního ruchu, avšak globální technologický výprodej a rostoucí tlak na bankovní sektor ohledně tokenizovaných vkladů omezují růstový potenciál.",
+        "reason_en": "The market benefits from safe-haven capital inflows and robust tourism, but the global tech sell-off and rising pressure on the banking sector regarding tokenized deposits limit upside potential."
       },
       {
         "sector_cs": "Obranný průmysl (Lockheed Martin, RTX, Mitsubishi Heavy)",
         "sector_en": "Defense Industry (Lockheed Martin, RTX, Mitsubishi Heavy)",
         "action": "BUY",
-        "reason_cs": "Zvyšující se napětí v severovýchodní Asii (nasazení raket v Japonsku a reakce KLDR) spolu se snahami Tokia o navyšování výdajů na obranu poskytují sektoru silnou fundamentální podporu.",
-        "reason_en": "Rising tensions in Northeast Asia (Japan's missile deployment and North Korea's response) alongside Tokyo's defense spending trajectory provide strong fundamental tailwinds for the sector."
+        "reason_cs": "Přetrvávající geopolitické napětí v Indo-Pacifiku, rozšiřující se regionální aliance a poptávka po lokalizaci obranných technologií (např. mezi Saúdskou Arábií a Jižní Koreou) zajišťují sektoru stabilní příjmy.",
+        "reason_en": "Persistent geopolitical tension in the Indo-Pacific, expanding regional alliances, and demand for defense technology localization (e.g., between Saudi Arabia and South Korea) ensure steady revenues for the sector."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Globální makroekonomická nervozita, obavy z vysokých sazeb a technologický výprodej v USA tlumí rizikový apetit investorů na středoevropských trzích, fundamenty firem však zůstávají stabilní.",
-        "reason_en": "Global macroeconomic nervousness, high-interest-rate concerns, and the US tech sell-off are dampening investor risk appetite in Central European markets, though corporate fundamentals remain stable."
+        "reason_cs": "Asijské technologické otřesy a globální makroekonomická nejistota mají na české blue-chips primárně nepřímý dopad skrze náladu na evropských trzích. Tituly poskytují stabilní dividendovou oporu v rozbouřeném prostředí.",
+        "reason_en": "Asian tech shocks and global macroeconomic uncertainty impact Czech blue-chips primarily through broader European market sentiment. These equities provide stable dividend support in a turbulent environment."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu na globálních trzích se zaměřením na výsledky summitu G20 a schůzku Trump-Si. Defenzivní aktiva a japonský jen zůstanou v silné pozici.",
-    "forecast_en": "Over the coming days, continued volatility is expected across global markets with a strong focus on the G20 summit outcomes and the Trump-Xi meeting. Defensive assets and the Japanese yen will remain well-bid.",
-    "forecast_review_cs": "Předchozí předpověď se plně potvrdila; šok způsobený platformou DeepSeek odstartoval silnou vlnu výprodejů v technologickém sektoru a podpořil příliv kapitálu do defenzivních aktiv a japonského jenu.",
-    "forecast_review_en": "The previous forecast was fully confirmed; the DeepSeek shock triggered a severe tech-sector sell-off and drove capital flows toward defensive assets and the Japanese yen."
+    "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou volatilitu a nervozitu na trzích kvůli dopadům šoku z DeepSeek na technologický sektor. Defenzivní aktiva, jako je japonský jen a švýcarský frank, zůstanou silně kupovaná.",
+    "forecast_en": "Over the coming days, heightened volatility and market nervousness are expected due to the fallout from the DeepSeek shock on the tech sector. Defensive assets such as the Japanese yen and Swiss franc will remain well-bid.",
+    "forecast_review_cs": "Předchozí předpověď se potvrdila, neboť trhy skutečně reagovaly na výsledky summitu G20 a schůzku Trump-Si, přičemž defenzivní aktiva a japonský jen posílily.",
+    "forecast_review_en": "The previous forecast was confirmed as markets indeed reacted to the G20 summit outcomes and the Trump-Xi meeting, with defensive assets and the Japanese yen strengthening."
   },
   "articles": [
     {
-      "title": "What to order this Christmas: Festive takeaways, roast meats and desserts in Singapore",
-      "summary": "Hosting Christmas at home? We’ve got the lowdown on festive spreads that require little more of you than setting the table.",
-      "link": "https://www.channelnewsasia.com/luxury/experiences/christmas-takeaways-singapore-2026-6647711",
-      "published": "Sun, 13 Dec 2026 05:12:12 +0800",
-      "source": "CNA"
+      "title": "Journeys on Hong Kong’s Tsuen Wan line delayed after object caught in power lines",
+      "summary": "Train journeys between Central and Tsuen Wan were extended by 15 to 20 minutes on Sunday afternoon after an object was caught in overhead power lines, Hong Kong’s rail operator has said.\nThe MTR Corporation said staff were carrying out repair work on the Tsuen Wan line and urged travellers to allow extra time for their journeys. It did not say what the object was.\nIt advised travellers to consider using other MTR lines or different modes of transport.\nPassengers who needed to cross the harbour...",
+      "link": "https://www.scmp.com/news/hong-kong/transport/article/3377874/journeys-hong-kongs-tsuen-wan-line-delayed-after-object-caught-power-lines",
+      "published": "Sun, 13 Dec 2026 05:57:52 +0000",
+      "source": "SCMP"
     },
     {
-      "title": "Mao Shimada captures gold at Grand Prix Final as Japan sweeps podium",
-      "summary": "Expectations had been high for the four-time junior world champion, skating in her first senior Grand Prix Final, and she rose to the occasion — closing out the prestigious series undefeated.",
-      "link": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
-      "published": "Sun, 13 Dec 2026 06:04:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "Malaysia’s 2026 SPM leak isn’t the first: A look back at major exam security breaches since 1974",
-      "summary": "<p>With three charged over the 2026 SPM leak, ST looks back at Malaysia’s past major exam breaches.</p>",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-2026-spm-leak-isnt-the-first-a-look-back-at-major-exam-security-breaches-since-1974",
-      "published": "Sun, 13 Dec 2026 05:00:00 +0800",
-      "source": "Straits Times"
-    },
-    {
-      "title": "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million",
-      "summary": "The GoFundMe campaign was set up to cover the victim's medical expenses, support his family, and help them travel from China to New York for his funeral.",
-      "link": "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
-      "published": "Sun, 13 Dec 2026 04:08:11 +0800",
-      "source": "CNA"
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
-      "summary": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome and memorable community programme",
-      "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-      "published": "Sun, 13 Dec 2026 00:58:21 +0530",
+      "title": "India and Australia must build their own way into global technology supply chains, says Australian Minister Tim Ayres",
+      "summary": "The lesson of the last decade, Tim Ayres said, is that 'it’s unwise to have all of your eggs in one basket’. For both countries, that means diverse and secure supply chains, building production capabilities that partners cannot do without, and feeding into each other’s supply chains 'in a complex and mutually supportive way’",
+      "link": "https://www.thehindu.com/news/national/india-and-australia-must-build-their-own-way-into-global-technology-supply-chains-says-australian-minister-tim-ayres/article71808538.ece",
+      "published": "Sun, 13 Dec 2026 11:24:43 +0530",
       "source": "The Hindu"
     },
     {
-      "title": "India PM in Ottawa for Carney talks, eyes Canada trade deal",
-      "summary": "Canadian leader Mark Carney is rebuilding ties with India after the 2023 killing of Hardeep Singh Nijjar, despite Sikh separatist protests.",
-      "link": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346",
-      "published": "Sun, 13 Dec 2026 02:50:52 +0800",
+      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+      "summary": "Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney",
+      "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+      "published": "Sun, 13 Dec 2026 11:18:25 +0530",
+      "source": "The Hindu"
+    },
+    {
+      "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
+      "summary": "The U.S. President pointed to the country's energy crisis amid a crippling de facto U.S. fuel embargo and said \"something will probably happen with Cuba over the not too distant future.\" He did not elaborate",
+      "link": "https://www.thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece",
+      "published": "Sun, 13 Dec 2026 10:31:18 +0530",
+      "source": "The Hindu"
+    },
+    {
+      "title": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
+      "summary": "The Quad’s first official maritime patrol aircraft exercise next year signals its push towards closer security cooperation after a lull in meetings between its top leaders, although analysts say the grouping remains wary of appearing to be a military alliance.\nWhile Australia, India, Japan and the United States have conducted similar drills together, a formal exercise under the Quad banner could send a stronger message and reassure regional partners about its security commitments.\nThe exercise,...",
+      "link": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
+      "published": "Sun, 13 Dec 2026 05:00:09 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "Today in Korean history",
+      "summary": "Dec. 14",
+      "link": "https://en.yna.co.kr/view/AEN20261213000200320",
+      "published": "Sun, 13 Dec 2026 14:00:01 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+      "summary": "“The threats of aggression against Cuba are real and growing,” Cuban President Miguel Diaz-Canel said on Saturday (Dec 12).",
+      "link": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
+      "published": "Sun, 13 Dec 2026 12:56:31 +0800",
       "source": "CNA"
     },
     {
-      "title": "Trump to sign trade deal with Vietnam during G-20 summit, White House says",
-      "summary": "<p>US negotiators are making progress on a similar deal with India, US officials said.</p>",
-      "link": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
-      "published": "Sun, 13 Dec 2026 02:13:33 +0800",
+      "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+      "summary": "Chinese President Xi Jinping left Beijing on Sunday for Miami, where he will take part in the G20 summit.\nXi’s entourage for the Group of 20 gathering includes Foreign Minister Wang Yi, Vice-Premier He Lifeng, and Cai Qi, often referred to as Xi’s chief of staff, according to state news agency Xinhua.\nLast month, Xi and US President Donald Trump held their third face-to-face meeting this year in the southern Chinese city of Shenzhen, where they also held trilateral talks with Russian President...",
+      "link": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+      "published": "Sun, 13 Dec 2026 04:49:09 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
+      "summary": "Fine dust pollution exceeded Thailand’s safety threshold of 37.5 micrograms per cubic metre in several Bangkok districts on Sunday (Dec 13), including areas popular with shoppers and tourists, with air quality expected to worsen until Dec 18.",
+      "link": "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726",
+      "published": "Sun, 13 Dec 2026 12:40:00 +0800",
+      "source": "CNA"
+    },
+    {
+      "title": "Tiger that escaped Indian zoo safely recaptured, forest minister says",
+      "summary": "<p>Dec 13 - A 12-year-old male tiger that escaped from a rescue centre in southern India has been recaptured after being tranquilised, the forest minister of Tamil Nadu state said on Sunday.</p>",
+      "link": "https://www.straitstimes.com/asia/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says",
+      "published": "Sun, 13 Dec 2026 12:39:09 +0800",
       "source": "Straits Times"
+    },
+    {
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "summary": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "published": "Sun, 13 Dec 2026 04:37:08 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "O'Rourke strikes to limit Australia to 260-6 at lunch on final day",
+      "summary": "",
+      "link": "https://www.channelnewsasia.com/sport/orourke-strikes-limit-australia-260-6-lunch-final-day-6712756",
+      "published": "Sun, 13 Dec 2026 12:34:50 +0800",
+      "source": "CNA"
+    },
+    {
+      "title": "Escaped tiger captured in India after frantic search",
+      "summary": "<p>The tiger had been linked to the deaths of two people in separate incidents.</p>",
+      "link": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
+      "published": "Sun, 13 Dec 2026 12:20:00 +0800",
+      "source": "Straits Times"
+    },
+    {
+      "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
+      "summary": "About 70 per cent of organisations that disclosed data breaches in Hong Kong this year did not say how many people were affected, with many also not mentioning what information was compromised, the South China Morning Post has found.\nThe findings prompted cybersecurity specialists to warn that incomplete disclosures could prevent affected individuals from protecting themselves in time.\nEducation, retail, insurance, healthcare and financial services were among the hardest-hit sectors.\nIndustry...",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
+      "published": "Sun, 13 Dec 2026 04:00:15 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "40% of Japan governors see need to manage foreign national intake",
+      "summary": "Many governors also called on the central government to support efforts to create an environment conducive to multicultural coexistence and provide financial assistance.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/governors-need-foreigners-quantitative-management/",
+      "published": "Sun, 13 Dec 2026 12:38:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "Malaysian drug kingpin Devid Udin spent a week in hiding before his arrest",
+      "summary": "<p>He hid in a rented house in Kalimantan before his arrest.</p>",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-drug-kingpin-devid-udin-spent-a-week-in-hiding-before-his-arrest",
+      "published": "Sun, 13 Dec 2026 11:34:00 +0800",
+      "source": "Straits Times"
+    },
+    {
+      "title": "Richest 20 pct of S. Korean households hold 65.5 pct of total household wealth: data",
+      "summary": "SEOUL, Dec. 13 (Yonhap) -- South Korea's wealthiest 20 percent of households acc...",
+      "link": "https://en.yna.co.kr/view/AEN20261213000800320",
+      "published": "Sun, 13 Dec 2026 12:14:35 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "Booking.com travelers generate 6.5 trillion yen in Japan economic output",
+      "summary": "The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/",
+      "published": "Sun, 13 Dec 2026 12:03:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+      "summary": "Punch died on Friday aged 1 year and 4 months while being treated for a suspected intestinal infection.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/",
+      "published": "Sun, 13 Dec 2026 12:03:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "(Yonhap Interview) Saudi minister sees ties with S. Korea as 'great foundation' for defense localization goal",
+      "summary": "SEOUL, Dec. 13 (Yonhap) -- A Saudi Arabian minister of state has said strong par...",
+      "link": "https://en.yna.co.kr/view/AEN20261211005000315",
+      "published": "Sun, 13 Dec 2026 12:00:11 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+      "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+      "published": "Sun, 13 Dec 2026 00:28:53 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+      "summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "published": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 22:59:55 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+      "source": "MarketWatch"
     },
     {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -105,129 +231,10 @@
       "source": "MarketWatch"
     },
     {
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "summary": "“I finally decided on two separate brokerage accounts.”",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 17:30:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "It was a small world for Japan’s stages in 2026",
-      "summary": "Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.",
-      "link": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
-      "published": "Sun, 13 Dec 2026 02:18:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "Pakistan warns U.S. of threat from 25 militant groups operating from Afghanistan",
-      "summary": "The meeting came a day after the United States and Pakistan held their first in-person political consultations in nearly a decade.",
-      "link": "https://www.thehindu.com/news/international/pakistan-warns-us-of-threat-from-25-militant-groups-operating-from-afghanistan/article71808636.ece",
-      "published": "Sat, 12 Dec 2026 22:31:34 +0530",
-      "source": "The Hindu"
-    },
-    {
-      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-      "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-      "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Yemen's Houthis say 55 killed in prison strike",
-      "summary": "Al-Masirah TV had released footage of the attack in Saada, the birthplace of the group, showing a small, concrete building that had partly collapsed into rubble and twisted metal",
-      "link": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
-      "published": "Sat, 12 Dec 2026 22:29:34 +0530",
-      "source": "The Hindu"
-    },
-    {
-      "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
-      "summary": "Malaysia has sent 1,450 Myanmar nationals back to a country where they risk persecution and forced military conscription",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 16:58:54 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
-      "summary": "US President Donald Trump will host a bilateral dinner with Chinese counterpart Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami next week, but no major announcements are likely to emerge from the talks, the White House said on Saturday.\n“Just like at Shenzhen, we are not expecting any announcements from this event,” said Anna Kelly, principal deputy press secretary at the White House, referencing the leaders’ meeting in the southern Chinese city last month.\nShe added that...",
-      "link": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
-      "published": "Sat, 12 Dec 2026 16:24:59 +0000",
-      "source": "SCMP"
-    },
-    {
-      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-      "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 16:10:54 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "North Korea to designate Japan’s long-range weapons sites as ‘major targets’",
-      "summary": "<p>Move comes a day after Tokyo deployed long-range missiles on northern Hokkaido island, near Russia.</p>",
-      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-to-designate-japans-long-range-weapons-sites-as-major-targets",
-      "published": "Sat, 12 Dec 2026 22:46:00 +0800",
-      "source": "Straits Times"
-    },
-    {
-      "title": "Belgium’s PM quits after failing to break budget deadlock",
-      "summary": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement.\n“The prime minister tendered his government’s resignation after budget negotiations broke down,” the palace said after De Wever held talks with King Philippe. “The king accepted the resignation and asked the government to stay on in a caretaker capacity.”\nDe Wever, a conservative Flemish nationalist, took...",
-      "link": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
-      "published": "Sat, 12 Dec 2026 14:44:12 +0000",
-      "source": "SCMP"
-    },
-    {
-      "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
-      "summary": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat configuration.\nOne clear exception is the Caihong-9, the largest member of the “CH” drone family from China Aerospace Science and Technology Corporation (CASC).\nDominating the state defence contractor’s stand at the Zhuhai air show, the unmanned aerial vehicle (UAV) features a nose painted to resemble a shark’s head, a nod...",
-      "link": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
-      "published": "Sat, 12 Dec 2026 14:25:20 +0000",
-      "source": "SCMP"
-    },
-    {
-      "title": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
-      "summary": "SEOUL, Dec. 12 (Yonhap) -- North Korea on Saturday criticized Japan's recent dep...",
-      "link": "https://en.yna.co.kr/view/AEN20261212002100320",
-      "published": "Sat, 12 Dec 2026 23:10:04 +0900",
-      "source": "Yonhap"
-    },
-    {
-      "title": "Malaysia’s China-backed US$18 billion East Coast Rail Link takes maiden trip",
-      "summary": "A US$18 billion, China-backed railway project in Malaysia that was cancelled and then revived began operations on Saturday, in a milestone for Beijing’s Belt and Road Initiative infrastructure programme.\nThe 665km East Coast Rail Link (ECRL) project, connecting northeastern Malaysia to the Strait of Malacca, was scrapped in 2018 by then-prime minister Mahathir Mohamad, who had pledged to renegotiate or cancel what he called “unfair” Chinese megaprojects approved by his predecessor.\nIt was...",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
-      "published": "Sat, 12 Dec 2026 13:21:47 +0000",
-      "source": "SCMP"
-    },
-    {
-      "title": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead",
-      "summary": "Japan would fall far short of two key demands under the new plan, including spending 3.5% of gross domestic product on core defense by 2031.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
-      "published": "Sat, 12 Dec 2026 18:08:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "Gwangju FC staying put in K League 1 for '27 after winning playoffs",
-      "summary": "SEOUL, Dec. 12 (Yonhap) -- Gwangju FC will stay put in the top league in South K...",
-      "link": "https://en.yna.co.kr/view/AEN20261212001900315",
-      "published": "Sat, 12 Dec 2026 17:01:08 +0900",
-      "source": "Yonhap"
-    },
-    {
-      "title": "Today in Korean history",
-      "summary": "Dec. 13",
-      "link": "https://en.yna.co.kr/view/AEN20261212000700315",
-      "published": "Sat, 12 Dec 2026 14:00:00 +0900",
-      "source": "Yonhap"
-    },
-    {
       "title": "The 72-metre scroll that tells the story of an entire Indian epic",
       "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk9901074o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 00:27:21 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 23:37:14 GMT",
       "source": "BBC News"
     },
     {
@@ -250,13 +257,6 @@
       "link": "https://thediplomat.com/2026/12/the-new-us-congress-will-continue-the-washington-consensus-on-china/",
       "published": "Sat, 12 Dec 2026 02:14:00 +0900",
       "source": "The Diplomat"
-    },
-    {
-      "title": "Viral star Punch, the Japanese baby monkey, dies",
-      "summary": "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.",
-      "link": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 14:13:49 GMT",
-      "source": "BBC News"
     },
     {
       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
@@ -301,44 +301,35 @@
       "source": "WSJ Markets"
     },
     {
+      "title": "US, China each have an Achilles' heel in the race to dominate AI",
+      "summary": "",
+      "link": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai",
+      "published": "2026-12-13 06:00",
+      "source": "Nikkei Asia"
+    },
+    {
+      "title": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
+      "summary": "",
+      "link": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical",
+      "published": "2026-12-13 06:00",
+      "source": "Nikkei Asia"
+    },
+    {
+      "title": "BOJ and Japan banks race to catch up on tokenized deposits",
+      "summary": "",
+      "link": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+      "published": "2026-12-13 06:00",
+      "source": "Nikkei Asia"
+    },
+    {
       "title": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
       "summary": "",
       "link": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties",
-      "published": "2026-12-12 21:23",
-      "source": "Nikkei Asia"
-    },
-    {
-      "title": "Well-behaved chatbots may support children, but cannot replace humans",
-      "summary": "",
-      "link": "https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans",
-      "published": "2026-12-12 21:23",
-      "source": "Nikkei Asia"
-    },
-    {
-      "title": "7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup",
-      "summary": "",
-      "link": "https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup",
-      "published": "2026-12-12 21:23",
-      "source": "Nikkei Asia"
-    },
-    {
-      "title": "US-China AI safety talks falter under fresh chip export curbs",
-      "summary": "",
-      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
-      "published": "2026-12-12 21:23",
+      "published": "2026-12-13 06:00",
       "source": "Nikkei Asia"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-27 06:00",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 72,
-      "incidents": 40,
-      "hangseng": 22755.75,
-      "usd_czk": 22.281
-    },
     {
       "date": "2026-11-27 15:55",
       "threat_level": "HIGH",
@@ -599,6 +590,15 @@
       "incidents": 40,
       "hangseng": 22227.41,
       "usd_czk": 22.639
+    },
+    {
+      "date": "2026-12-13 06:00",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 75,
+      "incidents": 40,
+      "hangseng": 22227.41,
+      "usd_czk": 22.639
     }
   ],
   "locations": [
@@ -624,11 +624,11 @@
       "name_en": "Seoul"
     },
     {
-      "key": "Pyongyang",
-      "lat": 39.0392,
-      "lon": 125.7625,
-      "name_cs": "Pchjongjang",
-      "name_en": "Pyongyang"
+      "key": "Hong Kong",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "name_cs": "Hongkong",
+      "name_en": "Hong Kong"
     },
     {
       "key": "Delhi",
@@ -645,18 +645,11 @@
       "name_en": "Islamabad"
     },
     {
-      "key": "Hanoi",
-      "lat": 21.0285,
-      "lon": 105.8542,
-      "name_cs": "Hanoj",
-      "name_en": "Hanoi"
-    },
-    {
-      "key": "Singapore",
-      "lat": 1.3521,
-      "lon": 103.8198,
-      "name_cs": "Singapur",
-      "name_en": "Singapore"
+      "key": "Bangkok",
+      "lat": 13.7563,
+      "lon": 100.5018,
+      "name_cs": "Bangkok",
+      "name_en": "Bangkok"
     },
     {
       "key": "Kuala Lumpur",
@@ -671,20 +664,6 @@
       "lon": 149.13,
       "name_cs": "Canberra",
       "name_en": "Canberra"
-    },
-    {
-      "key": "Kabul",
-      "lat": 34.5553,
-      "lon": 69.2075,
-      "name_cs": "Kábul",
-      "name_en": "Kabul"
-    },
-    {
-      "key": "Yangon",
-      "lat": 16.8409,
-      "lon": 96.1735,
-      "name_cs": "Rangún",
-      "name_en": "Yangon"
     },
     {
       "key": "Washington",
@@ -727,11 +706,35 @@
       "auto": true
     },
     {
+      "key": "Cuba",
+      "lat": 21.5,
+      "lon": -79,
+      "name_cs": "Kuba",
+      "name_en": "Cuba",
+      "auto": true
+    },
+    {
       "key": "Russia",
       "lat": 55.75,
       "lon": 37.62,
       "name_cs": "Rusko",
       "name_en": "Russia",
+      "auto": true
+    },
+    {
+      "key": "Israel",
+      "lat": 31.5,
+      "lon": 34.8,
+      "name_cs": "Izrael",
+      "name_en": "Israel",
+      "auto": true
+    },
+    {
+      "key": "Iran",
+      "lat": 32.4,
+      "lon": 53.7,
+      "name_cs": "Írán",
+      "name_en": "Iran",
       "auto": true
     },
     {
@@ -767,6 +770,14 @@
       "auto": true
     },
     {
+      "key": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
+      "name_cs": "Jihoafrická republika",
+      "name_en": "South Africa",
+      "auto": true
+    },
+    {
       "key": "Colombia",
       "lat": 4.57,
       "lon": -74.3,
@@ -784,43 +795,43 @@
     }
   ],
   "location_counts": {
-    "Beijing": 165,
-    "Hong Kong": 152,
-    "Tokyo": 140,
+    "Beijing": 166,
+    "Hong Kong": 153,
+    "Tokyo": 141,
     "Shanghai": 34,
-    "Seoul": 142,
+    "Seoul": 143,
     "South China Sea": 21,
     "Taipei": 88,
     "Manila": 81,
     "Pyongyang": 105,
-    "Washington, D.C.": 3,
+    "Washington, D.C.": 1,
     "Los Angeles": 1,
     "Florida": 1,
     "Rusko": 2,
     "Írán": 1,
-    "Čína": 10,
+    "Čína": 11,
     "Tchaj-wan": 3,
     "Japonsko": 1,
-    "Indie": 7,
+    "Indie": 8,
     "Londýn": 1,
     "Berlín": 2,
     "Paříž": 1,
     "Pákistán": 1,
     "San Francisco": 1,
-    "Kanada": 3,
+    "Kanada": 1,
     "Ukrajina": 4,
     "Singapur": 1,
-    "Austrálie": 1,
-    "Delhi": 133,
+    "Austrálie": 4,
+    "Delhi": 134,
     "Singapore": 100,
-    "Kuala Lumpur": 102,
-    "Canberra": 100,
-    "New York": 2,
+    "Kuala Lumpur": 103,
+    "Canberra": 101,
+    "New York": 1,
     "Ithaca (Cornell)": 1,
     "Argentina": 1,
     "Súdán": 1,
     "Kolumbie": 1,
-    "Islamabad": 94,
+    "Islamabad": 95,
     "Jakarta": 107,
     "Izrael": 1,
     "Turecko": 1,
@@ -834,13 +845,13 @@
     "Řím": 1,
     "Brusel": 1,
     "Jihoafrická republika": 1,
-    "Bangkok": 66,
+    "Bangkok": 67,
     "Hanoi": 48,
     "Taiwan Strait": 3,
     "Kalifornie": 1,
     "Paraguay": 1,
     "Praha": 1,
-    "Kuba": 1,
+    "Kuba": 2,
     "Varšava": 3,
     "Aljaška": 1,
     "Havaj": 1,
@@ -876,17 +887,9 @@
     "key": "Beijing",
     "name_cs": "Peking",
     "name_en": "Beijing",
-    "count": 165
+    "count": 166
   },
   "archive": [
-    {
-      "date": "2026-12-06 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Globální technologické trhy zasáhly obavy po nástupu čínského modelu AI DeepSeek, což vyvolalo výprodeje v polovodičovém sektoru a posílilo bezpečné přístavy jako japonský jen. Současně přetrvávají geopolitická třenice v Jihočínském moři, kde Čína dál vystupuje agresivně vůči Filipínám, a roste tlak USA na omezování přístupu čínských automobilek a technologií.",
-      "security_status_en": "Global tech markets faced heavy shocks following the rise of Chinese AI startup DeepSeek's model, triggering a major sell-off in AI infrastructure and boosting safe havens like the Japanese yen. Meanwhile, geopolitical friction persists in the South China Sea with aggressive Chinese maneuvers against Philippine vessels, alongside escalating US regulatory pressure restricting Chinese automakers and semiconductor flows.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující nervozitu na globálních akciových trzích kvůli přehodnocování valuací v AI sektoru a zvýšenou poptávku po bezpečných měnách.",
-      "forecast_en": "Over the coming days, continued nervousness in global equities is expected due to AI valuation reassessments, alongside sustained demand for safe-haven currencies."
-    },
     {
       "date": "2026-12-06 14:58",
       "threat_level": "HIGH",
@@ -990,6 +993,14 @@
       "security_status_en": "Markets are experiencing a severe shock following the emergence of China's DeepSeek model, triggering a sharp sell-off in US and Asian AI infrastructure sectors while boosting safe-haven currencies like the yen and Swiss franc. Meanwhile, regional tensions are escalating due to Japan's deployment of long-range missiles in Hokkaido, drawing sharp criticism and threats from North Korea. The upcoming G20 summit and President Trump's planned dinner with Chinese counterpart Xi Jinping in Miami underscore persistent trade and technological frictions between the superpowers.",
       "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu na globálních trzích se zaměřením na výsledky summitu G20 a schůzku Trump-Si. Defenzivní aktiva a japonský jen zůstanou v silné pozici.",
       "forecast_en": "Over the coming days, continued volatility is expected across global markets with a strong focus on the G20 summit outcomes and the Trump-Xi meeting. Defensive assets and the Japanese yen will remain well-bid."
+    },
+    {
+      "date": "2026-12-13 06:00",
+      "threat_level": "HIGH",
+      "security_status_cs": "Globální finanční trhy a technologický sektor čelí silnému tlaku v důsledku šoku způsobeného čínskou AI iniciativou DeepSeek, která vyvolala prudký výprodej amerických a asijských technologických titulů. Současně probíhající G20 summit v Miami a napětí v dodavatelských řetězcích, podtržené rostoucí inflační a deflační nestabilitou v Číně, zvyšují nervozitu investorů. Bezpečnostní rizika v regionu navíc umocňují přetrvávající geopolitické třenice a snahy o diverzifikaci technologických cest ze strany Indie a Austrálie.",
+      "security_status_en": "Global financial markets and the technology sector are facing severe pressure following a shock triggered by China's DeepSeek AI initiative, which sparked a sharp sell-off in US and Asian tech equities. The ongoing G20 summit in Miami and supply chain tensions, underscored by China's growing inflation and deflation volatility, are further escalating investor anxiety. Regional security risks are also amplified by persistent geopolitical friction and efforts by India and Australia to diversify their technology supply chains.",
+      "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou volatilitu a nervozitu na trzích kvůli dopadům šoku z DeepSeek na technologický sektor. Defenzivní aktiva, jako je japonský jen a švýcarský frank, zůstanou silně kupovaná.",
+      "forecast_en": "Over the coming days, heightened volatility and market nervousness are expected due to the fallout from the DeepSeek shock on the tech sector. Defensive assets such as the Japanese yen and Swiss franc will remain well-bid."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
@@ -1006,8 +1017,8 @@
       "cached": false
     },
     "usdcny": {
-      "value": 6.67,
-      "date": "2026-12-12",
+      "value": 6.68,
+      "date": "2026-12-13",
       "cached": false
     }
   },
