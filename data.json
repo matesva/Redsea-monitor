@@ -1,66 +1,213 @@
 {
-  "last_updated": "2026-12-16T06:00:45Z",
+  "last_updated": "2026-12-16T16:35:34Z",
   "assessment": {
     "threat_level": "CRITICAL",
     "sentiment_score": 92,
-    "security_status_cs": "Bezpečnostní situace v regionu Blízkého východu a Rudého moře se nadále vyostřuje po přímých útocích Houthiů na Saúdskou Arábii a eskalaci incidentů v Hormuzském průlivu, kde došlo k poškození katarského LNG tankerů. Námořní doprava čelí rostoucím rizikům, nelegálním přepadům plavidel a pokračujícím snahám o obcházení americké blokády.",
-    "security_status_en": "The security situation in the Middle East and Red Sea region continues to deteriorate following direct Houthi attacks on Saudi Arabia and escalating incidents in the Strait of Hormuz, where a Qatari LNG tanker was damaged. Maritime shipping faces mounting risks, illegal boardings, and ongoing attempts to break the US naval blockade.",
+    "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras nadále prudce eskaluje, což dokládají nové útoky Houthiů na plavidla a energetickou infrastrukturu včetně úderu v Rijádu a incidentů kolem Hormuzského průlivu. Houthiové rozšiřují své opevnění u Bab al-Mandeb, zatímco roste počet ilegálních přepadů lodí v Adenském zálivu.",
+    "security_status_en": "The security situation in the Middle East and maritime routes continues to escalate sharply, evidenced by fresh Houthi attacks on vessels and energy infrastructure including a strike in Riyadh and incidents around the Strait of Hormuz. The Houthis are expanding fortifications near Bab al-Mandeb, while illegal boardings in the Gulf of Aden increase.",
     "recommendations": [
       {
         "sector_cs": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
         "sector_en": "Maritime Shipping (e.g. Maersk, Hapag-Lloyd, ZIM)",
         "action": "BUY",
-        "reason_cs": "Přetrvávající krize v Rudém moři a omezená kapacita Panamského průplavu udržují spotové sazby za přepravu na vysokých úrovních.",
-        "reason_en": "Ongoing Red Sea disruptions and constrained Panama Canal capacity keep freight spot rates at elevated levels."
+        "reason_cs": "Přetrvávající útoky a napjaté kapacity v Panamském i Suezském průlivu udržují vysoké sazbové marže a poptávku po alternativních trasách.",
+        "reason_en": "Persistent attacks and tight capacities in both the Panama and Suez canals maintain high freight rate margins and demand for alternative routes."
       },
       {
         "sector_cs": "Obranný průmysl (např. RTX, Lockheed Martin, BAE Systems)",
         "sector_en": "Defense Industry (e.g. RTX, Lockheed Martin, BAE Systems)",
         "action": "BUY",
-        "reason_cs": "Geopolitická nestabilita, rozsáhlé útoky v zálivu a selhávající politická jednání o americkém obranném balíčku podtrhují poptávku po vojenských technologiích.",
-        "reason_en": "Geopolitical instability, widespread Gulf attacks, and legislative gridlock over defense spending underscore robust demand for military tech."
+        "reason_cs": "Zintenzivnění regionálních konfliktů a poptávka po protidronových systémech a autonomních vojenských technologiích zajišťují silný příliv zakázek.",
+        "reason_en": "Intensifying regional conflicts and demand for counter-drone systems and autonomous military technologies ensure strong order inflows."
       },
       {
         "sector_cs": "Ropa a Plyn (např. Shell, BP, Chevron)",
         "sector_en": "Oil & Gas (e.g. Shell, BP, Chevron)",
-        "action": "BUY",
-        "reason_cs": "Útoky na energetickou infrastrukturu a tankery v Hormuzském průlivu spolu s nečekaným poklesem amerických zásob tlačí ceny komodit vzhůru.",
-        "reason_en": "Attacks on energy infrastructure and tankers in the Strait of Hormuz, combined with a surprise U.S. inventory draw, support higher commodity prices."
+        "action": "HOLD",
+        "reason_cs": "Sektor těží z vysokých cen a rostoucí konsolidace (např. v Kanadě), ale čelí silným provozním rizikům a útokům na energetickou infrastrukturu v Zálivu.",
+        "reason_en": "The sector benefits from high prices and rising consolidation (e.g., in Canada), but faces severe operational risks and attacks on Gulf energy infrastructure."
       },
       {
         "sector_cs": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
         "sector_en": "European Consumer & Automotive (e.g. Volvo, BMW)",
-        "action": "HOLD",
-        "reason_cs": "Firmy se potýkají s vyššími náklady na logistiku a riziky kybernetických útoků, které mohou narušit globální dodavatelské řetězce.",
-        "reason_en": "Companies face higher logistics costs and rising cyber-attack risks that threaten to disrupt global supply chains."
+        "action": "SELL",
+        "reason_cs": "Narušené dodavatelské řetězce v důsledku krizí v námořní dopravě a rostoucí náklady na logistiku silně tlačí na marže automobilek.",
+        "reason_en": "Disrupted supply chains due to maritime shipping crises and surging logistics costs are putting heavy pressure on automotive margins."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí bankovní sektor a energetika zůstávají stabilní, ale globální geopolitické napětí limituje výraznější růstový potenciál.",
-        "reason_en": "Domestic banking and energy remain stable, but broader global geopolitical tensions limit significant upside potential."
+        "reason_cs": "Domácí banky a energetika si drží stabilní pozice, ale jsou citlivé na širší náladu na evropských trzích a globální makroekonomickou nestabilitu.",
+        "reason_en": "Domestic banks and utilities maintain stable positions but remain sensitive to broader European market sentiment and global macroeconomic instability."
       },
       {
         "sector_cs": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "sector_en": "European blue-chips (e.g. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "action": "BUY",
-        "reason_cs": "Energetické a obranné tituly profitují z přetrvávající válečné prémie a rostoucí poptávky po zajištění proti rizikům.",
-        "reason_en": "Energy and defense heavyweights benefit from sustained wartime risk premiums and strong demand for asset protection."
+        "reason_cs": "Silná zastoupení v obranném a energetickém sektoru kompenzují makroekonomická rizika a těží ze zbrojních a energetických investic v Evropě.",
+        "reason_en": "Strong representation in defense and energy sectors offsets macroeconomic risks and benefits from European rearmament and energy investments."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat další eskalaci útoků v oblasti Hormuzského průlivu, pokračující volatilitu cen ropy a přísnější bezpečnostní opatření pro tankery.",
-    "forecast_en": "Over the coming days, further escalation of attacks around the Strait of Hormuz, continued crude oil volatility, and stricter security protocols for tankers are expected.",
-    "forecast_review_cs": "Předchozí předpověď o eskalaci napětí v Hormuzském průlivu, vysoké volatilitě komodit a zpřísňování protokolů byla dnešními zprávami o útocích na tankery plně potvrzena.",
-    "forecast_review_en": "The previous forecast regarding the escalation of tensions in the Strait of Hormuz, high commodity volatility, and tightening security protocols was fully confirmed by today's tanker attack news."
+    "forecast_cs": "V nejbližších dnech lze očekávat další pokračování útoků v oblasti Hormuzského průlivu a Rudého moře, což udrží vysokou nervozitu na komoditních a energetických trzích.",
+    "forecast_en": "Over the coming days, further continuation of attacks in the Strait of Hormuz and the Red Sea is expected, keeping high nervousness in commodity and energy markets.",
+    "forecast_review_cs": "Předchozí předpověď eskalace útoků v Hormuzském průlivu a přísnějších bezpečnostních opatření byla zcela potvrzena dnešními zprávami o nových útocích na tankery a infrastrukturu.",
+    "forecast_review_en": "The previous forecast of escalating attacks in the Strait of Hormuz and stricter security measures was fully confirmed by today's news of new attacks on tankers and infrastructure."
   },
   "articles": [
     {
-      "title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
-      "summary": "Crude oil prices today recouped some of their earlier losses following the American Petroleum Institute’s weekly inventory report that showed a draw of some 1.43 million barrels versus an expected build of 500,000 barrels for last week. As a result, at the time of writing, Brent crude traded at $83.85 per barrel, with West Texas Intermediate at $76.56 per barrel. Both are far below their October peaks but higher than pre-war price levels. Attacks on tankers in the Persian Gulf continue, but traders appear to be more focused on the amount…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
-      "published": "Tue, 15 Dec 2026 23:45:00 -0600",
+      "title": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
+      "summary": "Canadian oil and gas mergers and acquisitions jumped 54% this year to more than C$48.8 billion (US$33.9 billion), as high crude prices and Ottawa's push to expand oil and gas development fuel a wave of consolidation. Data provided to Reuters by Sayer Energy Advisors puts 2026 dealmaking at its highest since 2014, second only to the record set in 2012. Deals worth more than about $3.5 million numbered 73 through early December, up from 46 in 2025. Shell's $16.4 billion purchase of ARC Resources, the largest acquisition of a Canadian oil and gas…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
+      "published": "Wed, 16 Dec 2026 10:30:00 -0600",
       "source": "OilPrice"
+    },
+    {
+      "title": "UKMTO reports debris falling near UAE’s Fujairah anchorage",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-debris-falling-near-uaes-fujairah-anchorage\" rel=\"bookmark\">\n<span class=\"field field-title\">UKMTO reports debris falling near UAE’s Fujairah anchorage</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>UK’s Maritime Trade Organisation (UKMTO) said on Tuesday that it received multiple reports of an incident near Fujairah anchorage, in the United Arab Emirates.</p>\n\n<p>“Vessels have reported debris from unknown projectiles falling onto their deck, causing minor damage”, UKMTO wrote in a post on X.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">UKMTO WARNING 249-26 Click here to view the full warning⤵️ https://t.co/TsprAzizvo #MaritimeSecurity #MarSec https://t.co/H5QDT7hu7r</p>\n— UKMTO Operations Centre (@UK_MTO) <a href=\"https://x.com/UK_MTO/status/2133225033732604182?ref_src=twsrc%5Etfw\">December 16, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-debris-falling-near-uaes-fujairah-anchorage",
+      "published": "Wed, 16 Dec 2026 16:23:36 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+      "summary": "<p>The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board</p><p>Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. <strong>Richard Partington</strong> has the story.</p><p><strong>Andy Burnham</strong> has said that he would like to see salaries come down for some of the highest-paid people at the BBC.</p><p>I think we do need to see action on inflated salaries.</p><p>Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter.</p><p>We should be tough on salaries. There are inflated salaries I can’t justify.</p> <a href=\"https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+      "published": "Wed, 16 Dec 2026 16:13:21 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "US Oil Inventory Rise Falters",
+      "summary": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The decrease brings commercial stockpiles to 422.5 million barrels, according to government data, which is now just 1% below the five-year average for this time of year. The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inventories had risen by 1.432 million barrels…",
+      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
+      "published": "Wed, 16 Dec 2026 09:45:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
+      "summary": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases. Total crude oil imports in India dropped to 19.65 million tons, or about 4.8 million barrels per day (bpd) last month, down from the record high of 5.58 million bpd imported in October, and the lowest level since August’s 19.14 million tons, according to the data by the Indian Oil Ministry released today. India’s crude oil imports declined by about 6.2% compared to the 20.94 million…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
+      "published": "Wed, 16 Dec 2026 09:30:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+      "summary": "<p>​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high</p><p><strong>• </strong><a href=\"https://www.theguardian.com/commentisfree/2018/mar/22/this-is-europe-sign-up-guardian-email-updates\"><strong>Don’t get This Is Europe delivered to your inbox? Sign up here</strong></a></p><p>Few things have tested my patience this year quite like Marie. For days, I had rung a building management company to fix the broken heater in my bedroom but failed to get past “Marie, the AI-assistant”. In the rapid patter of an overly agreeable gen Z person, the chatbot falsely told me all employees were in calls, misspelled my name three times when taking my email address (“You’re right, A-J-I-T, Agit”), and refused to connect me with a human being.</p><p>I am not the first to feel my blood boil while dealing with customer service bots, but I was making those calls while doing the final checks on an <a href=\"https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution\">investigation</a> into Europe’s datacentre boom. Together with journalists from <a href=\"https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-\">Investigate Europe</a>, Le Monde, El País, Die Zeit, and several more of Europe’s leading media organisations, we built the first public map of the continent’s datacentre pipeline and estimated the environmental toll it could take.</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "published": "Wed, 16 Dec 2026 15:25:41 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "‘If they come after us, will you hide us?’ An Iranian Jew on growing up under the Islamic Republic",
+      "summary": "<img align=\"right\" alt=\"Iranian-American legal scholar Benji Basire. (photo credit: SAM HALPERN)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1080,w_1920/751126\" title=\"Iranian-American legal scholar Benji Basire. (photo credit: SAM HALPERN)\" /><br />Iranian-American legal scholar Benji Basire speaks to the Post about growing up Jewish under the Islamic Republic, Iranians’ ongoing fight for freedom, and the bond between Israelis and Iranians. <br />",
+      "link": "https://www.jpost.com/podcast/jpost-sits-down-with/article-918409",
+      "published": "Wed, 16 Dec 2026 15:13:57 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
+      "summary": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O’Neill vowed to step up the hydrocarbon giant’s drive to shore up its balance sheet, floating the prospect of fresh share buybacks towards the end of next year 2027 if oil prices remain elevated. BP vowed to cut costs by some 30 per cent to $16bn (£12.5bn) by the end of the decade. It also said it would…",
+      "link": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
+      "published": "Wed, 16 Dec 2026 09:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "summary": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 14:25:59 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army",
+      "summary": "<p>Marauder, Saronic’s MUSV-class autonomous ship, will carry cargo for U.S. Army Western Hemisphere Command, marking the command’s first operational use of an autonomous ship. Saronic press release Saronic and the U.S. Army today began a 90-day operational mission with Marauder, the company’s MUSV-class autonomous ship, as a demonstration of how maritime autonomy can enable intratheater ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/\">Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
+      "link": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+      "published": "Wed, 16 Dec 2026 14:19:01 +0000",
+      "source": "Naval News"
+    },
+    {
+      "title": "What is Unifil and why is it leaving Lebanon?",
+      "summary": "<article class=\"explainers default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/explainers/lebanon-unifil-israel-mission-end\" rel=\"bookmark\">\n<span class=\"field field-title\">What is Unifil and why is it leaving Lebanon?</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/wassim-mroueh\" lang=\"lang\" title=\"View user profile.\">Wassim Mroueh</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-14T15:06:12+00:00\" title=\"14 December 2026 15:06 GMT\">Mon, 12/14/2026 - 15:06</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">The UN peacekeeping force, tasked with acting as a channel of communication between Lebanon and Israel, ends its mission on 31 December 2026</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"835\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"alt\" height=\"835\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/lebanon-tyre-unifil-bomb-vehicle-december-2011-afp.jpg.jpg?itok=tsdar4Gq\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Unifil staff inspect a vehicle at the scene where a powerful bomb struck a UN peacekeeping patrol in Tyre in December 2011, wounding five French soldiers and a civilian (AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">On</div>\n                  <div class=\"field field-body clearfix\"><p style=\"line-height: 1.295; margin-bottom: 11px;\">Talks between <a href=\"https://www.middleeasteye.net/countries/israel\">Israel</a> and <a href=\"https://www.middleeasteye.net/countries/lebanon\">Lebanon</a> about Israeli forces withdrawing from the country’s south and disarmament of Hezbollah have stalled.</p>\n\n<p style=\"line-height: 1.295; margin-bottom: 11px;\">A <a href=\"https://www.middleeasteye.net/countries/us\">US</a>-brokered <a href=\"https://www.middleeasteye.net/news/lebanon-israel-sign-framework-agreement-end-war\">Trilateral Framework Agreement</a>, which the two countries signed in June, links Israel’s withdrawal from the south to Hezbollah’s disarmament.</p>\n\n<p>Lebanon and Israel disagree over how to verify that Hezbollah does not resume activity in areas to be evacuated by the Israeli army.</p>\n\n<p>For its part, Hezbollah refuses to discuss disarmament before Israel’s complete withdrawal from Lebanon. And the trilateral agreement sets no deadline for Israel’s pull-out. </p>\n\n<p>Speaking to <a href=\"https://apnews.com/article/lebanon-nawaf-salam-unifil-israel-hezbollah-c758141bda52c64f6d2822048b1c400c\">AP in November</a>, Lebanon’s Prime Minister Nawaf Salam said “formal negotiations were put on hold” due to Israeli elections and uncertainty regarding the next Israeli government’s make-up.</p>\n\n<p>Meanwhile Lebanon’s southern occupied zone is depopulated and its villages have been deliberately demolished by Israeli troops.</p>\n\n<p>But the region faces an additional challenge. The <a href=\"https://unifil.unmissions.org/en\">UN Mandate </a>for the United Nations Interim Force in Lebanon (Unifil), which has maintained a peacekeeping presence in south Lebanon since the late 1970s, expires on 31 December - and there are no final plans for anything to replace it.</p>\n\n<p>Middle East Eye looks at how Unifil emerged, what it does and why it’s being axed.</p>\n\n<h3>What does Unifil do?</h3>\n\n<p>For almost five decades, Unifil has served as a channel of communication between Israel and Lebanon, which are still in a state of war. </p>\n\n<p>The UN force has helped the struggling Lebanese army establish its authority in the south, as well as offering  humanitarian aid and support to the local population.</p>\n\n<div alt=\"alt\" class=\"embedded-entity\">  <img alt=\"alt\" height=\"1602\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/unifil-and-lebanon-revised.jpg.webp?itok=-2roPdK-\" width=\"1400\" />\n\n\n</div>\n\n\n<p>It provides medical and food aid to southerners, assists in demining, and backs social initiatives including education across south Lebanon.</p>\n\n<p>It currently has <a href=\"https://unifil.unmissions.org/en/unifil-factsheet\">13,843</a> personnel, of whom 13,000 are military, drawn from 46 countries. Of these, 8,067 are on deployment, including 7,452 in uniform.</p>\n\n<p>With a budget of $407.6m for 2026-2027, it has been led by Major General Diodato Abagnara of Italy since June 2025 and is headquartered in Naqoura, southern Lebanon.</p>\n\n<p>Peacekeepers are only authorised to use their arms in very limited and strictly defined circumstances, for example, when civilians or Unifil personnel come under imminent threat of violence. </p>\n\n<p>As of September 2026, 346 Unifil members have been killed - the <a href=\"https://peacekeeping.un.org/en/fatalities\">highest</a> of any UN peacekeeping force.</p>\n\n<h3>When was Unifil introduced?</h3>\n\n<p>Unifil was established on 19 March 1978 by UN Security Council <a href=\"https://unifil.unmissions.org/sites/default/files/425.eda17afa-f25f-47e5-aad9-f83b9c690939.pdf\">Resolutions 425 and 426</a> following the Israeli invasion of Lebanon.</p>\n\n<p>Since 1948, Lebanon was a home to Palestinian refugees. Lebanon took an estimated 100,000 of the 750,000 <a href=\"https://www.middleeasteye.net/countries/palestine\">Palestinians</a> driven from their homes by Zionist paramilitary groups during the Nakba and Arab-Israeli war.</p>\n\n<p>The Palestine Liberation Organisation (PLO), created by the Arab League in 1964 to enable the Palestinian people “to play their role in the liberation of their country and their self-determination” moved into the country in 1971.</p>\n\n<p>Under the 1969 Cairo Accords, to which the Lebanese government was a signatory, the PLO, an umbrella of Palestinian armed groups, had the right to attack Israel from south Lebanon.</p>\n\n<p>On 14 March 1978, following PLO attacks, Israel invaded south Lebanon, saying that it wanted to drive fighters from the border.</p>\n\n<p>Lebanon’s army had already been severely weakened by three years of brutal civil war. In response, the UN Security Council established Unifil five days after the invasion. The same motion called on Israel to immediately cease military operations and withdraw from all of Lebanon. </p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"alt\" class=\"embedded-entity\">  <img alt=\"alt\" height=\"802\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/netherlands-rotterdam-unifil-february-1979-creative-commons.jpg.webp?itok=vlhAH81h\" width=\"1400\" />\n\n\n</div>\n\n    <figcaption>UN equipment for Lebanon is loaded onto a ship in Rotterdam, Netherlands, as part of the Dutch deployment in February 1979 (Creative Commons)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>Unifil was tasked with “confirming the withdrawal of Israeli forces, restoring international peace and security, and assisting the Government of Lebanon in ensuring the return of its effective authority in the area”.</p>\n\n<p>The first Unifil soldiers arrived in Lebanon on 23 March 1978, with numbers increasing to 6,000 troops by May. Most were drawn from other UN peacekeeping operations, and included troops from Canada, <a href=\"https://www.middleeasteye.net/countries/iran\">Iran</a> and Sweden.</p>\n\n<p>The force was tasked with patrols and manning checkpoints and roadblocks among others. But it faced hostility and a lack of cooperation from almost all sides, something that was to plague its mandate for the next five decades.</p>\n\n<p>In May 1978, two French peacekeepers were killed and a dozen more wounded in fighting with PLO and leftist Lebanese militants in the city of Tyre.</p>\n\n<p>By June 1978, the Israeli army had handed over several positions to Unifil, but a strip of 5-10km close to the border remained under the control of the South Lebanon Army (SLA), a militia allied to Israel.</p>\n\n<p>Only token Lebanese army units were allowed to deploy close to the strip. Meanwhile, the PLO kept its positions in the south. Over the next five decades, the UN peacekeeping force became a permanent force in south Lebanon.</p>\n\n<h3>1982-2000: Invasion and occupation</h3>\n\n<p>In June 1982, Israel invaded Lebanon and occupied Beirut, beyond Unifil's area of control, driving the PLO leadership and thousands of fighters from the country.</p>\n\n<p>The war also saw the emergence of Hezbollah, backed by Iran and Syria, which launched guerilla warfare against Israeli occupation troops from 1982 until 2000.</p>\n\n<p>For three years, Unifil operated behind Israeli lines, providing protection and humanitarian assistance to the local population.</p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"alt\" class=\"embedded-entity\">  <img alt=\"alt\" height=\"787\" src=\"https://www.middleeasteye.net/sites/default/files/lebanon-beaufort-castle-shqif-unifil-2000-afp.jpg\" width=\"1400\" />\n\n</div>\n\n    <figcaption>French Unifil forces outside Beaufort Castle, known in Arabic as Shqif, in southern Lebanon in June 2000. Israel has frequently occupied the site as an outpost during its invasions (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>Israel partially withdrew from south Lebanon in spring 1985 and pulled out from most of the country in May 2000. The SLA, one of its allies, also disbanded.</p>\n\n<p>Unifil now assisted in the demarcation of the withdrawal line, known as the Blue Line, and verified that Israel had pulled back to the other side. Ensuring that neither Lebanese nor Israeli forces violate the Blue Line has since become part of its remit.</p>\n\n<p>With Unifil's help, Lebanese government dispatched a symbolic force to the area but Hezbollah maintained a strong presence closer to the Blue Line. </p>\n\n<h3>2006: Unifil expanded</h3>\n\n<p>In July 2006, Israel invaded Lebanon after Hezbollah fighters captured two Israeli soldiers as bargaining chips for Lebanese prisoners held in Israel.</p>\n\n<p>The month-long conflict saw the deaths of more than 1,100 Lebanese, mainly civilians, and an estimated 180 Israelis, the bulk of whom were soldiers. More than a million Lebanese were driven from their homes, mainly from the country’s south as well as the southern suburbs of Beirut.</p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"The destroyed UNIFIL base in El-Khiam, southern Leban after a series of Israeli air strikes in July 2006 (AFP)\" class=\"embedded-entity\">  <img alt=\"The destroyed UNIFIL base in El-Khiam, southern Leban after a series of Israeli air strikes in July 2006 (AFP)\" height=\"787\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/lebanon-el-khiam-unifil-base-israel-attack-july-2006-afp.jpg.webp?itok=-pYcgbL2\" width=\"1400\" />\n\n\n</div>\n\n    <figcaption>The destroyed Unifil base in El-Khiam, southern Leban after a series of Israeli air strikes in July 2006 (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>The conflict ended when the UN Security Council, under <a href=\"https://unsco.unmissions.org/sites/default/files/s_res_17012006.pdf\" style=\"background-color: rgb(255, 255, 255);\">Resolution 1701</a>, enlarged Unifil and expanded its mission, assisting 15,000 Lebanese troops in the south amid the Israeli withdrawal.</p>\n\n<p>Under UN Resolution 1701, the Unifil remit again widened: now it was to help the Lebanese army establish a zone free of armed personnel, assets and weapons, other than those belonging to the Lebanese state or Unifil, between the Blue Line and the Litani River.</p>\n\n<p>It continued to monitor the Blue Line, as well as ensuring humanitarian access to civilian populations and the voluntary and safe return of displaced persons. </p>\n\n<p>In October 2006, a Unifil Maritime Task Force deployed to help the Lebanese Navy secure sea borders and prevent the entry of unauthorised arms into the country.</p>\n\n<h3>2023: The start of the end</h3>\n\n<p>On 8 October 2023, Hezbollah began shelling Israel, backing Hamas and its allies who were fighting Israel across southern Israel and Gaza.</p>\n\n<p>The sides exchanged fire for a year before Israel launched a massive air and ground invasion of Lebanon from late September 2024.</p>\n\n<p>The hostilities mostly ended under a ceasefire agreed two months later and Unifil was part of a mechanism overseeing its implementation. Israel continued to assassinate Hezbollah personnel and kill civilians throughout 2025, while the party adhered to the ceasefire.</p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"A UNIFIL member stands at a fortified position formerly held by Hezbollah in the Khraibeh Valley, Lebanon in August 2025 (AFP)\" class=\"embedded-entity\">  <img alt=\"A UNIFIL member stands at a fortified position formerly held by Hezbollah in the Khraibeh Valley, Lebanon in August 2025 (AFP)\" height=\"842\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/lebanon-khraibeh-valley-hezbollah-unifil-august-2025-afp.jpg.webp?itok=qU6jk_Cd\" width=\"1400\" />\n\n\n</div>\n\n    <figcaption>A Unifil member stands at a fortified position formerly held by Hezbollah in the Khraibeh Valley, Lebanon in August 2025 (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>Widespread fighting resumed in March 2026, during which Israel occupied and nearly depopulated a six-mile strip in south Lebanon. The Tripartite Framework Agreement was signed in June but talks about disarming Hezbollah and an Israeli pullout stalled.</p>\n\n<p>Since late 2023, Unifil has continued to monitor the situation and report violations to the UNSC, but reduced patrols for safety concerns. The force also protested violations to both Lebanon and Israel. </p>\n\n<p>Unifil made use of its strong ties with Lebanese and Israeli authorities to de-conflict and facilitate humanitarian missions to help residents impacted by the war.</p>\n\n<p>The peacekeepers facilitated almost 200 humanitarian missions in coordination with the Lebanese Army, Lebanese Red Cross, and United Nations agencies, funds, and programmes. They also contributed to ensuring that repairing vital civilian infrastructure destroyed in the Israeli invasion could take place safely.</p>\n\n<h3>How have Israel and Lebanon regarded Unifil?</h3>\n\n<p>For almost five decades, Unifil personnel have been targeted and attacked in Lebanon. For example, in April 1980, three Irish peacekeepers were killed in clashes with SLA troops in the southern Lebanese village of At-Tiri.</p>\n\n<p>Unifil’s role in predominantly Shia south Lebanon has divided the community. Hezbollah and its supporters opposed Unifil’s mission and UN Resolution 425, accusing the peacekeepers of serving Israel by, they said, obstructing attacks on occupying Israeli troops and sharing intelligence with Israel.</p>\n\n<p>In September 1986, for example, four French troops were killed in attacks attributed to pro-Hezbollah fighters. But Amal, a rival of Hezbollah in the 1980s, and the Higher Shia Council, which manages Shia religious affairs, backed the force as an “international witness” to Israel’s occupation.</p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"UNIFIL forces, including a Fijian UN soldier, and civilians at the aftermath of an Israeli strike on a UN compound in Qana, Lebanon in April 1996 where an estimated 120 refugees were killed (AFP)\" class=\"embedded-entity\">  <img alt=\"UNIFIL forces, including a Fijian UN soldier, and civilians at the aftermath of an Israeli strike on a UN compound in Qana, Lebanon in April 1996 where an estimated 120 refugees were killed (AFP)\" height=\"865\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/lebanon-qana-massacre-israel-unifil-april-1996-afp.jpg.webp?itok=cag_a3vG\" width=\"1400\" />\n\n\n</div>\n\n    <figcaption>Unifil forces, including a Fijian UN soldier, and civilians at the aftermath of an Israeli strike on a UN compound in Qana, Lebanon in April 1996 where an estimated 120 refugees were killed (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>Despite Amal backing Unifil, tensions continued. A clash broke out at a Un cheifil checkpoint manned by French soldiers in August 1986, <a href=\"https://www.nytimes.com/1986/08/13/world/un-force-battles-lebanese-militia.html\" style=\"background-color: rgb(255, 255, 255);\">killing Amal commander Haidar Khalil</a> and two of his companions and wounding a score of French soldiers.  </p>\n\n<p>The disagreement between Amal and Hezbollah over the role of Unifil was one of the factors which eventually sparked a three-year armed conflict between the two parties in south Lebanon and Beirut. Hezbollah reconciled with Amal later and softened its stance on Unifil.</p>\n\n<p>The UN group has frequently been hit by Israel and its allies.</p>\n\n<p>In one of the most serious attacks in April 1996, more than 120 Lebanese civilians were killed and an estimated 500 wounded when Israel bombed a Unifil compound in Qana that was being used as a shelter. Four Unifil soldiers were wounded in the attack.</p>\n\n<p>Attacks have been widespread. In <a href=\"https://www.aljazeera.com/news/2024/10/31/un-peacekeeping-mission-in-south-lebanon-targeted-30-times-in-october\">October 2024</a>, Unifil attributed 20 incidents involving Israel firing on its forces, including the targeting of observation towers at Unifil bases in Naqoura and Kfar Kila on four occasions, as well as storming of the compound at Ramyah.</p>\n\n<p>And in March 2026, <a href=\"https://media.un.org/unifeed/en/asset/d356/d3560400\">fire from an Israeli tank</a> killed two Indonesian peacekeepers near Adchit al-Qusayr.</p>\n\n<h3>What do critics of Unifil say?</h3>\n\n<p>In Lebanon,<a href=\"https://www.culanth.org/fieldsights/reflections-on-unifils-impartiality-amidst-israels-genocide?googsrc=ai-uk\"> many have criticised</a> Unifil for failing to prevent Israel from invading the state numerous times and ending thousands of Israeli land and airspace violations.</p>\n\n<p>Meanwhile, Israel accused Unifil of being unable to stop Hezbollah having a military presence south of the Litani River.</p>\n\n<p>In August 2025, then-Israeli <a href=\"https://en.yenisafak.com/turkiye/israel-officially-asks-us-to-end-unifil-mission-in-southern-lebanon-3706665\">Defence Minister Gideon Saar</a> told US Secretary of State Marco Rubio that Unifil should have its operations in Lebanon terminated with immediate effect.</p>\n\n<p>“The force was intended to be temporary from the outset and has failed in its fundamental task – to prevent Hezbollah's entrenchment south of the Litani River,” Saar said.</p>\n\n<p><a href=\"https://unifil.unmissions.org/en/unifil-faqs\">Unifil has always said</a> that it has no mandate to use force to prevent violations of UN resolutions, and that peacekeepers can only use weapons in very limited and legally defined circumstances. It cannot, for example, disarm Hezbollah or repel an Israeli incursion. Unifil says it managed to preserve calm in south Lebanon between 2006 and 2023.</p>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"Destruction at the site of an Israeli air strike that targeted a neighbourhood in the southern Lebanese city of Tyre as a ceasefire with Israel took effect, in April 2026 (AFP)\" class=\"embedded-entity\">  <img alt=\"Destruction at the site of an Israeli air strike that targeted a neighbourhood in the southern Lebanese city of Tyre as a ceasefire with Israel took effect, in April 2026 (AFP)\" height=\"788\" src=\"https://www.middleeasteye.net/sites/default/files/styles/article_page/public/images-story/israel-destruction-southern-lebanon-afp.jpg.webp?itok=QLT1TpT2\" width=\"1400\" />\n\n\n</div>\n\n    <figcaption>Destruction at the site of an Israeli air strike that targeted a neighbourhood in the southern Lebanese city of Tyre as a ceasefire with Israel took effect, in April 2026 (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n\n<p><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span><span><img alt=\"alt\" height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span>In August 2025, the UN Security Council voted to terminate Unifil’s mandate, a resolution pushed for by the US and Israel which had criticised the UN force for being ineffective.</p>\n\n<p>Afterwards, Ambassador Dorothy Shea, acting US representative at the UN, <a href=\"https://usun.usmission.gov/explanation-of-vote-on-the-un-security-council-mandate-renewal-of-the-un-interim-force-in-lebanon-unifil/\">said</a>: “The United States notes that the first “I” in Unifil stands for “Interim”. The time has come for Unifil’s mission to end. This is the last time we will support an extension of Unifil.”</p>\n\n<p>In August 2025, in comments <a href=\"https://apnews.com/article/un-peacekeeping-force-lebanon-israel-trump-f11b5b48425de7a7c5c91978319b9623\">reported by AP</a>, retired Lebanese army general Khalil Helou said that Unifil “is maybe not fulfilling 100 percent what the western powers or Israel desire. But for Lebanon, their presence is important”.</p>\n\n<p>Unifil’s mandate expires on 31 December, after which it has one year to pull out from Lebanon.</p>\n\n<h3>What will replace Unifil?</h3>\n\n<p>Beirut has called for an extension of Unifil’s term, or for having an alternative international force in the south to help the Lebanese army establish its authority there and liaise between Lebanon and Israel.</p>\n\n<p>The Lebanese army is unlikely to shoulder Unifil’s tasks on its own: aside from being poorly equipped and underfunded amid a seven-year financial crisis, Lebanon prohibits its army from having direct contact with Israel’s.</p>\n\n<p>Hezbollah announced it would only tolerate a UN-mandated international force operating in line with UNSC Resolution 1701. “Otherwise, we will consider any force, regardless of its name or description, an occupation force,” said Hezbollah’s Secretary General Sheikh Naim Qassem in a November speech.</p>\n\n<p>Israel, for its part, prefers to deal directly with the Lebanese army on the border, without any liaison force. <a href=\"https://www.thenationalnews.com/news/mena/2026/11/26/fait-accompli-looming-un-vacuum-in-occupied-lebanon-opens-doors-to-private-companies/\">Fears have emerged</a> that private contractors, lacking UN credibility and under Israel’s influence, could effectively replace Unifil if no decision on a replacement was reached soon.</p>\n\n<p>Lebanese prime minister <a href=\"https://apnews.com/article/lebanon-nawaf-salam-unifil-israel-hezbollah-c758141bda52c64f6d2822048b1c400c\">Salam</a> told AP in November that France was preparing to introduce a draft UNSC resolution which would allow Unifil to continue some of its duties beyond 31 December until the Security Council decides on a replacement.</p>\n\n<p>“This would not resolve the problem of so-called post-Unifil, but it will give us some extra time to agree on a new architecture in southern Lebanon,” Salam said.</p>\n\n<p>The 15 Secuirity Council members <a href=\"https://apnews.com/article/un-lebanon-peacekeeping-force-hezbollah-disarm-us-89f2c73ad48299ba12294960d2521b6a\">discussed</a> the French draft resolution in a closed session on 8 December. The draft resolution allows Unifil to keep assisting the Lebanese army with demining, engineering and maritime support.</p>\n\n<p>The peacekeepers would also be authorised to continue monitoring ceasefire violations and escorting humanitarian convoys in south Lebanon.</p>\n\n<p>The French proposal, expected to be put on vote on 17 December, postpones a decision on Unifil replacement until the end of March 2027.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/inside-lebanon\" hreflang=\"en\">Inside Lebanon</a></div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/explainers/all\" hreflang=\"en\">Explainers</a></div>\n                  <div class=\"field field-field-landing-photo\">    \n                  <source height=\"929\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"alt\" height=\"929\" src=\"https://www.middleeasteye.net/sites/default/files/styles/max_2600x2600/public/2026-12/lebanon-tyre-unifil-bomb-vehicle-december-2011-thumbnail-afp_0.jpg.jpg?itok=fnxfRuQx\" width=\"1400\" />\n\n  \n\n</div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:29:16+01:00\">Mon, 05/04/2020 - 21:29</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/explainers/lebanon-unifil-israel-mission-end",
+      "published": "Wed, 16 Dec 2026 14:00:26 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Will a deteriorating economy be enough to topple Iran's regime? – analysis",
+      "summary": "<img align=\"right\" alt=\"Earlier this month, the Iranian rial passed the three-million-to-the-dollar mark, losing almost half its value in just 10 months. Additionally, inflation could soon reach 100%. (photo credit: Atta Kenare/AFP via Getty Images)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3166,w_4818/751121\" title=\"Earlier this month, the Iranian rial passed the three-million-to-the-dollar mark, losing almost half its value in just 10 months. Additionally, inflation could soon reach 100%. (photo credit: Atta Kenare/AFP via Getty Images)\" /><br />Iranian economist Saeed Ghasseminejad examines how the regime can retain the loyalty of its supporters and security forces as the country grows increasingly impoverished.<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-918419",
+      "published": "Wed, 16 Dec 2026 13:56:00 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+      "summary": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 13:09:47 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Israeli defense group SK buys 51% controlling stake in European unmanned systems firm Swarmly",
+      "summary": "<img align=\"right\" alt=\"Photo illustration of Swarmly\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751114\" /><br />Through its subsidiary IWI, the Israeli defense group bought a controlling stake in Cyprus-based Swarmly, expanding its portfolio into air, maritime, and counter-drone systems.<br />",
+      "link": "https://www.jpost.com/defense-and-tech/article-918403",
+      "published": "Wed, 16 Dec 2026 12:42:24 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 12:36:18 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "How counter-revolution upended the region - yet failed to restore fear",
+      "summary": "<article class=\"opinion default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/opinion/how-counter-revolution-upended-region-yet-failed-restore-fear\" rel=\"bookmark\">\n<span class=\"field field-title\">How counter-revolution upended the region - yet failed to restore fear</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/yusra-ghannouchi\" lang=\"lang\" title=\"View user profile.\">Yusra Ghannouchi</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-15T22:23:48+00:00\" title=\"15 December 2026 22:23 GMT\">Tue, 12/15/2026 - 22:23</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">Sixteen years since a young vendor in Tunisia ignited the Arab Spring, popular demands for freedom and dignity are once again filling the streets</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"675\" type=\"image/webp\" width=\"1200\" />\n                  <img alt=\"Protesters hold an anti-government rally in Tunis on 17 October 2026 (Fethi Belaid/AFP)\" height=\"675\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/tunisia-anti-government-rally-tunis-october-2026-fethi-belaid-afp.jpg.jpg?itok=Nopesb_9\" width=\"1200\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Protesters hold an anti-government rally in Tunis on 17 October 2026 (Fethi Belaid/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>On 17 December 2010, a young street vendor named Mohamed Bouazizi <a href=\"https://www.aljazeera.com/features/2020/12/17/remembering-mohamed-bouazizi-his-death-triggered-the-arab\">set himself on fire</a> outside a government building in the Tunisian town of Sidi Bouzid. Within four weeks, a regime that had seemed permanent <a href=\"https://www.aljazeera.com/features/2021/1/14/remembering-the-day-tunisias-president-ben-ali-fled\">was gone</a>, changing the face of the region. </p>\n\n<p>Sixteen years later, <a href=\"https://www.middleeasteye.net/countries/tunisia\">Tunisia</a> again feels like a country holding its breath. Politics is frozen, the economy is failing, and anger is building under an enforced silence. </p>\n\n<p>Anyone who recalls the last years of former President Zine El Abidine Ben Ali’s regime knows this atmosphere. In some ways, the comparison holds. In others it misleads, and the differences matter for what comes next - in Tunisia and across the region.</p>\n\n<p>The uncomfortable truth is that, in important respects, <a href=\"https://www.middleeasteye.net/opinion/tunisia-repression-deepens-opposition-back-from-brink\">repression</a> under President Kais Saied has gone further than under the dictator the revolution removed. Ben Ali restricted, repressed, infiltrated and co-opted civil society. But he kept up a facade of pluralism, and he treated the UGTT, the national labour union, <a href=\"https://carnegieendowment.org/research/2014/03/how-a-leftist-labor-union-helped-force-tunisias-political-settlement\">as a partner</a> he could not govern without.</p>\n\n<p>Saied has dropped the facade. Since his <a href=\"https://www.middleeasteye.net/opinion/tunisia-coup-kais-saied-nothing-constitutional\">July 2021 coup</a>, courts answering to the executive have suspended dozens of associations. Among them is the <a href=\"https://www.hrw.org/news/2026/05/12/tunisia-suspends-rights-groups-that-shaped-its-democracy\">Tunisian League for Human Rights</a>, one of the oldest rights organisation in the Arab world. It survived the Bourguiba and Ben Ali regimes, and in 2015 it <a href=\"https://www.nobelprize.org/prizes/peace/2015/press-release/\">shared a Nobel Peace Prize</a> for helping save Tunisia’s transition. </p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>As groups have fought <a href=\"https://www.amnesty.org/en/latest/news/2026/05/tunisia-dozens-of-ngos-at-risk-of-dissolution-as-crackdown-on-civil-society-intensifies/\">dissolution proceedings</a>, aid workers have been jailed for <a href=\"https://www.hrw.org/news/2026/05/11/tunisia-end-abusive-prosecution-of-refugee-aid-workers\">helping migrants</a>, and leaders of opposition parties across the political spectrum have been imprisoned after <a href=\"https://www.aljazeera.com/news/2025/12/4/tunisia-arrests-top-opposition-leader-nejib-chebbi-in-widening-crackdown\">sham trials</a>. My father, Rached Ghannouchi, speaker of Tunisia’s last democratically elected parliament before the coup, is <a href=\"https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi\">serving a life sentence</a> at 85 years old.</p>\n\n<p>The UGTT was once the partner without whom no major economic decision was thinkable. Its acquiescence to the 2021 coup was rewarded with marginalisation. The labour code was rewritten <a href=\"https://www.aljazeera.com/news/2025/8/20/confrontation-between-tunisias-general-union-president-saied-escalates\">without consulting it</a>. The automatic collection of its members’ dues <a href=\"https://thearabweekly.com/tunisias-labour-union-suspends-direct-wage-deductions-sparks-debate\">came to an end</a>.</p>\n\n<h3>Conditions deteriorating </h3>\n\n<p>Despair shows itself in quieter ways, too. Young people leave on boats, their dreams sinking to the depths of the Mediterranean. Others turn to drugs. Many simply withdraw: about <a href=\"https://www.reuters.com/world/middle-east/polls-open-tunisian-election-with-turnout-under-scrutiny-2023-01-29/\">one in 10 voters</a> took part in the 2022-23 elections for Saied’s parliament.</p>\n\n<p>Living conditions have also deteriorated in ways that many Tunisians did not experience before the 2021 coup. For all of the Ben Ali family’s plunder and corruption, Tunisians under his rule did not experience <a href=\"https://www.lemonde.fr/en/international/article/2026/08/03/people-come-here-to-relax-but-it-is-becoming-very-difficult-to-offer-them-this-peace-tunisia-s-tourism-industry-hit-by-repeated-power-and-water-cuts_6756101_4.html\">rolling blackouts and dry taps</a>, sometimes for days on end. They did not go from pharmacy <a href=\"https://thearabweekly.com/medicine-shortages-resurface-tunisia-exposing-host-challenges\">to pharmacy</a> looking for thyroid, diabetes or cancer drugs. That is Tunisia in 2026.</p>\n\n<p>This is where the comparison with 2010 breaks down. On the eve of the revolution, fear ruled Tunisia. Open protest was rare and quickly crushed, and the uprising took many observers by surprise, the regime included. </p>\n\n<blockquote>\n<p>Those demands have not gone away. Today, they are being chanted again, in a country where fear is no longer enough to impose silence</p>\n</blockquote>\n\n<p>The experience of democratic freedoms after 2011 is an important part of the difference. Institutions can be dismantled, but the memory of exercising those freedoms is harder to erase. </p>\n\n<p>Today, protest is a regular part of public life. <a href=\"https://www.aljazeera.com/news/2026/7/26/tunisians-mark-fifth-year-of-emergency-rule-with-calls-for-saied-to-go\">Thousands marched</a> on the anniversary of Saied’s July 2021 power grab, calling for the regime to fall. All summer, people in towns across the country took to the streets over <a href=\"https://apnews.com/article/tunisia-protest-saied-heat-water-6dc88797e0e8b8ea5a82a71a42538c9e\">water and power cuts</a>. </p>\n\n<p>In October, the capital saw its largest <a href=\"https://www.aljazeera.com/news/2026/10/17/thousands-rally-for-biggest-protest-in-years-against-tunisias-saied\">anti-government demonstration</a> in years, with the head of the UGTT marching in the front ranks, alongside representatives of most political parties and civil society associations. The slogan that rang out was the same as it was 16 years ago: work, freedom, national dignity.</p>\n\n<p>Dissent is also coming from inside the president’s own camp. Members of a parliament built to be docile now criticise how the state is run, in public. One of them, from a bloc loyal to the president, was <a href=\"https://www.bbc.com/news/articles/c3v75lvgy36o\">jailed for eight months</a> for criticising him online. This shows how narrow the regime’s base has become.</p>\n\n<h3>Democratic transitions </h3>\n\n<p>Tunisia’s story cannot be told apart from the region’s. In 2011, the Arab uprisings terrified regional rulers, who viewed democracy as a contagion, and change as chaos. So they set out to crush the <a href=\"https://www.middleeasteye.net/topics/arab-spring\">Arab Spring</a> and to stamp out anything that might inspire their own people, funding coups and civil wars in <a href=\"https://www.middleeasteye.net/countries/egypt\">Egypt</a>, <a href=\"https://www.middleeasteye.net/countries/libya\">Libya</a>, <a href=\"https://www.middleeasteye.net/countries/yemen\">Yemen</a> and <a href=\"https://www.middleeasteye.net/countries/sudan\">Sudan</a>. </p>\n\n<p>Too often, western governments that call themselves democracies gave their blessing to the crushing of emerging democratic transitions. They preferred familiar strongmen to new forces whose legitimacy came from the ballot box.</p>\n\n<p>Sixteen years later, the results are plain. The counter-revolution did not deliver stability, but rather the exact opposite. The survival of a regime should not be confused with the stability of a state. Closing peaceful avenues for political participation leaves grievances unresolved. </p>\n\n<p></p>\n\n<p>Sudan is now the world’s <a href=\"https://www.cfr.org/articles/what-extent-sudans-humanitarian-crisis\">largest humanitarian disaster</a>. Libya and Yemen are mired in fragmentation and conflict. And the instability these regimes hoped to keep away has reached their own doorstep. </p>\n\n<p>The region they helped hollow out has been left with weakened institutions, a fractured regional order, and fewer buffers against external shocks. So when <a href=\"https://www.middleeasteye.net/topics/war-on-iran\">the Iran war</a> broke out this year, missiles and drones landed on Gulf ports, cities and oil facilities. The image of the Gulf as a safe haven in a dangerous neighbourhood <a href=\"https://www.middleeasteye.net/opinion/why-gulf-states-can-no-longer-accept-myth-us-protection\">has been shattered</a>.</p>\n\n<p>Will the region’s rulers learn from this? Will they make peace with their people’s demands for freedom, dignity and justice? Or will they double down, even at the price of more fragmentation and more dependence on foreign protectors?</p>\n\n<blockquote>\n<p>More and more people see through these familiar labels, which are used to discredit criticism, civic engagement and demands for social justice</p>\n</blockquote>\n\n<p>So far, too many are doubling down. Rather than asking why their states are now so weak, divided and exposed, they are pressing further along the same road. </p>\n\n<p>Protests, union demands, rights campaigns and acts of solidarity with <a href=\"https://www.middleeasteye.net/countries/palestine\">Palestine</a> are increasingly branded as the work of “Islamists”, a tired bogeyman brought out again for a new decade. </p>\n\n<p>Online troll networks and manipulated algorithms smear critics at home - and the campaign has been exported. Private intelligence firms are <a href=\"https://www.newarab.com/news/uae-paid-millions-brotherhood-smear-campaign-europe\">paid millions of euros</a> to brand hundreds of people and organisations across Europe as Muslim Brotherhood operatives, including charities, academics and businesspeople. </p>\n\n<p>Massive disinformation campaigns and paid social media adverts are funded to push far-right, anti-Muslim and xenophobic hate across Europe and the <a href=\"https://www.middleeasteye.net/countries/us\">US</a>. The same vocabulary of “Islamism” and “separatism” now runs through western political debate.</p>\n\n<p>More and more people see through these familiar labels, which are used to discredit criticism, civic engagement and demands for social justice. But seeing through the labels does not undo the damage. Muslim communities and other minorities in the West pay the price, as suspicion turns into discrimination and, too often, into violence.</p>\n\n<h3>'Raindrops gathering'</h3>\n\n<p>Sixteen years ago, Tunisians showed that fear built up over decades can collapse in a matter of days. </p>\n\n<p>That collapse did not come out of nowhere. It appeared sudden only to those who were not watching closely, and who had been duped by myths of “Arab exceptionalism” and of the ability of brute force to suppress popular aspirations indefinitely. </p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>For those who were watching more closely, cognizant of the sacrifices made by successive generations for the dreams of freedom, justice and dignity, the revolution itself was not a surprise - only its final spark on 17 December 2010. </p>\n\n<div class=\"mee-readmore mee-readmore-article-opinion mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/opinion/arab-spring-why-western-narratives-miss-point\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/egypt%2Cgraffiti%20arab%20spring%2Cafp.jpg.webp?itok=RQSpp-NB\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Arab Spring: Why western narratives still miss the point</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/opinion/arab-spring-why-western-narratives-miss-point\">Read More »</a>\n</div>\n\n<p>Seven months prior to that incident, <a href=\"https://www.aljazeera.net/opinions/2010/5/24/%D9%81%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D9%8029-%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-2\">my father had written</a>: “Sparks of uprising are emerging across the country’s periphery - in the mining basin, Foussana, Jebiniana, and Feriana - and it will not be long before they reach the urban centres. Driven by students, trade unionists, and the intellectual elite, this movement seeks to compel a democratic transition that has thus far remained stalled.”</p>\n\n<p>To distant observers, it may look like the Arab Spring uprisings were a short-lived experiment, buried in the past - and that the region is back to its eternal fate of living under authoritarianism and unfulfilled aspirations. </p>\n\n<p>The tragic plight of tens of thousands of political prisoners across the region might be further proof of that, with the same figures, from across the political spectrum, back in the very cells they occupied before the revolutions. </p>\n\n<p>Yet the continuing demands for change, and resistance to the restoration of dictatorship, testify to the enduring desire for freedom and dignity. As my father <a href=\"https://www.aljazeera.net/opinions/2009/8/10/%D9%87%D9%84-%D8%B3%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%B3%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1\">wrote in 2009</a>, a year before the spark of the revolution: “Like raindrops gathering to form a mighty river, these efforts are channelled by organised groups and fronts that articulate clear slogans and objectives, ultimately compelling an authoritarian regime to heed their demands - or else be swept away by the tide.” </p>\n\n<p>The demands that brought young Tunisians and their counterparts across the region into the streets were work, freedom and dignity. Those demands have not gone away. Today, they are being chanted again, in a country where fear is no longer enough to impose silence.</p>\n\n<p>Arab rulers still have a choice. They can reform, open up, and make peace with their own people. Or they can keep repeating a policy that has already failed, at enormous human cost. </p>\n\n<p>Change is coming either way. What remains to be decided is how it comes: through reform that rulers negotiate while they still can, or through another rupture whose price will be paid, once again, by the peoples of the region. </p>\n\n<p><i>The views expressed in this article belong to the author and do not necessarily reflect the editorial policy of Middle East Eye.</i></p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/arab-spring\" hreflang=\"en\">Arab Spring</a></div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/opinion/all\" hreflang=\"en\">Opinion</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:29:16+01:00\">Mon, 05/04/2020 - 21:29</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/opinion/how-counter-revolution-upended-region-yet-failed-restore-fear",
+      "published": "Wed, 16 Dec 2026 11:22:19 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "The Maritime Data Gaps That Sensors Alone Cannot Close: Tracking Starts With AIS and Gets Harder From There",
+      "summary": "Tracking a ship normally starts with AIS, the transponder system vessels use to broadcast their identity, position, and course. It works because vessels cooperate. When one stops broadcasting, whether for safety or to hide something, the tracking has to come from somewhere that does not depend on the vessel’s consent. In practice, that usually means ...",
+      "link": "https://www.hellenicshippingnews.com/the-maritime-data-gaps-that-sensors-alone-cannot-close-tracking-starts-with-ais-and-gets-harder-from-there/",
+      "published": "Wed, 16 Dec 2026 11:00:57 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "IMO chief: China to contribute to global autonomous shipping rules",
+      "summary": "Technological innovation and practical experience in China and other countries will help shape global safety rules for autonomous shipping, International Maritime Organization (IMO) Secretary-General Arsenio Dominguez said. Responding to a question from Xinhua News Agency as the IMO’s Maritime Safety Committee opened its 112th session in London, Dominguez said member states’ work on autonomous ship ...",
+      "link": "https://www.hellenicshippingnews.com/imo-chief-china-to-contribute-to-global-autonomous-shipping-rules/",
+      "published": "Wed, 16 Dec 2026 11:00:55 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Eastern Pacific Shipping’s RS ATLANTICO delivered with DNV’s Silent(E) and Quiet notations in industry first",
+      "summary": "DNV has awarded its Silent(E) and Quiet class notations to Eastern Pacific Shipping’s (EPS) recently delivered newbuild RS ATLANTICO. This makes it the first vessel to be delivered with both notations, as well as the first Pure Car and Truck Carrier (PCTC) to be awarded the Silent(E) notation. The potential impact of vessel noise is ...",
+      "link": "https://www.hellenicshippingnews.com/eastern-pacific-shippings-rs-atlantico-delivered-with-dnvs-silente-and-quiet-notations-in-industry-first/",
+      "published": "Wed, 16 Dec 2026 11:00:53 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Baltic Exchange and MCX bring freight derivatives training to Mumbai",
+      "summary": "Baltic Exchange recently collaborated with the Multi Commodity Exchange of India (MCX) to bring its exclusive two-day Freight Derivatives and Shipping Risk Management training programme in Mumbai in December. This joint programme marked an important milestone in strengthening industry engagement and supporting the development of freight derivatives in India. The programme, which included lecturers from ...",
+      "link": "https://www.hellenicshippingnews.com/baltic-exchange-and-mcx-bring-freight-derivatives-training-to-mumbai/",
+      "published": "Wed, 16 Dec 2026 11:00:49 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Eisenkot told Netanyahu, Trump he would back joint US-Israeli military action in Iran, Yashar says",
+      "summary": "<img align=\"right\" alt=\"Israeli Prime Minister and Yashar party chairman Gadi Eisenkot seen after a faction meeting at the Knesset, the Israeli parliament, in Jerusalem, December 14, 2026.  (photo credit: YONATAN SINDEL/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2370,w_3555/751067\" title=\"Israeli Prime Minister and Yashar party chairman Gadi Eisenkot seen after a faction meeting at the Knesset, the Israeli parliament, in Jerusalem, December 14, 2026.  (photo credit: YONATAN SINDEL/FLASH90)\" /><br />“Opposition members Israel Katz and Bezalel Smotrich are continuing their campaign of lies and incitement,” the party said.<br />",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918377",
+      "published": "Wed, 16 Dec 2026 10:57:50 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to legitimate trade.",
+      "link": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+      "published": "Wed, 16 Dec 2026 10:14:09 +0000",
+      "source": "gCaptain"
     },
     {
       "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
@@ -70,101 +217,10 @@
       "source": "The Guardian"
     },
     {
-      "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
-      "summary": "South Korea has emerged as one of the most striking examples of how the surge in LNG prices following the outbreak of the US-Iran war has reshaped Asia’s power markets. Having pledged to phase out coal-fired generation by 2040, Asia’s fourth-largest economy has spent much of 2026 encouraging utilities to burn more coal, relaxing seasonal pollution controls and postponing the retirement of every coal-fired generating unit scheduled for closure this year. The approaching winter heating season threatens to put Seoul’s environmental…",
-      "link": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
-      "published": "Tue, 15 Dec 2026 19:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "summary": "Iran's security chief says steps to break the US naval blockade are under way alongside efforts to neutralise it.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 00:00:00 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
-      "summary": "Five years ago, BP was the most ambitious Big Oil major in energy transition plans. As these failed to generate the returns promised, BP began to pivot back to its traditional business of producing, refining, and selling oil and gas. Now, with a new CEO and record third-quarter underlying profits, BP has laid out its priorities for investors in its first strategy update under Meg O'Neill. BP posted underlying profits of $8.5 billion for the third quarter of this year. This was the major's highest quarterly underlying result, driven by the war-related…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
-      "published": "Tue, 15 Dec 2026 18:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-      "summary": "<p>Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 years</p><p>Republican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised the possibility that Congress might not approve the must-pass legislation for the first time in 65 years.</p><p>A band of conservatives revolted, joining Democrats in opposing a procedural rule that would have allowed for debate and a final vote on the National Defense Authorization Act (NDAA), a <a href=\"https://www.theguardian.com/us-news/2026/dec/10/congress-national-defense-authorization-act\">blueprint</a> for how the <a href=\"https://www.theguardian.com/us-news/us-military\">US military</a> conducts business.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-      "published": "Tue, 15 Dec 2026 23:23:42 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
-      "summary": "The U.S. Energy Information Administration (EIA) has confirmed to Oilprice that its December natural gas demand forecast incorporated historical consumption data now under investigation for a possible reporting error involving roughly 1 billion cubic feet per day of natural gas in Louisiana. The potential error could distort the nation's natural gas supply-demand outlook, making the U.S. market appear tighter than it actually is. The agency's December 8 Short-Term Energy Outlook raised its forecasts for U.S. industrial natural gas consumption by…",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
-      "published": "Tue, 15 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
       "title": "UKMTO reports 'illegal boarding' of vessel off Gulf of Aden",
       "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden\" rel=\"bookmark\">\n<span class=\"field field-title\">UKMTO reports 'illegal boarding' of vessel off Gulf of Aden</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The UK Maritime Trade Operations (UKMTO) agency reported on Tuesday the \"illegal boarding\" of a vessel 98 nautical miles south of Yemen’s Nishtun.</p>\n\n<p>“A bulk carrier transiting westbound in the IRTC [International Recommended Transit Corridor] was approached by an unknown small craft,” UKMTO said in a post on X.</p>\n\n<p>It added that the crew regained control of the ship and the four unauthorised persons were no longer onboard, but added that the vessel sustained considerable damage and authorities continue to investigate.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">UKMTO WARNING 246-26 UPDATE 002 Click here to view the full warning⤵️ https://t.co/M0PZNeWKJV #MaritimeSecurity #MarSec https://t.co/6n1eTwaT6Q</p>\n— UKMTO Operations Centre (@UK_MTO) <a href=\"https://x.com/UK_MTO/status/2132872151648583819?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
       "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden",
       "published": "Tue, 15 Dec 2026 22:56:28 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-      "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-      "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 22:40:47 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Poseidon Principles sustains climate transparency amid uneven progress",
-      "summary": "Amid geopolitical and economic uncertainty, financial institutions continue to demonstrate high levels of climate transparency. Yet progress towards maritime decarbonisation remains uneven. The Poseidon Principles’ seventh Annual Disclosure Report reveals that shipping portfolios are on average slightly less aligned with the International Maritime Organization’s (IMO) minimum and striving trajectories than last year. The report covers ...",
-      "link": "https://www.hellenicshippingnews.com/poseidon-principles-sustains-climate-transparency-amid-uneven-progress/",
-      "published": "Tue, 15 Dec 2026 22:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Newbuilding Orders Gain Momentum Across Shipping Sectors Amid Active S&P Market",
-      "summary": "Newbuilding orders expanded across major shipping segments, while secondhand sales remained active, reflecting sustained investment appetite and continued liquidity across dry bulk and tanker markets, alongside containership and LNG commitments. In its latest weekly report, shipbroker Banchero Costa said that “newbuilding orders continued to flow this week, with significant activity reported across the bulk carrier, ...",
-      "link": "https://www.hellenicshippingnews.com/newbuilding-orders-gain-momentum-across-shipping-sectors-amid-active-sp-market/",
-      "published": "Tue, 15 Dec 2026 22:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Nearly nine in 10 ships use pooling for FuelEU Maritime compliance in first year",
-      "summary": "DNV’s latest paper “Pooling under FuelEU Maritime: Insights from the emerging compliance market” provides insights from the first FuelEU Maritime compliance period in 2025. It finds that for those required to comply with the regulations* pooling has emerged as the most widely used strategy. Drawing on preliminary data from the European Commission and the European ...",
-      "link": "https://www.hellenicshippingnews.com/nearly-nine-in-10-ships-use-pooling-for-fueleu-maritime-compliance-in-first-year/",
-      "published": "Tue, 15 Dec 2026 22:00:58 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "2027 Shipping Outlook: AI infrastructure an emerging driver of dry bulk demand, says Seanergy CEO",
-      "summary": "Stamatis Tsantanis, Chairman & CEO of Seanergy and CEO of United Maritime, shares his outlook on the Capesize market and the prospects for another strong year in 2027. The supply outlook for 2027 remains favorable, particularly during the first half of the year, with limited new Capesize deliveries expected. Port congestion and scheduled dry dockings ...",
-      "link": "https://www.hellenicshippingnews.com/2027-shipping-outlook-ai-infrastructure-an-emerging-driver-of-dry-bulk-demand-says-seanergy-ceo/",
-      "published": "Tue, 15 Dec 2026 22:00:57 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Mother of Henry Nowak’s killer faces deportation from UK",
-      "summary": "<p>Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene</p><p>The mother of the man who killed the university student Henry Nowak is scheduled to be deported from the UK next month.</p><p>Kiran Kaur, an Indian national, is set to be deported on 9 January 2027, according to legal papers seen by the BBC.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
-      "published": "Tue, 15 Dec 2026 21:31:58 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Saudi Arabia says it will host G20 in 2030",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-will-host-g20-2030\" rel=\"bookmark\">\n<span class=\"field field-title\">Saudi Arabia says it will host G20 in 2030</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Saudi Arabia said on Tuesday it will host the G20 Leaders’ Summit in 2030, according to a foreign ministry statement.</p>\n\n<p><em>Reporting by Reuters</em></p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-will-host-g20-2030",
-      "published": "Tue, 15 Dec 2026 21:24:40 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Iran accuses US envoy of meddling in Lebanon’s affairs",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-us-envoy-meddling-lebanons-affairs\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran accuses US envoy of meddling in Lebanon’s affairs </span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iranian Foreign Minister Abbas Araghchi accused the US ambassador of “threatening an entire Lebanese community, [and] blatantly interfering in Lebanon’s internal affairs”, regarding ongoing protests in Beirut by Hezbollah supporters.</p>\n\n<p>“Almost as shameful is the silence of those who invoke ‘sovereignty’ whenever Iran stands with Lebanon against Israeli occupation,” Araghchi wrote on X on Tuesday.</p>\n\n<p>This comes after US ambassador to Lebanon Michel Issa said, “My message to Hezbollah and its [Shia] base: Enough. Where are you going? What do you expect to happen? The whole country is against you.”</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">The U.S. Ambassador to Beirut is threatening an entire Lebanese community, blatantly interfering in Lebanon’s internal affairs. Almost as shameful is the silence of those who invoke “sovereignty” whenever Iran stands with Lebanon against Israeli occupation. https://t.co/nmNXNnLxfo</p>\n— Seyed Abbas Araghchi (@araghchi) <a href=\"https://x.com/araghchi/status/2132921389745144012?ref_src=twsrc%5Etfw\">December 15, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-us-envoy-meddling-lebanons-affairs",
-      "published": "Tue, 15 Dec 2026 21:13:32 +0000",
       "source": "Middle East Eye"
     },
     {
@@ -173,55 +229,6 @@
       "link": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
       "published": "Tue, 15 Dec 2026 21:01:54 +0000",
       "source": "gCaptain"
-    },
-    {
-      "title": "Iran says US sanctions blocking food and medicine",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-sanctions-blocking-food-and-medicine\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran says US sanctions blocking food and medicine</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iran’s Deputy Foreign Minister Kazem Gharibabadi has condemned US sanctions, accusing Washington of preventing food and humanitarian aid from entering the country.</p>\n\n<p>“Humanitarian aid, including food and medicine, is immune from sanctions based on international law and custom and should be exempt from any sanctions, but the United States has not even paid attention to these immunities and exemptions,” Gharibabadi said on Tuesday, according to Tasnim news agency.</p>\n\n<p>He said that the US pressured other countries to sanction Iran and prohibit airlines from flying in and out of the Islamic Republic, adding that \"even the flights that sent medicine to Iran have been sanctioned by the US.”</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-sanctions-blocking-food-and-medicine",
-      "published": "Tue, 15 Dec 2026 20:16:52 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Trump is 'more angry bird than lame duck,' UK ambassador said in leaked memo ahead of G20 - report",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump speaks with Britain\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1728,w_2599/751000\" /><br />UK amb. Turner also wrote that Trump's “personal animus towards Iran (given assassination threats) and his ‘friendship’ with Putin remain blockers to finding a way forward.\"<br />",
-      "link": "https://www.jpost.com/international/article-918333",
-      "published": "Tue, 15 Dec 2026 19:58:14 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Women gain ground on pay but lose ground in the boardroom",
-      "summary": "<p>New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe.  Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports. The maritime industry has made measurable strides towards greater gender equality over the past decade, but new data …</p>\n</p>",
-      "link": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/",
-      "published": "Tue, 15 Dec 2026 19:41:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Netanyahu slams top defense brass for blocking Iran strikes for political reasons - report",
-      "summary": "<img align=\"right\" alt=\"Prime Minister Benjamin Netanyahu, Defense Minister Israel Katz, and IDF Chief of Staff Lt. Gen. Eyal Zamir attend the graduation ceremony of an IDF officers’ course in southern Israel, June 25, 2026. (photo credit: FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_4715,w_7069/743661\" title=\"Prime Minister Benjamin Netanyahu, Defense Minister Israel Katz, and IDF Chief of Staff Lt. Gen. Eyal Zamir attend the graduation ceremony of an IDF officers’ course in southern Israel, June 25, 2026. (photo credit: FLASH90)\" /><br />\"After you saw that there was going to be a new government, you changed your position on why we should attack. You are not supposed to include that in your considerations!\" Netanyahu reportedly said.<br />",
-      "link": "https://www.jpost.com/israel-news/defense-news/article-918329",
-      "published": "Tue, 15 Dec 2026 19:40:56 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "summary": "<p>The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria’s claim that the Baltic should have suspended its TD3C index in early March following …</p>\n</p>",
-      "link": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/",
-      "published": "Tue, 15 Dec 2026 19:23:08 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Cosco and CNOOC venture picks GSI for $154m tanker pair",
-      "summary": "<p>Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder emerged as the winner of a competitive tender for the 65,000 dwt newbuildings, beating Dalian Cosco Shipping Heavy Industry. The …</p>\n</p>",
-      "link": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair/",
-      "published": "Tue, 15 Dec 2026 19:15:10 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Vafias-backed C3is locks in bumper rates for tanker duo",
-      "summary": "<p>Harry Vafias-backed C3is has secured fresh employment for two of its three tankers, locking in voyage charters at rates of up to $127,000 per day. The Nasdaq-listed Greek shipowner has fixed the 2010-built, 115,804 dwt aframax Afrapearl II at between $92,000 and $127,000 per day for a voyage lasting between 32 and 65 days. Meanwhile, …</p>\n</p>",
-      "link": "https://splash247.com/vafias-backed-c3is-locks-in-bumper-rates-for-tanker-duo/",
-      "published": "Tue, 15 Dec 2026 19:08:30 +0000",
-      "source": "Splash247"
     },
     {
       "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
@@ -236,20 +243,6 @@
       "link": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
       "published": "Tue, 15 Dec 2026 17:03:09 +0000",
       "source": "gCaptain"
-    },
-    {
-      "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
-      "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
-      "link": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
-      "published": "Tue, 15 Dec 2026 16:16:33 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026",
-      "summary": "<p>Thales demonstrated its Maritime Modular Capability at NEDS 2026 in Rotterdam, integrating a fully operational TACTICOS CMS inside a 20-foot container.</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos/\">Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-      "link": "https://www.navalnews.com/naval-news/2026/12/thales-maritime-modular-capability-containerized-tacticos/",
-      "published": "Tue, 15 Dec 2026 07:00:00 +0000",
-      "source": "Naval News"
     },
     {
       "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
@@ -295,15 +288,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-30 17:56",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 78,
-      "incidents": 37,
-      "brent": 88.73,
-      "usd_czk": 22.406
-    },
     {
       "date": "2026-12-01 05:59",
       "threat_level": "CRITICAL",
@@ -564,6 +548,15 @@
       "incidents": 34,
       "brent": 82.22,
       "usd_czk": 22.821
+    },
+    {
+      "date": "2026-12-16 16:35",
+      "threat_level": "CRITICAL",
+      "value": 4,
+      "sentiment_score": 92,
+      "incidents": 33,
+      "brent": 84.01,
+      "usd_czk": 22.906
     }
   ],
   "locations": [
@@ -573,6 +566,13 @@
       "lon": 48.5164,
       "name_cs": "Jemen",
       "name_en": "Yemen"
+    },
+    {
+      "key": "Bab-el-Mandeb",
+      "lat": 12.5964,
+      "lon": 43.3311,
+      "name_cs": "Bab-el-Mandeb",
+      "name_en": "Bab-el-Mandeb"
     },
     {
       "key": "Hormuz",
@@ -589,11 +589,25 @@
       "name_en": "Saudi Arabia"
     },
     {
+      "key": "Iraq",
+      "lat": 33.2232,
+      "lon": 43.6793,
+      "name_cs": "Irák",
+      "name_en": "Iraq"
+    },
+    {
       "key": "Gulf of Aden",
       "lat": 12.0,
       "lon": 47.0,
       "name_cs": "Adenský záliv",
       "name_en": "Gulf of Aden"
+    },
+    {
+      "key": "Port Sudan",
+      "lat": 19.6158,
+      "lon": 37.2164,
+      "name_cs": "Port Sudán",
+      "name_en": "Port Sudan"
     },
     {
       "key": "Iran",
@@ -610,12 +624,11 @@
       "name_en": "Eilat"
     },
     {
-      "key": "Washington",
-      "lat": 38.9,
-      "lon": -77.04,
-      "name_cs": "Washington, D.C.",
-      "name_en": "Washington",
-      "auto": true
+      "key": "Egypt",
+      "lat": 26.8206,
+      "lon": 30.8025,
+      "name_cs": "Egypt",
+      "name_en": "Egypt"
     },
     {
       "key": "New York",
@@ -626,27 +639,19 @@
       "auto": true
     },
     {
-      "key": "Texas",
-      "lat": 31,
-      "lon": -99,
-      "name_cs": "Texas",
-      "name_en": "Texas",
+      "key": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "name_cs": "Kanada",
+      "name_en": "Canada",
       "auto": true
     },
     {
-      "key": "Louisiana",
-      "lat": 31,
-      "lon": -92,
-      "name_cs": "Louisiana",
-      "name_en": "Louisiana",
-      "auto": true
-    },
-    {
-      "key": "Russia",
-      "lat": 55.75,
-      "lon": 37.62,
-      "name_cs": "Rusko",
-      "name_en": "Russia",
+      "key": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "name_cs": "Sýrie",
+      "name_en": "Syria",
       "auto": true
     },
     {
@@ -674,19 +679,27 @@
       "auto": true
     },
     {
-      "key": "South Korea",
-      "lat": 36.5,
-      "lon": 127.9,
-      "name_cs": "Jižní Korea",
-      "name_en": "South Korea",
-      "auto": true
-    },
-    {
       "key": "India",
       "lat": 20.6,
       "lon": 79,
       "name_cs": "Indie",
       "name_en": "India",
+      "auto": true
+    },
+    {
+      "key": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "name_cs": "Pákistán",
+      "name_en": "Pakistan",
+      "auto": true
+    },
+    {
+      "key": "Indonesia",
+      "lat": -2.5,
+      "lon": 118,
+      "name_cs": "Indonésie",
+      "name_en": "Indonesia",
       "auto": true
     },
     {
@@ -698,19 +711,27 @@
       "auto": true
     },
     {
-      "key": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "name_cs": "Brusel",
-      "name_en": "Brussels",
+      "key": "France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "name_cs": "Paříž",
+      "name_en": "France",
       "auto": true
     },
     {
-      "key": "Colombia",
-      "lat": 4.57,
-      "lon": -74.3,
-      "name_cs": "Kolumbie",
-      "name_en": "Colombia",
+      "key": "Italy",
+      "lat": 41.9,
+      "lon": 12.5,
+      "name_cs": "Řím",
+      "name_en": "Italy",
+      "auto": true
+    },
+    {
+      "key": "Sudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "name_cs": "Súdán",
+      "name_en": "Sudan",
       "auto": true
     }
   ],
@@ -722,15 +743,15 @@
     "Saúdská Arábie": 6,
     "Omán": 6,
     "Irák": 5,
-    "Bab-el-Mandeb": 44,
+    "Bab-el-Mandeb": 45,
     "Suezský průplav": 2,
-    "Yemen": 175,
+    "Yemen": 176,
     "Red Sea": 100,
-    "Hormuz": 171,
+    "Hormuz": 172,
     "Mecca": 48,
-    "Saudi Arabia": 174,
+    "Saudi Arabia": 175,
     "Oman": 88,
-    "Iraq": 68,
+    "Iraq": 69,
     "Suez": 52,
     "Mokha": 18,
     "Los Angeles": 1,
@@ -749,28 +770,28 @@
     "Brazílie": 1,
     "Argentina": 1,
     "Izrael": 1,
-    "Egypt": 8,
+    "Egypt": 9,
     "Londýn": 7,
     "Paříž": 1,
     "Súdán": 1,
     "Somálsko": 1,
     "Eritrea": 18,
-    "Iran": 140,
-    "Eilat": 132,
+    "Iran": 141,
+    "Eilat": 133,
     "Maine": 1,
-    "Kanada": 1,
+    "Kanada": 2,
     "Venezuela": 2,
     "Čína": 1,
-    "Indie": 1,
+    "Indie": 2,
     "Djibouti": 11,
     "Jeddah": 32,
-    "Port Sudan": 20,
+    "Port Sudan": 21,
     "New York": 1,
     "Chicago": 1,
     "Mexiko": 1,
     "Turecko": 1,
     "Austrálie": 1,
-    "Gulf of Aden": 44,
+    "Gulf of Aden": 45,
     "Texas": 1,
     "Boston": 1,
     "Libanon": 1,
@@ -816,17 +837,9 @@
     "key": "Yemen",
     "name_cs": "Jemen",
     "name_en": "Yemen",
-    "count": 175
+    "count": 176
   },
   "archive": [
-    {
-      "date": "2026-12-09 19:46",
-      "threat_level": "CRITICAL",
-      "security_status_cs": "Bezpečnostní situace v regionu zůstává kritická kvůli přímým útokům Houthiů na strategické cíle v Saúdské Arábii, včetně zásahu výškové budovy Kingdom Tower v Rijádu. Ačkoliv data ukazují mírný nárůst tranzitů přes Suezský průplav, přetrvávající geopolitické napětí a energetická krize v Íránu drží globální rizika na maximální úrovni.",
-      "security_status_en": "The security situation in the region remains critical due to direct Houthi attacks on strategic targets in Saudi Arabia, including the strike on the Kingdom Tower skyscraper in Riyadh. Although data shows a slight increase in transits through the Suez Canal, persistent geopolitical tensions and Iran's energy crisis keep global risks at maximum levels.",
-      "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou ostražitost v oblasti Rudého moře a přetrvávající volatilitu cen energetických komodit v reakci na údery v Saúdské Arábii. Bezpečnostní složky zůstanou ve vysoké pohotovosti.",
-      "forecast_en": "In the coming days, heightened vigilance in the Red Sea and persistent volatility in energy commodity prices are expected in response to the strikes in Saudi Arabia. Security forces will remain on high alert."
-    },
     {
       "date": "2026-12-10 05:59",
       "threat_level": "HIGH",
@@ -930,24 +943,32 @@
       "security_status_en": "The security situation in the Middle East and Red Sea region continues to deteriorate following direct Houthi attacks on Saudi Arabia and escalating incidents in the Strait of Hormuz, where a Qatari LNG tanker was damaged. Maritime shipping faces mounting risks, illegal boardings, and ongoing attempts to break the US naval blockade.",
       "forecast_cs": "V nejbližších dnech lze očekávat další eskalaci útoků v oblasti Hormuzského průlivu, pokračující volatilitu cen ropy a přísnější bezpečnostní opatření pro tankery.",
       "forecast_en": "Over the coming days, further escalation of attacks around the Strait of Hormuz, continued crude oil volatility, and stricter security protocols for tankers are expected."
+    },
+    {
+      "date": "2026-12-16 16:35",
+      "threat_level": "CRITICAL",
+      "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras nadále prudce eskaluje, což dokládají nové útoky Houthiů na plavidla a energetickou infrastrukturu včetně úderu v Rijádu a incidentů kolem Hormuzského průlivu. Houthiové rozšiřují své opevnění u Bab al-Mandeb, zatímco roste počet ilegálních přepadů lodí v Adenském zálivu.",
+      "security_status_en": "The security situation in the Middle East and maritime routes continues to escalate sharply, evidenced by fresh Houthi attacks on vessels and energy infrastructure including a strike in Riyadh and incidents around the Strait of Hormuz. The Houthis are expanding fortifications near Bab al-Mandeb, while illegal boardings in the Gulf of Aden increase.",
+      "forecast_cs": "V nejbližších dnech lze očekávat další pokračování útoků v oblasti Hormuzského průlivu a Rudého moře, což udrží vysokou nervozitu na komoditních a energetických trzích.",
+      "forecast_en": "Over the coming days, further continuation of attacks in the Strait of Hormuz and the Red Sea is expected, keeping high nervousness in commodity and energy markets."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× CRITICAL.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 7× CRITICAL.",
   "oil_prices": {
     "brent": {
-      "value": 82.22,
+      "value": 84.01,
       "date": "2026-12-16",
       "cached": false
     },
     "wti": {
-      "value": 76.34,
+      "value": 77.86,
       "date": "2026-12-16",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.821,
-    "date": "2026-12-15"
+    "value": 22.906,
+    "date": "2026-12-16"
   }
 }
