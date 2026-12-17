@@ -1,194 +1,328 @@
 {
-  "last_updated": "2026-12-17T06:01:10Z",
+  "last_updated": "2026-12-17T12:10:21Z",
   "assessment": {
     "threat_level": "HIGH",
-    "sentiment_score": 70,
-    "security_status_cs": "Chyba při automatické analýze AI.",
-    "security_status_en": "Error during automated AI analysis.",
+    "sentiment_score": 68,
+    "security_status_cs": "Spojené státy čelí politickému napětí kvůli prezidentskému vetu zákona o spisech Jeffreyho Epsteina a ostrému vyšetřování vývozu čipů Nvidia do Číny. Finanční trhy navíc tíží obavy z deficitů, rostoucí úrokové sazby Fedu a prodejní vlna v bankovním sektoru.",
+    "security_status_en": "The United States is facing political friction over the presidential veto of the Jeffrey Epstein files bill and intense scrutiny regarding Nvidia chip exports to China. Meanwhile, financial markets are burdened by deficit concerns, potential Fed rate hikes, and a sell-off in the banking sector.",
     "president_comments": [
       {
-        "topic_cs": "Summit G20 na Floridě",
-        "topic_en": "G20 Summit in Florida",
-        "statement_cs": "Prezident Trump přivítal světové lídry na svém resortu Trump National Doral Miami na každoročním summitu G20.",
-        "statement_en": "President Trump welcomed world leaders to his Trump National Doral Miami resort for the annual G20 summit.",
-        "comment_cs": "Událost slouží k prezentaci politických priorit a mezinárodní diplomacie, avšak odhaluje ostré rozpory s evropskými spojenci ohledně Ruska.",
-        "comment_en": "The event serves to showcase political priorities and international diplomacy, while revealing sharp divisions with European allies regarding Russia.",
+        "topic_cs": "Válka na Ukrajině",
+        "topic_en": "War in Ukraine",
+        "statement_cs": "Prezident Trump prohlásil, že na ukončení války na Ukrajině 'jsou potřeba dva' a vyjádřil frustraci nad tím, že nemůže vyjednávat s ruským prezidentem Putinem, dokud se neprojeví větší iniciativa ze strany Ukrajiny.",
+        "statement_en": "President Trump stated that 'it takes two to tango' regarding ending the war in Ukraine and expressed frustration that he cannot deal with Putin until Zelensky submits.",
+        "comment_cs": "Tento postoj naznačuje pokračující tlak na Kyjev k ústupkům, což zvyšuje geopolitickou nejistotu na trzích s energiemi a obranou.",
+        "comment_en": "This stance signals continued pressure on Kyiv for concessions, heightening geopolitical uncertainty across energy and defense markets.",
         "market_impact": "NEUTRAL",
         "source": "The Hill",
-        "date": "2026-12-15T00:02:52Z"
+        "date": "2026-12-17T12:10:20Z"
       },
       {
-        "topic_cs": "Obchodní dohody na G20",
-        "topic_en": "Trade deals at G20",
-        "statement_cs": "Prezident Trump podepsal nové obchodní dohody během probíhajícího summitu G20 na Floridě.",
-        "statement_en": "President Trump signed trade deals during the ongoing G20 summit in Florida.",
-        "comment_cs": "Podpis dohod může poskytnout krátkodobý impuls pro konkrétní průmyslová odvětví, ale celkový dopad na trhy bude záviset na proveditelnosti.",
-        "comment_en": "The signing of deals may provide a short-term boost to specific industries, but the overall market impact will depend on execution.",
-        "market_impact": "POSITIVE",
-        "source": "The Hill",
-        "date": "2026-12-15T00:02:52Z"
+        "topic_cs": "Veto zákona o spisech Epsteina",
+        "topic_en": "Epstein Files Bill Veto",
+        "statement_cs": "Prezident Trump vetoval zákon vyžadující zveřejnění dalších dokumentů týkajících se Jeffreyho Epsteina jen pár minut před vypršením půlnoční lhůty.",
+        "statement_en": "President Trump vetoed legislation compelling the release of additional files related to Jeffrey Epstein minutes before the midnight deadline.",
+        "comment_cs": "Toto veto vyvolává ostrý střet s Kongresem a hrozí rozštěpením uvnitř Republikánské strany.",
+        "comment_en": "The veto triggers an acute showdown with Congress and risks deepening fractures within the Republican Party.",
+        "market_impact": "NEGATIVE",
+        "source": "CBS News",
+        "date": "2026-12-17T12:10:20Z"
       }
     ],
-    "recommendations": [],
-    "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-    "forecast_en": "Failed to generate forecast.",
-    "forecast_review_cs": "N/A",
-    "forecast_review_en": "N/A"
+    "recommendations": [
+      {
+        "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
+        "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
+        "action": "HOLD",
+        "reason_cs": "Trhy zohledňují vyšší recesní rizika a politické třenice v Kongresu, což omezuje prostor pro výraznější růst.",
+        "reason_en": "Markets are pricing in higher recession risks and congressional friction, limiting near-term upside potential."
+      },
+      {
+        "sector_cs": "Státní dluhopisy USA (Treasuries)",
+        "sector_en": "US Treasuries",
+        "action": "SELL",
+        "reason_cs": "Rostoucí obavy z fiskálních deficitů a jestřábí rétorika představitelů Fedu ohledně sazeb tlačí výnosy vzhůru a snižují hodnotu dluhopisů.",
+        "reason_en": "Mounting fiscal deficit concerns and hawkish Fed rate hike signals are pushing yields higher and depressing bond valuations."
+      },
+      {
+        "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
+        "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
+        "action": "HOLD",
+        "reason_cs": "Zatímco geopolitické napětí zůstává vysoké, neschválení NDAA v Sněmovně reprezentantů vytváří dočasnou rozpočtovou nejistotu.",
+        "reason_en": "While geopolitical tensions remain elevated, the House's rejection of the NDAA creates temporary budgetary uncertainty."
+      },
+      {
+        "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
+        "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
+        "action": "SELL",
+        "reason_cs": "Bankovní sektor čelí rekordní sérii poklesů, tlakům na výnosovou křivku a rostoucím kybernetickým rizikům.",
+        "reason_en": "The banking sector is suffering a historic losing streak driven by yield curve pressures and escalating cybersecurity risks."
+      },
+      {
+        "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
+        "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
+        "action": "HOLD",
+        "reason_cs": "Akcie čelí silnému regulačnímu tlaku kvůli exportu čipů do Číny a otázkám kolem zapojení administrativy do korporátního řízení.",
+        "reason_en": "Tech stocks face intense regulatory headwinds over China chip exports and scrutiny regarding administration involvement in corporate governance."
+      },
+      {
+        "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
+        "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
+        "action": "HOLD",
+        "reason_cs": "Domácí tituly se pohybují pod vlivem evropského sentimentu a globální opatrnosti vůči bankovnímu sektoru a energetice.",
+        "reason_en": "Domestic equities remain tethered to broader European sentiment and global caution toward financials and energy."
+      }
+    ],
+    "forecast_cs": "V následujících dnech lze očekávat pokus Kongresu o přehlasování prezidentského veta a vyostřená slyšení s ministrem obchodu Lutnickem ohledně čipů Nvidia.",
+    "forecast_en": "Over the coming days, Congress is expected to challenge the presidential veto, alongside intense congressional grilling of Commerce Secretary Lutnick regarding Nvidia chips.",
+    "forecast_review_cs": "Žádná předchozí předpověď k vyhodnocení.",
+    "forecast_review_en": "No previous forecast to evaluate."
   },
   "articles": [
+    {
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+      "link": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "published": "Thu, 17 Dec 2026 12:09:13 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Poll of the Day: Will Donald Trump’s Epstein Veto End His Control of the GOP?",
+      "summary": "Vote in today's poll: will Donald Trump's Epstein bill veto be the moment Republican patience with the president finally snaps?",
+      "link": "https://www.newsweek.com/poll-donald-trump-epstein-veto-end-control-gop-12834625",
+      "published": "Thu, 17 Dec 2026 07:07:32 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
+      "summary": "Kroger will cut 3,000 corporate jobs over three years as the Labor Department suspends its green card filings over whether U.S. workers got a fair shot.",
+      "link": "https://www.foxnews.com/opinion/trumps-labor-department-sending-clear-message-hire-american-workers-first",
+      "published": "Thu, 17 Dec 2026 07:00:55 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Torn-open gifts, 30 stab wounds and missing gun offer key clues in Tennessee official’s homicide",
+      "summary": "Liberty Alderman Connie Martin was found stabbed 30 times, and a former FBI profiler says the scene points to a personal attack staged as a robbery.",
+      "link": "https://www.foxnews.com/us/torn-open-gifts-30-stab-wounds-missing-gun-key-clues-tennessee-officials-homicide",
+      "published": "Thu, 17 Dec 2026 07:00:35 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "How to stop trying to fix yourself and unlock contentment",
+      "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "published": "Thu, 17 Dec 2026 07:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Democratic lawmaker demands Nvidia briefing from attorney general, FBI director",
+      "summary": "Rep. Jamie Raskin (D-Maryland), who will lead the Judiciary Committee, accused the Trump administration of a “sham exoneration.”",
+      "link": "https://www.washingtonpost.com/politics/2026/12/17/democratic-lawmaker-demands-nvidia-briefing-attorney-general-fbi-director/",
+      "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "'Takes two to tango' — Trump keeps blaming Ukraine for getting invaded",
+      "summary": "Speaking to reporters on Monday in Miami, President Trump stated, “It takes two to Tango.” He was talking about ending the war in Ukraine, referring to Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky. But there are two dances going on here. Trump seems upset that he cannot dance with Putin until Zelensky submits...",
+      "link": "https://thehill.com/opinion/national-security/6285219-putin-invitation-g20-summit-florida/",
+      "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
+      "summary": "<p>The US president vetoed the bill minutes before it was set to pass into law</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email to get newsletter alerts in your inbox</a></p></li></ul><p>In other news, the House <strong>rejected a $1.14tn National Defense Authorization Act (NDAA)</strong> yesterday by 216 votes to 205, marking <a href=\"https://www.theguardian.com/us-news/2026/dec/10/congress-national-defense-authorization-act\">a second setback for the bill in less than a week.</a> Opposition from Democrats over the Trump administration’s war in Iran, as well as resistance from conservative Republicans concerned about military spending, has left the bill’s future uncertain.</p><p>At the same time, <strong>lawmakers delivered a bipartisan victory by passing the Rotor Act,</strong> an aviation safety measure prompted by the <a href=\"https://www.theguardian.com/us-news/2025/jan/29/aircraft-crash-ronald-reagan-airport-virginia\">deadly 2025 mid-air collision </a>near Ronald Reagan Washington airport.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "published": "Thu, 17 Dec 2026 11:53:15 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Who are the Washington state girls on the front lines of the nation's next big Title IX battle?",
+      "summary": "Washington female athletes like Kallie Keeler are fighting policies allowing biological males in girls' sports after the Supreme Court denied her relief.",
+      "link": "https://www.foxnews.com/outkick-sports/washington-state-girls-front-lines-nations-next-big-title-ix-battle",
+      "published": "Thu, 17 Dec 2026 06:45:42 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+      "summary": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+      "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 11:26:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Fire and thick smoke burst out from Houston industrial plant",
+      "summary": "<p>A fire at LyondellBasell's chemical plant in Channelview, Texas, has prompted authorities to issue a shelter-in-place order for the immediate area. The chief of emergency operations at Harris county fire marshal's office said something had gone wrong amid the conversion of ethane to ethylene at the plant</p> <a href=\"https://www.theguardian.com/us-news/video/2026/dec/17/fire-and-thick-smoke-burst-out-from-houston-industrial-plant\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/video/2026/dec/17/fire-and-thick-smoke-burst-out-from-houston-industrial-plant",
+      "published": "Thu, 17 Dec 2026 11:23:18 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "FBI Announces Charges As It Launches Operation Safe Passage On NYC Subway",
+      "summary": "Operation Safe Passage will “crush violent crime” blighting the New York City subway system after the killing of a Chinese chef.",
+      "link": "https://www.newsweek.com/fbi-announces-charges-as-it-launches-operation-safe-passage-on-nyc-subway-12833921",
+      "published": "Thu, 17 Dec 2026 06:10:53 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Private Equity Is Making Healthcare Sicker",
+      "summary": "Rep. Victoria Spartz, Washington Times <br /> Wall Street has found a way to make money by making our healthcare system weaker and our people sicker.",
+      "link": "https://www.realclearpolitics.com/health-care/links/private-equity-is-making-healthcare-sicker-2026-12-17",
+      "published": "Thu, 17 Dec 2026 05:07:33 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "A Failed Medicaid Experiment Is Going Nationwide",
+      "summary": "Bryce Covert, The Nation <br /> Thanks to work requirements imposed by the Trump administration, millions of Americans will lose Medicaid. In Nebraska, the policy has already proved disastrous.",
+      "link": "https://www.realclearpolitics.com/health-care/links/a-failed-medicaid-experiment-is-going-nationwide-2026-12-17",
+      "published": "Thu, 17 Dec 2026 05:07:33 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "This Isn't a 'Do-Nothing Congress'",
+      "summary": "Zachary Karabell, Washington Post <br />",
+      "link": "https://www.realclearpolitics.com/infrastructure/links/this-isnt-a-do-nothing-congress-2026-12-17",
+      "published": "Thu, 17 Dec 2026 05:07:32 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "How China Is Outwitting Media-Savvy Trump",
+      "summary": "The White House response to China’s account of Donald Trump’s dinner with Xi Jinping was a day late and a dollar short.",
+      "link": "https://www.newsweek.com/how-china-is-outwitting-media-savvy-trump-12834272",
+      "published": "Thu, 17 Dec 2026 06:04:58 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+      "summary": "<p>Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker</p><p><a href=\"https://www.theguardian.com/us-news/2026/nov/22/howard-lutnick-nvidia-china\">Howard Lutnick</a>, the US commerce secretary and a key ally of Donald Trump, faces a combative Senate hearing on Thursday over how China gained access to advanced artificial intelligence (AI) chips and whether he made policy decisions that benefited his own family.</p><p>Members of the Senate banking committee have warned that they are prepared to escalate the confrontation if Lutnick fails to address their concerns. Republican senator Mike Rounds said colleagues had authorized a subpoena to compel testimony if necessary, <a href=\"https://www.reuters.com/legal/government/lutnick-blames-biden-us-senators-scrutinize-his-china-chip-record-2026-12-15/\">declaring</a>: “We’re serious. This is not a game.”</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "published": "Thu, 17 Dec 2026 11:00:40 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
+      "summary": "As lawmakers probe Nvidia, both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
+      "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "published": "Thu, 17 Dec 2026 06:00:03 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Sick or elderly immigrants less likely to be spared detention under Trump",
+      "summary": "Past administrations gave more leeway to Immigration and Customs Enforcement officers to decide whether to detain someone who was pregnant or who presented complicated health issues.",
+      "link": "https://www.washingtonpost.com/immigration/2026/12/17/sick-or-elderly-immigrants-less-likely-be-spared-detention-under-trump/",
+      "published": "Thu, 17 Dec 2026 11:00:01 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Trump faces GOP revolt over fighter jet deal with Turkey",
+      "summary": "President Trump’s declaration that Turkey is welcomed back into an advanced fighter jet program in exchange for giving up a controversial Russian missile system is facing deep skepticism on Capitol Hill, including among the president’s Republican allies.  “You’ll see a joint resolution from the new Congress objecting to this,” Rep. Nicole Malliotakis (R-N.Y.), vice chair...",
+      "link": "https://thehill.com/policy/defense/6286184-congress-opposes-turkey-f35-sale/",
+      "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "GOP senators raise warnings with Trump over freezing of Minnesota aid",
+      "summary": "Senate Republicans are raising red flags about a decision to halt federal disaster relief and grants to Minnesota amid escalating tensions over the state’s prosecution of a Border Patrol agent who shot Alex Pretti in January. Republican lawmakers say they need to review the decision by the Trump White House to freeze federal aid to...",
+      "link": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/",
+      "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:59:20 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "link": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "published": "Thu, 17 Dec 2026 10:30:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "It’s Howard Lutnick’s turn in the barrel",
+      "summary": "The commerce secretary will appear before the Senate Banking Committee to answer questions about his role in the flow of Nvidia’s advanced chips into China.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/17/its-howard-lutnicks-turn-barrel/",
+      "published": "Thu, 17 Dec 2026 10:23:17 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "published": "Thu, 17 Dec 2026 05:22:33 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:12:48 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Lutnick faces grueling Senate interrogation over AI chips",
+      "summary": "The commerce secretary is likely to be more aggressive than Nvidia CEO Jensen Huang, whose testimony left lawmakers with more questions than answers.",
+      "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+      "published": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Chipotle moves away from nonstick grills after PFAS backlash",
+      "summary": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
+      "link": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash/",
+      "published": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Maduro returns to court seeking to derail U.S. prosecution",
+      "summary": "Lawyers for the deposed Venezuelan leader will urge a judge Thursday to dismiss the narco-terrorism case, saying he has immunity as a foreign head of state.",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+      "published": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 09:51:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 09:31:08 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Morning news brief",
+      "summary": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+      "published": "Thu, 17 Dec 2026 04:19:04 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "Thu, 17 Dec 2026 07:29:23 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
       "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
       "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
       "published": "Thu, 17 Dec 2026 00:52:57 -0500",
       "source": "CBS News"
-    },
-    {
-      "title": "Trump vetoes second Epstein transparency bill",
-      "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-      "published": "Thu, 17 Dec 2026 00:26:09 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-      "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
-      "link": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
-      "published": "Thu, 17 Dec 2026 00:25:34 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-      "summary": "<p>NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans</p><p>US lawmakers are scrambling to find a way to pass a $1.15tn defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives.</p><p>The Republican-controlled House voted 216 to ⁠205 against the National Defense Authorization ⁠Act (NDAA), raising concerns that ​Congress might fail to pass the massive bill for the first time since its inception in 1961.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-      "published": "Thu, 17 Dec 2026 05:24:42 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Trump vetoes new Epstein files measure, risking override",
-      "summary": "The legislation would have allowed people to sue the government over withheld or redacted files.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/",
-      "published": "Thu, 17 Dec 2026 05:21:29 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
-      "summary": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
-      "link": "https://www.foxnews.com/us/dhs-urges-georgia-officials-honor-ice-detainer-illegal-immigrant-accused-nursing-home-arson",
-      "published": "Thu, 17 Dec 2026 00:11:34 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
-      "summary": "The NTSB says the Learjet 60 plunged over 50,000 feet per minute after pilots reported ice and severe weather before a Mayday call in South Florida.",
-      "link": "https://www.foxnews.com/us/florida-learjet-plunged-50000-feet-per-minute-deadly-crash-ntsb",
-      "published": "Thu, 17 Dec 2026 00:03:04 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Trump vetoes law requiring release of more Epstein files minutes before deadline",
-      "summary": "<p>Congress is likely to override the president’s veto, given the large margins by which the legislation was passed earlier this month</p><p>Donald Trump vetoed a bill that would have accelerated the release of additional files held by his<a href=\"https://www.theguardian.com/us-news/trump-administration\"> administration</a> related to the late convicted sex offender <a href=\"https://www.theguardian.com/us-news/jeffrey-epstein\">Jeffrey Epstein</a>. Congress is likely to override the president’s veto, given the large margins by which the legislation passed.</p><p>The Epstein Files Transparency Act II, which passed the <a href=\"https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii\">House</a> and <a href=\"https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii\">Senate</a> earlier this month, sought to strengthen the enforcement and disclosure requirements of the original Epstein Files Transparency Act. Trump signed that law in 2025, after it passed Congress, and it mandated the release of millions of files held by the justice department related to Epstein.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
-      "published": "Thu, 17 Dec 2026 04:53:54 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Trump vetoes Epstein files bill at the last minute",
-      "summary": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, setting up a clash with Congress over the fate of the legislation. The bill passed the House with overwhelming bipartisan support, 419-4, and passed the Senate with unanimous consent earlier this month. It has been awaiting Trump’s signature since Dec. 2.  The House is...",
-      "link": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
-      "published": "Thu, 17 Dec 2026 04:42:32 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "House votes to extend controversial warrantless spy tool",
-      "summary": "The legislation extending Section 702 of the Foreign Intelligence Surveillance Act (FISA) heads next to the Senate, where its fate is uncertain.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/16/house-votes-extend-divisive-warrantless-surveillance-tool/",
-      "published": "Thu, 17 Dec 2026 04:28:29 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Kamala Harris ‘actively thinking’ about 2028 run",
-      "summary": "Former Vice President Harris said she is weighing another bid for the White House but has yet to make a final decision, as Democrats look to take their midterm momentum into the presidential election. “I am actively thinking about it, but truthfully I have not made a decision,” Harris said Wednesday in an interview with...",
-      "link": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
-      "published": "Thu, 17 Dec 2026 03:51:31 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
-      "summary": "The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act was brought to the floor through a fast-track process known as suspension of the rules, which requires two-thirds...",
-      "link": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
-      "published": "Thu, 17 Dec 2026 03:44:04 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "House approves short-term extension of powerful surveillance law",
-      "summary": "<p>Republican-controlled House approves short-term reauthorization of a divisive tool US has relied on to prevent terrorism and catch spies</p><p>The US House of Representatives on Wednesday authorized a short-term extension of a powerful surveillance law that had lapsed amid civil liberties concerns and objections from Democrats over Donald Trump’s meddling in US intelligence agencies.</p><p>A bill renewing section 702 of the Foreign Intelligence Surveillance Act (Fisa) through mid June of next year passed the chamber by a bipartisan 333-88 vote. It now heads to the Senate, which is scrambling to advance a flurry of bills before the current Congress ends and the new Democratic majorities take their seats at the start of next year.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
-      "published": "Thu, 17 Dec 2026 03:39:25 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Also from the US supreme court today, justices have agreed to hear a bid by <strong>Donald Trump</strong>’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer <strong>E Jean Carroll</strong> in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book.</p><p>The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "published": "Thu, 17 Dec 2026 02:49:36 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-      "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
-      "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
-      "published": "Wed, 16 Dec 2026 21:39:07 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
-      "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 02:36:51 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump Is Just Reading Putin's Lines",
-      "summary": "Anne Applebaum, The Atlantic <br />",
-      "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/trump-is-just-reading-putins-lines-2026-12-16",
-      "published": "Wed, 16 Dec 2026 20:33:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Private Equity Is Making Healthcare Sicker",
-      "summary": "Rep. Victoria Spartz, Washington Times <br /> Wall Street has found a way to make money by making our healthcare system weaker and our people sicker.",
-      "link": "https://www.realclearpolitics.com/health-care/links/private-equity-is-making-healthcare-sicker-2026-12-16",
-      "published": "Wed, 16 Dec 2026 20:33:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "A Failed Medicaid Experiment Is Going Nationwide",
-      "summary": "Bryce Covert, The Nation <br /> Thanks to work requirements imposed by the Trump administration, millions of Americans will lose Medicaid. In Nebraska, the policy has already proved disastrous.",
-      "link": "https://www.realclearpolitics.com/health-care/links/a-failed-medicaid-experiment-is-going-nationwide-2026-12-16",
-      "published": "Wed, 16 Dec 2026 20:33:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
-      "summary": "White House officials push back on Beijing’s claim that Trump did not support actions of Taiwan’s leaders.",
-      "link": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
-      "published": "Thu, 17 Dec 2026 02:25:04 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 02:23:09 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump administration change allows guns inside US national parks facilities",
-      "summary": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law.",
-      "link": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 02:20:44 GMT",
-      "source": "BBC News"
     },
     {
       "title": "9-year-old girl dies after being found inside school HVAC system",
@@ -198,67 +332,11 @@
       "source": "CBS News"
     },
     {
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "published": "Thu, 17 Dec 2026 01:39:29 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "published": "Thu, 17 Dec 2026 01:22:57 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
-      "summary": "In an interview with The Washington Post, President Donald Trump said he is also looking at whether the property near the White House could be used for an expansion of the West Wing.",
-      "link": "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/",
-      "published": "Thu, 17 Dec 2026 01:10:47 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-      "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-      "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-      "published": "Wed, 16 Dec 2026 19:32:09 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says",
-      "summary": "Amnesty International called the attempt to protect service members from Iranian counterattacks a probable violation of international law and the Pentagon’s own policies.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
-      "published": "Thu, 17 Dec 2026 00:01:00 +0000",
-      "source": "Washington Post"
-    },
-    {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
       "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
       "published": "Wed, 16 Dec 2026 23:48:39 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Suspect in Air Force base bombing attempt expelled from China, arrested by FBI",
-      "summary": "Alen Zheng, 20, is accused of planting an explosive device at MacDill Air Force Base in Florida. He has pleaded not guilty.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/",
-      "published": "Wed, 16 Dec 2026 23:14:41 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-      "published": "Wed, 16 Dec 2026 17:57:06 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-      "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-      "published": "Wed, 16 Dec 2026 17:52:15 -0500",
-      "source": "NPR"
     },
     {
       "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
@@ -275,41 +353,6 @@
       "source": "CNBC"
     },
     {
-      "title": "Stolen Nvidia chips worth $200M recovered in California cargo-theft bust",
-      "summary": "Police say the loot was found in a stolen tractor-trailer in California.",
-      "link": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
-      "published": "Wed, 16 Dec 2026 22:03:48 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
-      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "published": "Wed, 16 Dec 2026 21:54:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-      "published": "Wed, 16 Dec 2026 16:52:47 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Trump-engraved gold coins released by U.S. Mint sell for $7.6 million at auction",
-      "summary": "The buyers were not made public. The proceeds raised are returned to the Treasury Department, a U.S. Mint spokesperson said.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/16/gold-us-mint-coins-featuring-trump-likeness-sell-76-million/",
-      "published": "Wed, 16 Dec 2026 21:44:09 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
       "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
       "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
@@ -318,15 +361,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-02 00:50",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 70,
-      "incidents": 6,
-      "sp500": 7404.2,
-      "usd_czk": 22.332
-    },
     {
       "date": "2026-12-02 06:00",
       "threat_level": "MEDIUM",
@@ -587,6 +621,15 @@
       "incidents": 4,
       "sp500": 6974.08,
       "usd_czk": 22.906
+    },
+    {
+      "date": "2026-12-17 12:10",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 2,
+      "sp500": 6974.08,
+      "usd_czk": 22.906
     }
   ],
   "locations": [
@@ -619,11 +662,11 @@
       "name_en": "Florida"
     },
     {
-      "key": "California",
-      "lat": 36.7783,
-      "lon": -119.4179,
-      "name_cs": "Kalifornie",
-      "name_en": "California"
+      "key": "Border",
+      "lat": 31.7619,
+      "lon": -106.485,
+      "name_cs": "Hranice s Mexikem (El Paso)",
+      "name_en": "US-Mexico Border (El Paso)"
     },
     {
       "key": "Capitol",
@@ -640,11 +683,33 @@
       "name_en": "Wall Street"
     },
     {
-      "key": "Georgia",
-      "lat": 32.1656,
-      "lon": -82.9001,
-      "name_cs": "Georgie (USA)",
-      "name_en": "Georgia (US)"
+      "key": "Minnesota",
+      "lat": 46.7296,
+      "lon": -94.6859,
+      "name_cs": "Minnesota",
+      "name_en": "Minnesota"
+    },
+    {
+      "key": "Virginia",
+      "lat": 37.4316,
+      "lon": -78.6569,
+      "name_cs": "Virginie",
+      "name_en": "Virginia"
+    },
+    {
+      "key": "Tennessee",
+      "lat": 35.5175,
+      "lon": -86.5804,
+      "name_cs": "Tennessee",
+      "name_en": "Tennessee"
+    },
+    {
+      "key": "Venezuela",
+      "lat": 7,
+      "lon": -66,
+      "name_cs": "Venezuela",
+      "name_en": "Venezuela",
+      "auto": true
     },
     {
       "key": "Ukrain",
@@ -652,6 +717,14 @@
       "lon": 30.52,
       "name_cs": "Ukrajina",
       "name_en": "Ukrain",
+      "auto": true
+    },
+    {
+      "key": "Russia",
+      "lat": 55.75,
+      "lon": 37.62,
+      "name_cs": "Rusko",
+      "name_en": "Russia",
       "auto": true
     },
     {
@@ -663,40 +736,40 @@
       "auto": true
     },
     {
+      "key": "Turkey",
+      "lat": 39,
+      "lon": 35,
+      "name_cs": "Turecko",
+      "name_en": "Turkey",
+      "auto": true
+    },
+    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
       "name_cs": "Čína",
       "name_en": "China",
       "auto": true
-    },
-    {
-      "key": "Taiwan",
-      "lat": 23.7,
-      "lon": 121,
-      "name_cs": "Tchaj-wan",
-      "name_en": "Taiwan",
-      "auto": true
     }
   ],
   "location_counts": {
-    "Florida": 89,
-    "Texas": 122,
-    "Washington": 158,
-    "New York": 118,
+    "Florida": 90,
+    "Texas": 123,
+    "Washington": 159,
+    "New York": 119,
     "California": 107,
-    "Capitol": 43,
-    "Border": 47,
+    "Capitol": 44,
+    "Border": 48,
     "Los Angeles": 6,
-    "Wall Street": 116,
+    "Wall Street": 117,
     "Illinois": 17,
     "Colorado": 30,
     "Canada": 49,
     "Brazílie": 1,
     "Ukrajina": 1,
     "Rusko": 2,
-    "Írán": 2,
-    "Čína": 4,
+    "Írán": 1,
+    "Čína": 6,
     "Tchaj-wan": 1,
     "Japonsko": 1,
     "Pákistán": 1,
@@ -717,8 +790,8 @@
     "Chicago": 30,
     "Ohio": 51,
     "Arizona": 36,
-    "Minnesota": 33,
-    "Virginia": 24,
+    "Minnesota": 34,
+    "Virginia": 25,
     "Izrael": 2,
     "Austrálie": 1,
     "Alaska": 61,
@@ -734,7 +807,7 @@
     "Wisconsin": 25,
     "Kuba": 1,
     "Somálsko": 1,
-    "Tennessee": 10,
+    "Tennessee": 11,
     "Nevada": 8,
     "Las Vegas": 1,
     "Řím": 1,
@@ -768,17 +841,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 158
+    "count": 159
   },
   "archive": [
-    {
-      "date": "2026-12-10 21:43",
-      "threat_level": "HIGH",
-      "security_status_cs": "Americké trhy prudce oslabují kvůli obavám z přetrvávající inflace a hawkish postojů Fedu, přičemž index Dow Jones ztratil přes 1500 bodů. V Kongresu mezitím probíhá napjaté vyjednávání o odvrácení vládního shutdownu, které komplikují roztržky ohledně financování a obranné legislativy.",
-      "security_status_en": "US markets are tumbling sharply amid concerns over persistent inflation and a hawkish Federal Reserve, with the Dow Jones shedding over 1,500 points. Meanwhile, intense congressional negotiations are underway to avert a government shutdown, complicated by disputes over funding and defense legislation.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu na trzích a intenzivní vyjednávání v Kongresu o odvrácení hrozícího vládního shutdownu.",
-      "forecast_en": "The coming days are likely to see continued market volatility and intense congressional negotiations to avert the looming government shutdown."
-    },
     {
       "date": "2026-12-11 06:00",
       "threat_level": "HIGH",
@@ -882,6 +947,14 @@
       "security_status_en": "Error during automated AI analysis.",
       "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
       "forecast_en": "Failed to generate forecast."
+    },
+    {
+      "date": "2026-12-17 12:10",
+      "threat_level": "HIGH",
+      "security_status_cs": "Spojené státy čelí politickému napětí kvůli prezidentskému vetu zákona o spisech Jeffreyho Epsteina a ostrému vyšetřování vývozu čipů Nvidia do Číny. Finanční trhy navíc tíží obavy z deficitů, rostoucí úrokové sazby Fedu a prodejní vlna v bankovním sektoru.",
+      "security_status_en": "The United States is facing political friction over the presidential veto of the Jeffrey Epstein files bill and intense scrutiny regarding Nvidia chip exports to China. Meanwhile, financial markets are burdened by deficit concerns, potential Fed rate hikes, and a sell-off in the banking sector.",
+      "forecast_cs": "V následujících dnech lze očekávat pokus Kongresu o přehlasování prezidentského veta a vyostřená slyšení s ministrem obchodu Lutnickem ohledně čipů Nvidia.",
+      "forecast_en": "Over the coming days, Congress is expected to challenge the presidential veto, alongside intense congressional grilling of Commerce Secretary Lutnick regarding Nvidia chips."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× HIGH, 1× MEDIUM.",
