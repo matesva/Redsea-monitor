@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-18T01:27",
+ "updated": "2026-12-19T01:13",
  "band": {
   "7": 2.0,
   "30": 5.0
  },
- "signals_total": 553,
+ "signals_total": 560,
  "summary": {
   "7": {
    "ALL": {
-    "n": 495,
-    "ok": 221,
-    "avg": -1.12
+    "n": 501,
+    "ok": 222,
+    "avg": -1.15
    },
    "BUY": {
-    "n": 175,
+    "n": 178,
     "ok": 80,
-    "avg": -0.88
+    "avg": -0.97
    },
    "SELL": {
     "n": 74,
     "ok": 47,
-    "avg": -1.8
+    "avg": -1.81
    },
    "HOLD": {
-    "n": 246,
-    "ok": 94,
+    "n": 249,
+    "ok": 95,
     "avg": -1.08
    }
   },
   "30": {
    "ALL": {
-    "n": 328,
+    "n": 332,
     "ok": 139,
-    "avg": -6.04
+    "avg": -6.06
    },
    "BUY": {
-    "n": 116,
+    "n": 117,
     "ok": 34,
-    "avg": -5.68
+    "avg": -5.63
    },
    "SELL": {
     "n": 46,
     "ok": 40,
-    "avg": -7.47
+    "avg": -7.49
    },
    "HOLD": {
-    "n": 166,
+    "n": 169,
     "ok": 65,
-    "avg": -5.9
+    "avg": -5.96
    }
   }
  },
  "by_monitor": {
   "Rudé moře": {
    "7": {
-    "n": 74,
+    "n": 75,
     "ok": 38,
-    "avg": 0.25
+    "avg": 0.22
    },
    "30": {
     "n": 43,
@@ -66,33 +66,33 @@
   },
   "USA": {
    "7": {
-    "n": 66,
+    "n": 68,
     "ok": 34,
-    "avg": -0.28
+    "avg": -0.29
    },
    "30": {
-    "n": 43,
+    "n": 44,
     "ok": 25,
-    "avg": -2.45
+    "avg": -2.63
    }
   },
   "Evropa": {
    "7": {
-    "n": 54,
+    "n": 55,
     "ok": 20,
-    "avg": 0.03
+    "avg": -0.07
    },
    "30": {
-    "n": 35,
+    "n": 36,
     "ok": 16,
-    "avg": -0.67
+    "avg": -0.84
    }
   },
   "Blízký východ": {
    "7": {
-    "n": 31,
+    "n": 32,
     "ok": 16,
-    "avg": -0.15
+    "avg": -0.35
    },
    "30": {
     "n": 26,
@@ -102,9 +102,9 @@
   },
   "Čína a Asie": {
    "7": {
-    "n": 88,
-    "ok": 43,
-    "avg": -1.92
+    "n": 87,
+    "ok": 42,
+    "avg": -2.02
    },
    "30": {
     "n": 66,
@@ -116,28 +116,128 @@
    "7": {
     "n": 54,
     "ok": 28,
-    "avg": -1.08
+    "avg": -1.1
    },
    "30": {
     "n": 31,
     "ok": 14,
-    "avg": -5.83
+    "avg": -5.86
    }
   },
   "Jižní Amerika": {
    "7": {
-    "n": 128,
-    "ok": 42,
-    "avg": -2.52
+    "n": 130,
+    "ok": 44,
+    "avg": -2.49
    },
    "30": {
-    "n": 84,
+    "n": 86,
     "ok": 17,
-    "avg": -13.81
+    "avg": -13.62
    }
   }
  },
  "signals": [
+  {
+   "monitor": "Rudé moře",
+   "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
+   "action": "BUY",
+   "date": "2026-12-18",
+   "tickers": [
+    "MAERSK-B.CO",
+    "HLAG.DE",
+    "ZIM"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Rudé moře",
+   "sector": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
+   "action": "HOLD",
+   "date": "2026-12-18",
+   "tickers": [
+    "RHM.DE",
+    "TTE.PA",
+    "AIR.PA",
+    "ALV.DE"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "USA",
+   "sector": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
+   "action": "BUY",
+   "date": "2026-12-18",
+   "tickers": [
+    "LMT",
+    "RTX",
+    "NOC"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Evropa",
+   "sector": "Energetika (TotalEnergies, Shell, RWE)",
+   "action": "BUY",
+   "date": "2026-12-18",
+   "tickers": [
+    "SHEL",
+    "TTE.PA"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Blízký východ",
+   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
+   "action": "HOLD",
+   "date": "2026-12-18",
+   "tickers": [
+    "CVX"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Čína a Asie",
+   "sector": "Japonské akcie (Nikkei 225 ETF)",
+   "action": "SELL",
+   "date": "2026-12-18",
+   "tickers": [
+    "^N225"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Technologie (Sony, SoftBank)",
+   "action": "SELL",
+   "date": "2026-12-18",
+   "tickers": [
+    "6758.T",
+    "9984.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
   {
    "monitor": "Rudé moře",
    "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
@@ -799,8 +899,8 @@
    "tickers": [
     "^GSPC"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 3.33,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -869,8 +969,8 @@
    "tickers": [
     "^N225"
    ],
-   "ret7": 5.33,
-   "ok7": true,
+   "ret7": null,
+   "ok7": null,
    "ret30": null,
    "ok30": null
   },
@@ -883,7 +983,7 @@
     "6758.T",
     "9984.T"
    ],
-   "ret7": 14.47,
+   "ret7": 13.64,
    "ok7": false,
    "ret30": null,
    "ok30": null
@@ -928,8 +1028,8 @@
     "HLAG.DE",
     "ZIM"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -1.94,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -956,8 +1056,8 @@
     "RTX",
     "NOC"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -4.83,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -970,8 +1070,8 @@
     "SHEL",
     "TTE.PA"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -5.62,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -983,8 +1083,8 @@
    "tickers": [
     "CVX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -6.35,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -996,7 +1096,7 @@
    "tickers": [
     "^N225"
    ],
-   "ret7": 1.36,
+   "ret7": -0.08,
    "ok7": true,
    "ret30": null,
    "ok30": null
@@ -1025,8 +1125,8 @@
     "SQM",
     "FCX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -0.7,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1040,8 +1140,8 @@
     "BG",
     "CSAN"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 0.2,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1054,7 +1154,7 @@
     "^BVSP",
     "EWZ"
    ],
-   "ret7": -0.33,
+   "ret7": -1.09,
    "ok7": true,
    "ret30": null,
    "ok30": null
@@ -1186,108 +1286,6 @@
     "EC"
    ],
    "ret7": -6.95,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Ropa a Plyn (např. Shell, BP, Chevron)",
-   "action": "HOLD",
-   "date": "2026-12-08",
-   "tickers": [
-    "SHEL",
-    "BP",
-    "CVX"
-   ],
-   "ret7": -9.7,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "USA",
-   "sector": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
-   "action": "HOLD",
-   "date": "2026-12-08",
-   "tickers": [
-    "LMT",
-    "RTX",
-    "NOC"
-   ],
-   "ret7": -3.4,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "USA",
-   "sector": "Technologický sektor (Apple, Microsoft, Nvidia)",
-   "action": "BUY",
-   "date": "2026-12-08",
-   "tickers": [
-    "NVDA",
-    "AAPL",
-    "MSFT"
-   ],
-   "ret7": -9.03,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Evropa",
-   "sector": "Energetika (TotalEnergies, Shell, RWE)",
-   "action": "BUY",
-   "date": "2026-12-08",
-   "tickers": [
-    "SHEL",
-    "TTE.PA"
-   ],
-   "ret7": -8.91,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Polovodiče (TSMC, Samsung, ASML)",
-   "action": "SELL",
-   "date": "2026-12-08",
-   "tickers": [
-    "TSM",
-    "005930.KS",
-    "ASML"
-   ],
-   "ret7": -6.17,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Japonsko",
-   "sector": "Technologie (Sony, SoftBank)",
-   "action": "SELL",
-   "date": "2026-12-08",
-   "tickers": [
-    "6758.T",
-    "9984.T"
-   ],
-   "ret7": 1.81,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, ETF EWZ)",
-   "action": "HOLD",
-   "date": "2026-12-08",
-   "tickers": [
-    "^BVSP",
-    "EWZ"
-   ],
-   "ret7": -4.78,
    "ok7": false,
    "ret30": null,
    "ok30": null
