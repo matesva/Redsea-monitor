@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-19T01:13",
+ "updated": "2026-12-20T00:52",
  "band": {
   "7": 2.0,
   "30": 5.0
  },
- "signals_total": 560,
+ "signals_total": 564,
  "summary": {
   "7": {
    "ALL": {
-    "n": 501,
-    "ok": 222,
-    "avg": -1.15
+    "n": 510,
+    "ok": 228,
+    "avg": -1.1
    },
    "BUY": {
-    "n": 178,
-    "ok": 80,
-    "avg": -0.97
+    "n": 181,
+    "ok": 82,
+    "avg": -0.91
    },
    "SELL": {
     "n": 74,
@@ -23,9 +23,9 @@
     "avg": -1.81
    },
    "HOLD": {
-    "n": 249,
-    "ok": 95,
-    "avg": -1.08
+    "n": 255,
+    "ok": 99,
+    "avg": -1.02
    }
   },
   "30": {
@@ -54,8 +54,8 @@
  "by_monitor": {
   "Rudé moře": {
    "7": {
-    "n": 75,
-    "ok": 38,
+    "n": 77,
+    "ok": 40,
     "avg": 0.22
    },
    "30": {
@@ -66,9 +66,9 @@
   },
   "USA": {
    "7": {
-    "n": 68,
+    "n": 70,
     "ok": 34,
-    "avg": -0.29
+    "avg": -0.24
    },
    "30": {
     "n": 44,
@@ -78,9 +78,9 @@
   },
   "Evropa": {
    "7": {
-    "n": 55,
-    "ok": 20,
-    "avg": -0.07
+    "n": 56,
+    "ok": 21,
+    "avg": -0.05
    },
    "30": {
     "n": 36,
@@ -90,9 +90,9 @@
   },
   "Blízký východ": {
    "7": {
-    "n": 32,
-    "ok": 16,
-    "avg": -0.35
+    "n": 33,
+    "ok": 17,
+    "avg": -0.3
    },
    "30": {
     "n": 26,
@@ -102,9 +102,9 @@
   },
   "Čína a Asie": {
    "7": {
-    "n": 87,
-    "ok": 42,
-    "avg": -2.02
+    "n": 88,
+    "ok": 43,
+    "avg": -1.94
    },
    "30": {
     "n": 66,
@@ -126,9 +126,9 @@
   },
   "Jižní Amerika": {
    "7": {
-    "n": 130,
-    "ok": 44,
-    "avg": -2.49
+    "n": 132,
+    "ok": 45,
+    "avg": -2.39
    },
    "30": {
     "n": 86,
@@ -138,6 +138,60 @@
   }
  },
  "signals": [
+  {
+   "monitor": "Evropa",
+   "sector": "Energetika (TotalEnergies, Shell, RWE)",
+   "action": "HOLD",
+   "date": "2026-12-19",
+   "tickers": [
+    "SHEL",
+    "TTE.PA"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Blízký východ",
+   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
+   "action": "BUY",
+   "date": "2026-12-19",
+   "tickers": [
+    "CVX"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Čína a Asie",
+   "sector": "Japonské akcie (Nikkei 225 ETF)",
+   "action": "HOLD",
+   "date": "2026-12-19",
+   "tickers": [
+    "^N225"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
+   "action": "HOLD",
+   "date": "2026-12-19",
+   "tickers": [
+    "^BVSP",
+    "EWZ"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
   {
    "monitor": "Rudé moře",
    "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
@@ -398,13 +452,12 @@
   },
   {
    "monitor": "Jižní Amerika",
-   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
-   "action": "HOLD",
+   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
+   "action": "SELL",
    "date": "2026-12-16",
    "tickers": [
-    "SCCO",
-    "SQM",
-    "FCX"
+    "^BVSP",
+    "EWZ"
    ],
    "ret7": null,
    "ok7": null,
@@ -413,12 +466,13 @@
   },
   {
    "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
-   "action": "SELL",
+   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
+   "action": "HOLD",
    "date": "2026-12-16",
    "tickers": [
-    "^BVSP",
-    "EWZ"
+    "SCCO",
+    "SQM",
+    "FCX"
    ],
    "ret7": null,
    "ok7": null,
@@ -870,8 +924,8 @@
     "BP",
     "CVX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 0.8,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -886,8 +940,8 @@
     "AIR.PA",
     "ALV.DE"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -0.69,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -914,8 +968,8 @@
     "RTX",
     "NOC"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -1.66,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -929,8 +983,8 @@
     "AAPL",
     "MSFT"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 4.42,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -943,8 +997,8 @@
     "SHEL",
     "TTE.PA"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 0.87,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -956,8 +1010,8 @@
    "tickers": [
     "CVX"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 1.06,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -969,8 +1023,8 @@
    "tickers": [
     "^N225"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 5.07,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -998,8 +1052,8 @@
     "MELI",
     "YPF"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 4.79,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1013,8 +1067,8 @@
     "BG",
     "CSAN"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": 2.85,
+   "ok7": false,
    "ret30": null,
    "ok30": null
   },
@@ -1232,61 +1286,6 @@
    ],
    "ret7": -7.42,
    "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Evropa",
-   "sector": "Energetika (TotalEnergies, Shell, RWE)",
-   "action": "HOLD",
-   "date": "2026-12-09",
-   "tickers": [
-    "SHEL",
-    "TTE.PA"
-   ],
-   "ret7": -9.56,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Blízký východ",
-   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
-   "action": "HOLD",
-   "date": "2026-12-09",
-   "tickers": [
-    "CVX"
-   ],
-   "ret7": -9.21,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Japonské akcie (Nikkei 225 ETF)",
-   "action": "BUY",
-   "date": "2026-12-09",
-   "tickers": [
-    "^N225"
-   ],
-   "ret7": -2.23,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
-   "action": "HOLD",
-   "date": "2026-12-09",
-   "tickers": [
-    "CVX",
-    "PBR",
-    "EC"
-   ],
-   "ret7": -6.95,
-   "ok7": false,
    "ret30": null,
    "ok30": null
   }
