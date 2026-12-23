@@ -1,260 +1,354 @@
 {
-  "last_updated": "2026-12-22T13:16:42Z",
+  "last_updated": "2026-12-23T06:00:07Z",
   "assessment": {
-    "threat_level": "HIGH",
-    "sentiment_score": 70,
-    "security_status_cs": "Chyba při automatické analýze AI.",
-    "security_status_en": "Error during automated AI analysis.",
+    "threat_level": "MEDIUM",
+    "sentiment_score": 45,
+    "security_status_cs": "Americká politická scéna čelí novému napětí kvůli zpřísňujícím se imigračním opatřením a kontroverzním krokům administrativy ohledně majetku. Mezitím technologické trhy reagují na schválení přísnějších exportních omezení na pokročilé čipy do Číny.",
+    "security_status_en": "The U.S. political landscape faces renewed tension over tightening immigration measures and controversial administration property moves. Meanwhile, technology markets are reacting to the approval of stricter export controls on advanced chips to China.",
     "president_comments": [
       {
-        "topic_cs": "Obranná legislativa a Írán",
-        "topic_en": "Defense Bill and Iran",
-        "statement_cs": "Prezident Trump prohlásil, že demokraté dali Íránu 'certifikát naděje' poté, co Senát neschválil výroční zákon o obraně kvůli snahám o omezení jeho pravomocí k úderům.",
-        "statement_en": "President Trump stated that Democrats gave Iran a 'Hope Certificate' after the Senate fell short of advancing the annual defense bill due to Democratic efforts to limit his strike authority.",
-        "comment_cs": "Tento politický pat v Kongresu může vyvolat nejistotu v obranném sektoru, avšak trhy jej zatím vnímají spíše jako standardní politický boj.",
-        "comment_en": "This congressional stalemate could introduce uncertainty into the defense sector, though markets currently view it largely as standard political posturing.",
+        "topic_cs": "Exportní restrikce na čipy",
+        "topic_en": "Chip Export Restrictions",
+        "statement_cs": "Prezident Trump varoval, že zákon o omezení exportu pokročilých čipů a zařízení by mohl podstatně snížit ceny akcií.",
+        "statement_en": "President Trump warned that a bill restricting exports of advanced microchips and manufacturing equipment could severely lower stocks.",
+        "comment_cs": "Toto varování podtrhuje obavy z negativního dopadu technologických restrikcí na trhy, přičemž Čína mezitím hrozí odvetnými opatřeními.",
+        "comment_en": "This warning highlights concerns over the negative market impact of tech restrictions, while China threatens countermeasures.",
+        "market_impact": "NEGATIVE",
+        "source": "The Hill",
+        "date": "2026-12-23T06:00:07Z"
+      },
+      {
+        "topic_cs": "Vztahy s Iránem",
+        "topic_en": "Relations with Iran",
+        "statement_cs": "Trump stated after meeting with new Israeli Prime Minister Gadi Eisenkot that there are 'no immediate plans' to resume strikes on Iran.",
+        "comment_cs": "Mírnější tón ohledně vojenských akcí na Blízkém východě pomáhá stabilizovat geopolitická rizika pro ropné trhy.",
+        "comment_en": "A softer tone regarding Middle East military actions helps stabilize geopolitical risks for oil markets.",
         "market_impact": "NEUTRAL",
         "source": "CNBC",
-        "date": "2026-12-22T06:00:05Z"
-      },
-      {
-        "topic_cs": "Čipy na Tchaj-wanu",
-        "topic_en": "Taiwan Chips",
-        "statement_cs": "Prezident Trump označil tchajwanské čipy za 'vyrobené v Číně', čímž vyvolal otázky ohledně americké politiky a reakce Pekingu.",
-        "statement_en": "President Trump referred to Taiwan chips as 'made in China,' raising questions regarding U.S. policy and Beijing's reaction.",
-        "comment_cs": "Toto vyjádření může zvýšit napětí v dodavatelských řetězcích polovodičů a mírně zatížit technologické akcie.",
-        "comment_en": "This remark could heighten tension in semiconductor supply chains and place mild pressure on tech equities.",
-        "market_impact": "NEGATIVE",
-        "source": "NPR",
-        "date": "2026-12-22T06:00:05Z"
-      },
-      {
-        "topic_cs": "Výstavba v Bílém domě",
-        "topic_en": "White House Construction",
-        "statement_cs": "Prezident Trump sdílel fotografii z probíhající výstavby sloupů pro nový kontroverzní taneční sál v Bílém domě.",
-        "statement_en": "President Trump shared a photo showing the column construction for his controversial new White House ballroom.",
-        "comment_cs": "Jedná se o čistě symbolickou a vnitřněpolitickou záležitost bez přímého dopadu na finanční trhy.",
-        "comment_en": "This is a purely symbolic and domestic political matter with no direct impact on financial markets.",
-        "market_impact": "NEUTRAL",
-        "source": "Fox News",
-        "date": "2026-12-22T06:00:05Z"
+        "date": "2026-12-23T06:00:07Z"
       }
     ],
-    "recommendations": [],
-    "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-    "forecast_en": "Failed to generate forecast.",
-    "forecast_review_cs": "N/A",
-    "forecast_review_en": "N/A"
+    "recommendations": [
+      {
+        "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
+        "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
+        "action": "HOLD",
+        "reason_cs": "Trhy vstřebávají nové legislativní překážky v oblasti technologií a blížící se politické změny v Kongresu.",
+        "reason_en": "Markets are absorbing new legislative hurdles in technology and upcoming political shifts in Congress."
+      },
+      {
+        "sector_cs": "Státní dluhopisy USA (Treasuries)",
+        "sector_en": "US Treasuries",
+        "action": "HOLD",
+        "reason_cs": "Výnosy dluhopisů zůstávají stabilní, jelikož makroekonomická data a rétorika Fedu nepřinášejí radikální změny sazeb.",
+        "reason_en": "Bond yields remain stable as macroeconomic data and Fed rhetoric do not bring radical rate changes."
+      },
+      {
+        "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
+        "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
+        "action": "HOLD",
+        "reason_cs": "Přestože napětí na Blízkém východě přetrvává, prozatímní odklad nových útoků na Irán snižuje krátkodobý růstový tlak.",
+        "reason_en": "Although Middle East tensions persist, the interim delay on new strikes against Iran reduces short-term upside pressure."
+      },
+      {
+        "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
+        "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
+        "action": "HOLD",
+        "reason_cs": "Finanční sektor vyčkává na další regulační kroky nové administrativy a vývoj na úvěrovém trhu.",
+        "reason_en": "The financial sector is awaiting further regulatory steps from the new administration and credit market trends."
+      },
+      {
+        "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
+        "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
+        "action": "SELL",
+        "reason_cs": "Schválení přísných exportních kontrol na AI čipy a obavy z čínských odvetných opatření vytvářejí silný tlak na pokles.",
+        "reason_en": "The passage of strict AI chip export controls and fears of Chinese retaliation create heavy downward pressure."
+      },
+      {
+        "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
+        "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
+        "action": "HOLD",
+        "reason_cs": "Domácí tituly na pražské burze reagují primárně na evropské fundamenty a jsou vůči aktuálnímu americkému dění izolované.",
+        "reason_en": "Domestic stocks on the Prague Stock Exchange react primarily to European fundamentals and remain insulated from current US events."
+      }
+    ],
+    "forecast_cs": "V nejbližších dnech lze očekávat zostřenou rétoriku kolem exportních kontrol technologií a přípravy na nástup nové kongresové většiny.",
+    "forecast_en": "In the coming days, heightened rhetoric surrounding technology export controls and preparations for the new congressional majority are expected.",
+    "forecast_review_cs": "Žádná předchozí předpověď k vyhodnocení.",
+    "forecast_review_en": "No previous forecast to evaluate."
   },
   "articles": [
     {
-      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "published": "Tue, 22 Dec 2026 13:11:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Ruby Franke, mother convicted of abusing her children, is denied parole",
-      "summary": "Former parenting-advice YouTuber and convicted child abuser Ruby Franke will remain in custody until at least 2032 after Utah denied her parole bid.",
-      "link": "https://www.foxnews.com/us/ruby-franke-mother-convicted-abusing-her-children-denied-parole",
-      "published": "Tue, 22 Dec 2026 08:03:54 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
-      "summary": "Recent history shows investors often diversify their fund flows to international markets in January,  before rediscovering a predilection for U.S stocks thereafter.",
-      "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-      "published": "Tue, 22 Dec 2026 13:03:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "El-Sayed keeps pitching Trump-branded Medicare for All with gold card bearing the president's name: 'Imagine'",
-      "summary": "Abdul El-Sayed continues advocating for President Trump to embrace Medicare for All, suggesting that Americans would have a card with his name on it.",
-      "link": "https://www.foxnews.com/politics/el-sayed-keeps-pitching-trump-branded-medicare-all-gold-card-bearing-presidents-name-imagine",
-      "published": "Tue, 22 Dec 2026 08:02:36 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
-      "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "published": "Tue, 22 Dec 2026 13:01:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Vance vs. Rubio? Would DeSantis Be Even Better?",
-      "summary": "Ingrid Jacques, USA Today <br /> Gov. Ron DeSantis proved he could shrink government and expand freedom. He was also the only GOP contender who ever led Trump in the polls in 2024.",
-      "link": "https://www.realclearpolitics.com/presidential/links/vance-vs-rubio-would-desantis-be-even-better-2026-12-22",
-      "published": "Tue, 22 Dec 2026 07:00:08 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Nick Fuentes Backs John McEntee for 2028",
-      "summary": "Fuentes endorsed McEntee at a rally in Arizona a day after the former White House official criticized Trump's war with Iran.",
-      "link": "https://www.newsweek.com/nick-fuentes-john-mcentee-2028-12851120",
-      "published": "Tue, 22 Dec 2026 08:00:08 -0500",
+      "title": "Trump Reveals New White House Communications Director: What to Know",
+      "summary": "Donald Trump names energy adviser Jarrod Agen as White House communications director to replace Steven Cheung in 2027.",
+      "link": "https://www.newsweek.com/trump-reveals-new-white-house-communications-director-what-to-know-12858325",
+      "published": "Tue, 22 Dec 2026 23:32:12 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "How US white supremacists are getting around court supervision to attend fight clubs",
-      "summary": "<p>Tennessee man arrested on felony probation left state without permission to attend fight club, Guardian analysis shows</p><p>A Tennessee man arrested last month on a weapons charge while on felony probation appears to have left the state earlier this year to fight alongside neo-Nazis at a white nationalist brawl in Virginia, a Guardian analysis of footage from the event has found.</p><p>Charles Richard Miller, 36, did not have permission to leave Tennessee, according to the state’s department of correction, which supervises him. Social media posts show he also trained this year with a neo-Nazi Active Club at a gym <a href=\"https://www.newschannel5.com/news/newschannel-5-investigates/this-isnt-your-granddads-kkk-inside-the-influential-hate-group-thats-expanding-in-tennessee\">linked</a> to the white supremacist group Patriot Front.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/22/white-supremacists-fight-club-court\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/white-supremacists-fight-club-court",
-      "published": "Tue, 22 Dec 2026 13:00:05 GMT",
-      "source": "The Guardian"
+      "title": "ICE fires recruit who told family he was involved in fatal Maine shooting",
+      "summary": "David Brouillette was hired in 2025 and told others he shot an immigrant over the summer. He was fired for improper use of an official database, a DHS official said.",
+      "link": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/",
+      "published": "Wed, 23 Dec 2026 04:13:10 +0000",
+      "source": "Washington Post"
     },
     {
-      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-      "summary": "<p>While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis</p><p>The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis.</p><p>Last week, the US Congress <a href=\"https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act\">passed legislation to ban Chinese cars until at least 2042 over national security and job concerns</a>, with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban will halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-      "published": "Tue, 22 Dec 2026 13:00:04 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Justice may be blind, but remote work in the courts can't be",
-      "summary": "Office attendance is easy to observe. Actual output requires more effort to measure.",
-      "link": "https://thehill.com/opinion/judiciary/6288828-hybrid-court-work-measurement/",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "title": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+      "summary": "Homeland Security Secretary Markwayne Mullin on Tuesday set the deadline for Somali refugees to self-deport from the U.S. to mid-February 2027. \"The Department of Homeland Security is taking decisive action to begin removal operations of ALL Somali nationals with refugee status,\" Mullin wrote on the social platform X. \"Somali nationals with refugee status have until...",
+      "link": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+      "published": "Wed, 23 Dec 2026 04:12:47 +0000",
       "source": "The Hill"
     },
     {
-      "title": "Trump's credit card proposal exposes GOP's populist divide",
-      "summary": "A proposal to impose a 10 percent cap on credit card interest rates will test the staying power of populist economics on the right. Debate over the policy is ramping up as conservatives prepare for Democratic majorities set to take over in Congress. It is one of the few policy proposals that could theoretically get...",
-      "link": "https://thehill.com/newsletters/the-movement/6295844-trump-credit-card-rate-proposal/",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "Boebert launches Cameo account after House resignation",
-      "summary": "Former Rep. Lauren Boebert (R-Colo.) announced Monday she would begin collecting payments for personalized videos on the platform Cameo just hours after resigning from Congress. The Colorado Republican is charging upwards of $300 for videos averaging 37 seconds in duration, according to her Cameo page, with the ability to chat directly with her starting at...",
-      "link": "https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/",
-      "published": "Tue, 22 Dec 2026 12:47:26 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:47:12 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump Vowed To Protect Medicare Advantage. Now He'll Deliver",
-      "summary": "Sean Spicer, RCP <br />",
-      "link": "https://www.realclearpolitics.com/health-care/links/trump-vowed-to-protect-medicare-advantage-now-hell-deliver-2026-12-22",
-      "published": "Tue, 22 Dec 2026 06:46:08 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "What Congress Did While You Were Sleeping",
-      "summary": "David Dayen, American Prospect <br /> A major blow to compensation of college athletes, an extension of warrantless spying, and a panoply of Trump-picked judges were among the lowlights.",
-      "link": "https://www.realclearpolitics.com/congress/links/what-congress-did-while-you-were-sleeping-2026-12-22",
-      "published": "Tue, 22 Dec 2026 06:45:09 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:42:34 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
-      "summary": "<p>‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act</p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p><em>Geoff Hing and Lauren Villagran for the Marshall Project</em></p><p><strong>John David Montero-Tenelema stood in a federal courtroom in Las Cruces, New Mexico, after pleading guilty to crossing the border illegally. He wore green jail scrubs, his wrists and ankles cuffed and chained to his waist.</strong></p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "published": "Tue, 22 Dec 2026 12:40:10 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Huang Vows To Be ‘Better Leader’ as New Bill Risks Nvidia’s Chip Dominance",
-      "summary": "On Monday, the House voted 331-0 to send a new chip export control bill to President Trump's desk.",
-      "link": "https://www.newsweek.com/huang-vows-be-better-leader-new-bill-risks-nvidia-chip-dominance-12851054",
-      "published": "Tue, 22 Dec 2026 07:39:37 -0500",
+      "title": "Louisiana Sanctuary City Ruling Could Spark Wider Legal Fight",
+      "summary": "A Louisiana ruling could give other states a strategy to challenge federal court agreements limiting cooperation with ICE.",
+      "link": "https://www.newsweek.com/louisiana-sanctuary-city-ruling-could-spark-wider-legal-fight-12858135",
+      "published": "Tue, 22 Dec 2026 23:07:43 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-      "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-      "published": "Tue, 22 Dec 2026 12:36:52 GMT",
+      "title": "Gavin Newsom Floats Potential Timeline for 2028 Announcement",
+      "summary": "California Governor Gavin Newsom suggested he could make a decision on whether to run for president in 2028 as early as January.",
+      "link": "https://www.newsweek.com/gavin-newsom-floats-potential-timeline-for-2028-announcement-12857996",
+      "published": "Tue, 22 Dec 2026 22:59:44 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "Trump raises backing off Red Cross plan as Democrats call for probes",
+      "summary": "“We will not let it stand,” House Minority Leader Hakeem Jeffries said, calling the $25M arrangement “the classic definition of corrupt self-dealing.”",
+      "link": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
+      "published": "Wed, 23 Dec 2026 03:26:11 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Trump warns chip export bill could drive stocks down 'substantially'",
+      "summary": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an interview with Trump that he was skeptical of the bill, as these limitations would affect technology going to the U.S.'s perceived adversaries, including China. \"That’s...",
+      "link": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
+      "published": "Wed, 23 Dec 2026 03:19:05 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Trump Takes On States Protecting Thieves, Murderers",
+      "summary": "Samuel Kimzey, Federalist <br /> The president challenges Democratic lawmakers to either combat violent crime or to defend their refusal to do so.",
+      "link": "https://www.realclearpolitics.com/crime/links/trump-takes-on-states-protecting-thieves-murderers-2026-12-22",
+      "published": "Tue, 22 Dec 2026 21:18:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Trump's Most Unhinged Truth Social Posts of 2026",
+      "summary": "Arwa Mahdawi, The Guardian <br /> The US president posted more than 8,300 times this year, spewing AI slop, threats on other world leaders and nonstop rampages",
+      "link": "https://www.realclearpolitics.com/executive/links/trumps-most-unhinged-truth-social-posts-of-2026-2026-12-22",
+      "published": "Tue, 22 Dec 2026 21:18:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "China Policy Is Trump's Forte",
+      "summary": "Daniel McCarthy, Chronicles <br />",
+      "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/china-policy-is-trumps-forte-2026-12-22",
+      "published": "Tue, 22 Dec 2026 21:18:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "published": "Wed, 23 Dec 2026 03:11:07 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Rep. Lauren Boebert resigns from the House",
-      "summary": "Boebert, a Republican from Colorado, made the announcement in a surprise floor speech after the final scheduled House votes of the year.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/22/rep-lauren-boebert-resigns-house/",
-      "published": "Tue, 22 Dec 2026 12:30:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Democrats vow to block Trump foundation’s $25m deal for Red Cross headquarters",
-      "summary": "“We will not let it stand,” House Minority Leader Hakeem Jeffries said, calling the arrangement “the classic definition of corrupt self-dealing.”",
-      "link": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-      "published": "Tue, 22 Dec 2026 12:24:07 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Singham-linked groups plot day-one Capitol Hill protests and more top headlines",
-      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "link": "https://www.foxnews.com/us/singham-linked-groups-plot-day-one-capitol-hill-protests-more-top-headlines",
-      "published": "Tue, 22 Dec 2026 07:24:06 -0500",
+      "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+      "summary": "Democrat David Dillie was kicked out of his Georgia House race after a judge ruled he voted in Nevada's June primary, voiding the District 161 results.",
+      "link": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
+      "published": "Tue, 22 Dec 2026 21:54:42 -0500",
       "source": "Fox News"
     },
     {
-      "title": "Poll of the Day: Do You Want America’s Relationship With Israel to Change?",
-      "summary": "Vote in today's poll: As Donald Trump meets Gadi Eisenkot, is it time for America's relationship with Israel to change?",
-      "link": "https://www.newsweek.com/poll-america-relationship-israel-change-eisenkot-trump-12850795",
-      "published": "Tue, 22 Dec 2026 07:20:54 -0500",
-      "source": "Newsweek"
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 02:35:21 GMT",
+      "source": "BBC News"
     },
     {
-      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-      "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-      "published": "Tue, 22 Dec 2026 07:16:06 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "My Christmas in a war zone, and the lesson we can all bring home",
-      "summary": "An Army chaplain recalls an Iraqi Christian who walked into his Christmas Eve chapel service near Baghdad, seeking the safest place to worship.",
-      "link": "https://www.foxnews.com/opinion/christmas-war-zone-lesson-bring-home",
-      "published": "Tue, 22 Dec 2026 06:50:59 -0500",
+      "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
+      "summary": "Gaurav Srivastava, a discredited ex-FBI informant, acted as an unofficial backchannel between the United States and Iran, the White House confirmed.",
+      "link": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
+      "published": "Tue, 22 Dec 2026 21:10:15 -0500",
       "source": "Fox News"
     },
     {
-      "title": "Some Hurricane Helene victims getting buyouts, more than two years later",
-      "summary": "Hundreds of Hurricane Helene victims who applied for federal buyouts have begun receiving approvals following a drawn-out wait for assistance. Others remain in limbo.",
-      "link": "https://www.washingtonpost.com/health/2026/12/21/two-years-after-hurricane-helene-some-nc-homeowners-secure-buyouts/",
-      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+      "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+      "published": "Tue, 22 Dec 2026 20:36:07 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+      "summary": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion.  Trump suggested there were “no immediate plans” to resume strikes on Iran and...",
+      "link": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+      "published": "Wed, 23 Dec 2026 01:22:47 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+      "summary": "<ul><li><p>League’s 31st franchise awarded to ownership group led by Walmart heir</p></li><li><p>Seattle in line for basketball return after SuperSonics relocated in 2008</p></li></ul><p>Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie.</p><p>The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+      "published": "Wed, 23 Dec 2026 01:09:34 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
+      "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago\">Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&utm_campaign=BN22326&utm_content=signup&utm_term=standfirst&utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Another incoming committee chair, <strong>Jamie Raskin</strong>, has written to <strong>Donald Trump</strong> requesting information from the White House on whether the <strong>G20 summit</strong>, which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, <a href=\"https://punchbowl.news/2026-12-21-raskin-to-trump-wh-re-doral-g20-hosting/\">Punchbowl News reports</a>.</p><p>“This month, you decided to host the Group of 20 (G20) summit at your resort, the Trump National Doral Miami (Doral), <strong>in order to pocket payments from federal agencies, foreign governments, and perhaps even state and local authorities</strong>,” Raskin, who will chair the House judiciary panel, wrote to the president. “Each of these payments represents a clear and blatant violation of either the Foreign or Domestic Emoluments Clause of the U.S. Constitution.</p><p><strong>Taxpayers will be footing these outrageous bills to benefit your pocketbook. This boondoggle will also cost taxpayers $14 million in local security expenses</strong>.</p><p>You hosted 34 foreign delegations at your golf resort—including foreign heads of states with up to 100 staff members each—all paying for lodging, purchasing food, beverages, and other services. <strong>You have made no effort to obtain the constitutionally required congressional consent for these payments from foreign governments to yourself.</strong></p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "published": "Wed, 23 Dec 2026 00:59:26 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "summary": "<p>US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live updates</a></p></li></ul><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has welcomed the Israeli prime minister, <a href=\"https://www.theguardian.com/world/gadi-eisenkot\">Gadi Eisenkot</a>, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank.</p><p>In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published": "Wed, 23 Dec 2026 00:57:38 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+      "summary": "Israel's new prime minister, Gadi Eisenkot, is likely to offer his cooperation on Iran and Gaza, both points of frustration for the American president when Benjamin Netanyahu was in power.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+      "published": "Wed, 23 Dec 2026 00:45:53 +0000",
       "source": "Washington Post"
     },
     {
-      "title": "Inside the Democrats’ AI-powered election protection operation",
-      "summary": "Researchers with attorney Marc Elias’s firm used the tech to analyze 100,000 documents ahead of the midterms.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation/",
-      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "title": "Somali refugees told to leave the U.S. by Feb. 15 or face deportation",
+      "summary": "DHS Secretary Markwayne Mullin encouraged refugees without permanent legal residency to “self deport” back to their home country with assistance from his agency, including a $3,000 stipend and free flight.",
+      "link": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/",
+      "published": "Wed, 23 Dec 2026 00:31:31 +0000",
       "source": "Washington Post"
     },
     {
-      "title": "2028's presidential swing states could be larger after Democrats won big this year",
-      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0500",
+      "title": "NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal",
+      "summary": "The NBA Board of Governors unanimously awarded a new expansion team in Las Vegas to the Laurie family, even as gambling scandals rock the league.",
+      "link": "https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal",
+      "published": "Tue, 22 Dec 2026 19:22:07 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "U.S. deportees sent to war-torn African country they're not from",
+      "summary": "The Trump administration sends some deportees to countries other than the ones they came from, like the Central African Republic, one of the most dangerous in the world. Camilo Montoya-Galvez traveled to the war-torn country and spoke with deportees there.",
+      "link": "https://www.cbsnews.com/video/us-deportees-sent-war-torn-african-country-not-from/",
+      "published": "Tue, 22 Dec 2026 19:21:44 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation",
+      "summary": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details.",
+      "link": "https://www.cbsnews.com/video/details-trumps-controversial-plan-sell-red-cross-hq-library-foundation/",
+      "published": "Tue, 22 Dec 2026 19:17:45 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "Wed, 23 Dec 2026 00:16:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+      "summary": "Laura Kelly pardoned Jose \"Joe\" Ceballos, a Coldwater, Kansas mayor who pleaded guilty to illegal voting, as his federal immigration case continues.",
+      "link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
+      "published": "Tue, 22 Dec 2026 18:58:54 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 22:45:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "published": "Tue, 22 Dec 2026 22:38:03 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 21:44:53 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "published": "Tue, 22 Dec 2026 21:22:48 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+      "summary": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+      "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "White House picks energy adviser as communications director",
+      "summary": "Jarrod Agen, the next White House communications director, previously worked for former vice president Mike Pence.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/22/jarrod-agen-named-white-house-communications-director/",
+      "published": "Tue, 22 Dec 2026 19:50:23 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Young panther who lost leg in vehicle strike is now recovering at zoo",
+      "summary": "Vehicle collisions are a leading cause of death for the Florida panther.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/22/young-panther-who-lost-leg-vehicle-strike-is-now-recovering-zoo/",
+      "published": "Tue, 22 Dec 2026 19:15:00 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "published": "Tue, 22 Dec 2026 10:48:40 -0500",
       "source": "NPR"
     },
     {
-      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
-      "summary": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0500",
+      "title": "YouTuber Ruby Franke, convicted of abusing her children, denied parole",
+      "summary": "The mother who ran a parenting-advice channel will spend at least five more years in prison.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/",
+      "published": "Tue, 22 Dec 2026 14:53:21 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "published": "Tue, 22 Dec 2026 08:30:00 -0500",
       "source": "NPR"
     },
     {
-      "title": "Morning news brief",
-      "summary": "Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare.",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
-      "published": "Tue, 22 Dec 2026 04:46:26 -0500",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "published": "Tue, 22 Dec 2026 08:19:50 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "published": "Tue, 22 Dec 2026 08:10:33 -0500",
       "source": "NPR"
     },
     {
@@ -263,81 +357,9 @@
       "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
       "published": "Tue, 22 Dec 2026 05:53:00 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation",
-      "summary": "The foundation signed a contract to buy the property, a full city block near the White House, for $25 million.",
-      "link": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
-      "published": "Tue, 22 Dec 2026 04:14:57 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "published": "Tue, 22 Dec 2026 04:04:18 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 03:30:59 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
-      "summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
-      "link": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
-      "published": "Mon, 21 Dec 2026 21:10:28 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-      "summary": "Payton Gendron, who killed 10 people and wounded three others in a Buffalo, New York, mass shooting, has been found guilty of federal hate crimes and firearms violations.",
-      "link": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-      "published": "Mon, 21 Dec 2026 20:18:42 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
-      "summary": "Timothée Chalamet did not mince words during his \"Saturday Night Live\" sign-off, pleading for guardrails on artificial intelligence development. This came hours before OpenAI announced it was shutting down an experimental model. Kelly O'Grady has more.",
-      "link": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/",
-      "published": "Mon, 21 Dec 2026 19:43:15 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "published": "Mon, 21 Dec 2026 22:08:11 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
-      "summary": "A soldier was convicted of wire fraud last week after using classified military information to make $400,000 on the U.S. capture of Venezuelan President Nicolás Maduro in January.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
-      "published": "Mon, 21 Dec 2026 20:33:19 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
-      "summary": "Lawyers for David Hearn allege in a claim that investigators knew their client was innocent but falsely arrested him in the face of political pressure.",
-      "link": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/",
-      "published": "Mon, 21 Dec 2026 19:53:34 +0000",
-      "source": "Washington Post"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-08 06:00",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 70,
-      "incidents": 5,
-      "sp500": 7222.54,
-      "usd_czk": 22.445
-    },
     {
       "date": "2026-12-08 17:30",
       "threat_level": "HIGH",
@@ -598,6 +620,15 @@
       "incidents": 9,
       "sp500": 7349.16,
       "usd_czk": 22.874
+    },
+    {
+      "date": "2026-12-23 06:00",
+      "threat_level": "MEDIUM",
+      "value": 2,
+      "sentiment_score": 45,
+      "incidents": 6,
+      "sp500": 7318.07,
+      "usd_czk": 22.858
     }
   ],
   "locations": [
@@ -609,11 +640,11 @@
       "name_en": "Washington, D.C."
     },
     {
-      "key": "New York",
-      "lat": 40.7128,
-      "lon": -74.006,
-      "name_cs": "New York",
-      "name_en": "New York"
+      "key": "Florida",
+      "lat": 27.6648,
+      "lon": -81.5158,
+      "name_cs": "Florida",
+      "name_en": "Florida"
     },
     {
       "key": "California",
@@ -623,46 +654,46 @@
       "name_en": "California"
     },
     {
-      "key": "Border",
-      "lat": 31.7619,
-      "lon": -106.485,
-      "name_cs": "Hranice s Mexikem (El Paso)",
-      "name_en": "US-Mexico Border (El Paso)"
+      "key": "Wall Street",
+      "lat": 40.7069,
+      "lon": -74.0113,
+      "name_cs": "Wall Street",
+      "name_en": "Wall Street"
     },
     {
-      "key": "Capitol",
-      "lat": 38.8899,
-      "lon": -77.0091,
-      "name_cs": "Kapitol",
-      "name_en": "US Capitol"
+      "key": "Georgia",
+      "lat": 32.1656,
+      "lon": -82.9001,
+      "name_cs": "Georgie (USA)",
+      "name_en": "Georgia (US)"
     },
     {
-      "key": "Arizona",
-      "lat": 34.0489,
-      "lon": -111.0937,
-      "name_cs": "Arizona",
-      "name_en": "Arizona"
+      "key": "Nevada",
+      "lat": 38.8026,
+      "lon": -116.4194,
+      "name_cs": "Nevada",
+      "name_en": "Nevada"
     },
     {
-      "key": "Virginia",
-      "lat": 37.4316,
-      "lon": -78.6569,
-      "name_cs": "Virginie",
-      "name_en": "Virginia"
+      "key": "North Carolina",
+      "lat": 35.7596,
+      "lon": -79.0193,
+      "name_cs": "Severní Karolína",
+      "name_en": "North Carolina"
     },
     {
-      "key": "Colorado",
-      "lat": 39.5501,
-      "lon": -105.7821,
-      "name_cs": "Colorado",
-      "name_en": "Colorado"
+      "key": "Louisiana",
+      "lat": 31.2448,
+      "lon": -92.145,
+      "name_cs": "Louisiana",
+      "name_en": "Louisiana"
     },
     {
-      "key": "Tennessee",
-      "lat": 35.5175,
-      "lon": -86.5804,
-      "name_cs": "Tennessee",
-      "name_en": "Tennessee"
+      "key": "Maine",
+      "lat": 45.2538,
+      "lon": -69.4455,
+      "name_cs": "Maine",
+      "name_en": "Maine"
     },
     {
       "key": "Seattle",
@@ -672,25 +703,19 @@
       "name_en": "Seattle"
     },
     {
-      "key": "Utah",
-      "lat": 39.321,
-      "lon": -111.0937,
-      "name_cs": "Utah",
-      "name_en": "Utah"
+      "key": "Las Vegas",
+      "lat": 36.17,
+      "lon": -115.14,
+      "name_cs": "Las Vegas",
+      "name_en": "Las Vegas",
+      "auto": true
     },
     {
-      "key": "Mexico",
-      "lat": 23.6345,
-      "lon": -102.5528,
-      "name_cs": "Mexiko",
-      "name_en": "Mexico"
-    },
-    {
-      "key": "Venezuela",
-      "lat": 7,
-      "lon": -66,
-      "name_cs": "Venezuela",
-      "name_en": "Venezuela",
+      "key": "Cuba",
+      "lat": 21.5,
+      "lon": -79,
+      "name_cs": "Kuba",
+      "name_en": "Cuba",
       "auto": true
     },
     {
@@ -718,32 +743,32 @@
       "auto": true
     },
     {
-      "key": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "name_cs": "Brusel",
-      "name_en": "Brussels",
+      "key": "Australia",
+      "lat": -25.3,
+      "lon": 133.8,
+      "name_cs": "Austrálie",
+      "name_en": "Australia",
       "auto": true
     }
   ],
   "location_counts": {
-    "Florida": 98,
+    "Florida": 99,
     "Texas": 129,
-    "Washington": 169,
+    "Washington": 170,
     "New York": 129,
-    "California": 112,
+    "California": 113,
     "Capitol": 48,
     "Border": 53,
     "Los Angeles": 6,
-    "Wall Street": 123,
+    "Wall Street": 124,
     "Illinois": 17,
     "Colorado": 32,
     "Canada": 56,
     "Brazílie": 1,
     "Ukrajina": 1,
     "Rusko": 1,
-    "Írán": 2,
-    "Čína": 4,
+    "Írán": 7,
+    "Čína": 5,
     "Tchaj-wan": 1,
     "Japonsko": 1,
     "Pákistán": 1,
@@ -757,8 +782,8 @@
     "Indie": 1,
     "Berlín": 1,
     "Michigan": 15,
-    "Georgia": 36,
-    "Maine": 30,
+    "Georgia": 37,
+    "Maine": 31,
     "Mexico": 37,
     "Singapur": 1,
     "Chicago": 32,
@@ -766,29 +791,29 @@
     "Arizona": 43,
     "Minnesota": 39,
     "Virginia": 28,
-    "Izrael": 2,
+    "Izrael": 6,
     "Austrálie": 1,
     "Alaska": 62,
     "Jižní Korea": 1,
     "Severní Korea": 1,
     "New Jersey": 13,
     "Afghánistán": 1,
-    "Louisiana": 33,
+    "Louisiana": 34,
     "Egypt": 1,
     "Pennsylvania": 28,
-    "North Carolina": 24,
+    "North Carolina": 25,
     "Brusel": 1,
     "Wisconsin": 26,
-    "Kuba": 2,
+    "Kuba": 1,
     "Somálsko": 1,
     "Tennessee": 13,
-    "Nevada": 10,
-    "Las Vegas": 1,
+    "Nevada": 11,
+    "Las Vegas": 3,
     "Řím": 1,
     "Oregon": 22,
     "Oklahoma": 17,
     "Jihoafrická republika": 2,
-    "Seattle": 11,
+    "Seattle": 12,
     "Utah": 16,
     "Turecko": 1,
     "Massachusetts": 17,
@@ -816,17 +841,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 169
+    "count": 170
   },
   "archive": [
-    {
-      "date": "2026-12-16 06:01",
-      "threat_level": "HIGH",
-      "security_status_cs": "Chyba při automatické analýze AI.",
-      "security_status_en": "Error during automated AI analysis.",
-      "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-      "forecast_en": "Failed to generate forecast."
-    },
     {
       "date": "2026-12-16 16:35",
       "threat_level": "HIGH",
@@ -930,29 +947,37 @@
       "security_status_en": "Error during automated AI analysis.",
       "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
       "forecast_en": "Failed to generate forecast."
+    },
+    {
+      "date": "2026-12-23 06:00",
+      "threat_level": "MEDIUM",
+      "security_status_cs": "Americká politická scéna čelí novému napětí kvůli zpřísňujícím se imigračním opatřením a kontroverzním krokům administrativy ohledně majetku. Mezitím technologické trhy reagují na schválení přísnějších exportních omezení na pokročilé čipy do Číny.",
+      "security_status_en": "The U.S. political landscape faces renewed tension over tightening immigration measures and controversial administration property moves. Meanwhile, technology markets are reacting to the approval of stricter export controls on advanced chips to China.",
+      "forecast_cs": "V nejbližších dnech lze očekávat zostřenou rétoriku kolem exportních kontrol technologií a přípravy na nástup nové kongresové většiny.",
+      "forecast_en": "In the coming days, heightened rhetoric surrounding technology export controls and preparations for the new congressional majority are expected."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× HIGH, 3× MEDIUM.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 4× HIGH, 3× MEDIUM.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× MEDIUM, 3× HIGH.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 4× MEDIUM, 3× HIGH.",
   "market_data": {
     "sp500": {
-      "value": 7349.16,
-      "date": "2026-12-21",
+      "value": 7318.07,
+      "date": "2026-12-22",
       "cached": false
     },
     "dow": {
-      "value": 49799.83,
-      "date": "2026-12-21",
+      "value": 49781.23,
+      "date": "2026-12-22",
       "cached": false
     },
     "yield10y": {
       "value": 5.01,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.874,
-    "date": "2026-12-21"
+    "value": 22.858,
+    "date": "2026-12-22"
   }
 }
