@@ -1,73 +1,283 @@
 {
-  "last_updated": "2026-12-23T12:57:23Z",
+  "last_updated": "2026-12-24T05:59:48Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 78,
-    "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras zůstává vysoce napjatá po sérii útoků na ropné tankery a tankery na LNG v blízkosti Hormuzského průlivu. Húsijové nadále ohrožují regionální stabilitu, zatímco USA a Izrael koordinují strategické kroky včetně posilování protivzdušné obrany Saúdské Arábie.",
-    "security_status_en": "The security situation in the Middle East and maritime chokepoints remains highly tense following a series of attacks on oil and LNG tankers near the Strait of Hormuz. The Houthis continue to threaten regional stability, while the US and Israel coordinate strategic moves including bolstering Saudi Arabia's air defense.",
+    "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras zůstává vysoce napjatá kvůli pokračujícím útokům Houthiů na energetickou infrastrukturu a plavidla v Perském zálivu. Přes diplomatická jednání na vysoké úrovni mezi USA a Izraelem přetrvávají hrozby pro globální dodávky ropy a LNG.",
+    "security_status_en": "The security situation in the Middle East and maritime chokepoints remains highly tense due to ongoing Houthi attacks on energy infrastructure and vessels in the Persian Gulf. Despite high-level diplomatic talks between the US and Israel, threats to global oil and LNG supplies persist.",
     "recommendations": [
       {
         "sector_cs": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
         "sector_en": "Maritime Shipping (e.g. Maersk, Hapag-Lloyd, ZIM)",
         "action": "BUY",
-        "reason_cs": "Přetrvávající útoky v oblasti Hormuzského průlivu a Rudého moře udržují sazby za námořní přepravu a tankery na vysokých úrovních.",
-        "reason_en": "Persistent attacks around the Strait of Hormuz and the Red Sea keep maritime freight and tanker rates elevated."
+        "reason_cs": "Přetrvávající útoky na tankery a odklony plavidel udržují sazby za přepravu na vysokých úrovních.",
+        "reason_en": "Persistent attacks on tankers and vessel detours keep freight and charter rates at elevated levels."
       },
       {
         "sector_cs": "Obranný průmysl (např. RTX, Lockheed Martin, BAE Systems)",
         "sector_en": "Defense Industry (e.g. RTX, Lockheed Martin, BAE Systems)",
         "action": "BUY",
-        "reason_cs": "Eskalace napětí v regionu a poptávka po systémech varování před balistickými rakety a bezpilotními prostředky zajišťují silný tok zakázek.",
-        "reason_en": "Regional escalation and demand for ballistic missile early warning and drone defense systems ensure strong order flows."
+        "reason_cs": "Zvýšená vojenská aktivita a nutnost PVO systémů proti dronům a raketám zajišťují stabilní poptávku po vojenském vybavení.",
+        "reason_en": "Heightened military activity and the need for anti-drone and missile defense systems ensure steady demand for defense equipment."
       },
       {
         "sector_cs": "Ropa a Plyn (např. Shell, BP, Chevron)",
         "sector_en": "Oil & Gas (e.g. Shell, BP, Chevron)",
-        "action": "BUY",
-        "reason_cs": "Útoky na tankery u Hormuzského průlivu okamžitě vyhnaly ceny evropského plynu vzhůru a udržují rizikovou přirážku na cenách ropy.",
-        "reason_en": "Tanker attacks near Hormuz immediately pushed European gas prices higher and sustain a risk premium on oil prices."
+        "action": "HOLD",
+        "reason_cs": "Trh sice reagoval poklesem po prohlášení o odkladu úderů na Iran, ale narušení exportu LNG z Perského zálivu brání výraznějšímu poklesu cen.",
+        "reason_en": "While the market dipped following comments on delaying strikes on Iran, disrupted LNG exports from the Gulf prevent a sharper price drop."
       },
       {
         "sector_cs": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
         "sector_en": "European Consumer & Automotive (e.g. Volvo, BMW)",
         "action": "HOLD",
-        "reason_cs": "Sektor čelí rostoucím nákladům na energie a přetrvávající nestabilitě dodavatelských řetězců kvůli situaci v námořní dopravě.",
-        "reason_en": "The sector faces rising energy costs and ongoing supply chain instability due to maritime transport disruptions."
+        "reason_cs": "Dlouhé dodací lhůty a rizikové námořní trasy nadále zatěžují marže a dodavatelské řetězce.",
+        "reason_en": "Extended transit times and risky maritime routes continue to pressure operating margins and supply chains."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly jsou primárně ovlivněny lokální regulací a makroekonomickým prostředím EU, geopolitické otřesy mají na ně jen nepřímý vliv.",
-        "reason_en": "Domestic equities are primarily driven by local regulations and the EU macroeconomic environment, with geopolitical shocks having only indirect effects."
+        "reason_cs": "Domácí tituly se drží stabilně, ovlivněny spíše širšími makroekonomickými faktory než přímým dopadem blízkovýchodního konfliktu.",
+        "reason_en": "Domestic equities remain stable, driven more by broader macroeconomic factors than direct exposure to the Middle Eastern conflict."
       },
       {
         "sector_cs": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "sector_en": "European blue-chips (e.g. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "action": "HOLD",
-        "reason_cs": "Energetické a obranné tituly těží z krize, ale širší evropský trh je zatížen inflačními tlaky z rostoucích cen plynu.",
-        "reason_en": "Energy and defense stocks benefit from the crisis, but the broader European market is weighed down by inflationary pressures from rising gas prices."
+        "reason_cs": "Smíšený sentiment na trzích v důsledku energetické nestability a geopolitických rizik nabádá k opatrnosti.",
+        "reason_en": "Mixed market sentiment driven by energy instability and geopolitical risks warrants a cautious approach."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat vysokou volatilitu cen energetických komodit a další tlak na růst sazeb tankerové dopravy kvůli přetrvávajícím incidentům v oblasti Perského zálivu.",
-    "forecast_en": "High volatility in energy commodity prices and continued upward pressure on tanker shipping rates are expected over the coming days due to ongoing incidents in the Persian Gulf.",
-    "forecast_review_cs": "Předchozí předpověď se potvrdila, neboť ceny ropy a námořní sazby nadále reagují na geopolitické napětí a diplomatické manévry.",
-    "forecast_review_en": "The previous forecast was confirmed, as oil prices and shipping rates continue to react to geopolitical tensions and diplomatic maneuvers."
+    "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu na trhu s energiemi a zvýšenou ostražitost v námořní dopravě kvůli neustávajícím hrozbám v oblasti Hormuzského průlivu.",
+    "forecast_en": "Continued volatility in energy markets and heightened vigilance in maritime shipping are expected over the coming days due to persistent threats in the Strait of Hormuz.",
+    "forecast_review_cs": "Předchozí předpověď o vysoké volatilitě cen energetických komodit a tlaku na růst sazeb tankerové dopravy byla plně potvrzena novými útoky na tankery a výkyvy cen LNG.",
+    "forecast_review_en": "The previous forecast regarding high volatility in energy commodity prices and upward pressure on tanker shipping rates was fully confirmed by new tanker attacks and LNG price swings."
   },
   "articles": [
     {
-      "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
-      "summary": "<p>State broadcaster RTVE announces country is pulling out of event for second consecutive year as a protest</p><p>Spain will not take part in next year’s Eurovision song contest in protest at Israel’s participation in the event, the state broadcaster RTVE has said.</p><p>Spain boycotted the 2026 ⁠edition ​after its leftist coalition government, now in a caretaker capacity after losing last month’s election, strongly criticised Israel’s military action in ⁠Gaza and Iran.</p> <a href=\"https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
-      "published": "Wed, 23 Dec 2026 12:28:34 GMT",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "summary": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "published": "Thu, 24 Dec 2026 04:36:40 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+      "summary": "<img align=\"right\" alt=\"Security forces and people gather outside a hospital following an attack on a vehicle, in Nasiriyah, Dhi Qar governorate, Iraq, December 21, 2026, in this screengrab obtained from a video. (photo credit: VIDEO OBTAINED BY REUTERS/VIA REUTERS)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1694,w_3022/752089\" title=\"Security forces and people gather outside a hospital following an attack on a vehicle, in Nasiriyah, Dhi Qar governorate, Iraq, December 21, 2026, in this screengrab obtained from a video. (photo credit: VIDEO OBTAINED BY REUTERS/VIA REUTERS)\" /><br />Iraq's prime minister called the drone attack on a vehicle in Dhi Qar a 'flagrant violation' of international law.<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-919199",
+      "published": "Thu, 24 Dec 2026 04:24:57 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Iran war live: Saudi Arabic downs Houthi missile, drones as fighting rages",
+      "summary": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "published": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker\" rel=\"bookmark\">\n<span class=\"field field-title\">Palestinian Foreign Ministry condemns attack on Qatari LNG tanker</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Palestine's Ministry of Foreign Affairs and Expatriates on Wednesday condemned the targeting of the LNG tanker Al Shamal, jointly owned by Qatar Gas Transport Company, while sailing in the Arabian Gulf.</p>\n\n<p>The ministry in a statement called the attack \"flagrant violation of international law and the United Nations Charter\" which threatens maritime security, freedom of international trade and the stability of global energy supplies.</p>\n\n<p>It expressed \"full solidarity\" with Qatar and its support for the country in confronting attacks targeting its security, resources and interests, stressing its rejection and condemnation of all hostile acts targeting fellow Arab states and undermining regional security and stability.</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
+      "published": "Wed, 23 Dec 2026 23:45:19 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea. This price level dampened demand for liquefied gas in the largest importing region and eventually prices moderated,…",
+      "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "published": "Wed, 23 Dec 2026 17:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz\" rel=\"bookmark\">\n<span class=\"field field-title\">Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>A spokesperson for Yemen’s Taiz governorate said Houthi attacks on Wednesday wounded 14 civilians, including six children and two women.</p>\n\n<p>In a statement on X, Osama al-Sharabi accused the group of continuing to target civilians across the governorate.</p>\n\n<p>Meanwhile, Houthi military spokesman Yahya Saree has said Saudi Arabian warplanes conducted 156 air and missile attacks across Yemen during the last 24 hours, causing dozens of casualties.</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz",
+      "published": "Wed, 23 Dec 2026 22:49:54 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Clean Tanker Freight Remains Elevated On Fragile Foundations",
+      "summary": "The refined products tanker market is closing 2026 with a firmer undertone, but the apparent strength is uneven and does not necessarily signal a synchronized recovery. The Platts Clean Tanker Global Index stood above $155,000/day in mid-December — nearly five times its year-ago level in the low-$30,000s/day — yet the headline number conceals a sharp ...",
+      "link": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/",
+      "published": "Wed, 23 Dec 2026 22:00:59 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Tanker S&P Activity Soars in 2026 as Transaction Values More Than Double",
+      "summary": "Tanker secondhand transactions surged in 2026, driven by strong demand for larger vessels and vintage tonnage, while Greek owners emerged as net sellers amid sharply higher asset valuations. In its latest weekly report, shipbroker Xclusiv said that “as 2026 draws to a close, the tanker Sale & Purchase market has demonstrated remarkable momentum, with investment ...",
+      "link": "https://www.hellenicshippingnews.com/tanker-sp-activity-soars-in-2026-as-transaction-values-more-than-double/",
+      "published": "Wed, 23 Dec 2026 22:00:59 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "ENGINE: Global Bunker Fuel Availability Outlook",
+      "summary": "East of Suez VLSFO and HSFO supply remains constrained in Singapore as buyers have booked most terminal loading slots and barge capacity ahead of the Christmas holidays, a source said. VLSFO needs lead times of 13-18 days and HSFO 12-15 days. LSMGO lead times have lengthened to around 10 days. All major grades remain in ...",
+      "link": "https://www.hellenicshippingnews.com/engine-global-bunker-fuel-availability-outlook-7/",
+      "published": "Wed, 23 Dec 2026 22:00:57 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Can biofuels now save shipowners money?",
+      "summary": "As maritime regulations tighten and the price gap between conventional marine fuels and biofuels narrows, the commercial case for alternative fuels is changing. What was once largely a compliance consideration is increasingly becoming a question of cost efficiency. For shipowners and operators, the transition towards lower-carbon fuels has traditionally involved balancing environmental commitments, regulatory obligations ...",
+      "link": "https://www.hellenicshippingnews.com/can-biofuels-now-save-shipowners-money/",
+      "published": "Wed, 23 Dec 2026 22:00:57 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "UK, Israeli PMs speak for the first time",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time\" rel=\"bookmark\">\n<span class=\"field field-title\">UK, Israeli PMs speak for the first time</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>New Israeli Prime Minister Gadi Eisenkot held his first phone conversation with his British counterpart Andy Burnham on Wednesday, according to Eisenkot's office.</p>\n\n<p>In a statement on X, the office said that the Israeli premier \"emphasised the importance of the strategic relationship between Israel and the UK\", noting his intention \"to deepen and strengthen that relationship\".</p>\n\n<p>The leaders also discussed \"the Iranian threat\", the Board of Peace's activities in Gaza, and the importance of security for Israel's citizens\".</p>\n\n<p>\"During the conversation, [Eisenkot] made clear that the Government views incidents of nationalist crime in Judea and Samaria [the occupied West Bank] with grave concern, that these do not represent the citizens of Israel, and that the Government will act decisively to eradicate them,\" the statement added.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">Prime Minister Gadi Eisenkot spoke this evening for the first time with the Prime Minister of the United Kingdom, Andy Burnham. In the conversation, Prime Minister Eisenkot emphasized the importance of the strategic relationship between Israel and the U.K., and noted that he intends to deepen and strengthen that relationship. ​The Prime Minister briefed his British counterpart on his visit to the United States and his meetings with U.S. President Donald Trump. ​The two leaders discussed a range of regional issues, including the Iranian threat, the activities of the Board of Peace in the Gaza Strip, Judea and Samaria, and the situation on the Northern Front. The Prime Minister stressed that his and the Government's primary commitment is to the security of Israel's citizens, and that this requires dismantling Hamas's governing and military capabilities and preventing a non-conventional threat from Iran. The Prime Minister emphasized that this is a shared interest of the entire Western world. ​During the conversation, the Prime Minister made clear that the Government views incidents of nationalist crime in Judea and Samaria with grave concern, that these do not represent the citizens of Israel, and that the Government will act decisively to eradicate them. ​At the conclusion of the conversation, the two leaders agreed to maintain regular and continuous dialogue in order to advance relations between Israel and the United Kingdom and strengthen cooperation between the two countries.</p>\n— Prime Minister of Israel (@IsraeliPM) <a href=\"https://x.com/IsraeliPM/status/2135826812240560247?ref_src=twsrc%5Etfw\">December 23, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time",
+      "published": "Wed, 23 Dec 2026 21:57:46 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees\" rel=\"bookmark\">\n<span class=\"field field-title\">US federal judge blocks Trump attempt to deport thousands of Somali refugees</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/mee-staff\" lang=\"lang\" title=\"View user profile.\">MEE staff</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-23T19:48:58+00:00\" title=\"23 December 2026 19:48 GMT\">Wed, 12/23/2026 - 19:48</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">The temporary stay brings immediate relief from the threat of ambushes and arrests by immigration agents</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"788\" type=\"image/webp\" width=\"1400\" />\n                  <img alt=\"Protesters call for an end to Immigration and Customs Enforcement (ICE) operations at airports during a march at Los Angeles International Airport, California, on 18 December 2026 (Apu Gomes/AFP)\" height=\"788\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261219__E2YW9UJ__v1__HighRes__UsPoliticsImmigration-2.jpg.jpg?itok=kymvoMvb\" width=\"1400\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Protesters call for an end to Immigration and Customs Enforcement (ICE) operations at airports during a march at Los Angeles International Airport, California, on 18 December 2026 (Apu Gomes/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>A US federal judge on Wednesday <a href=\"https://democracyforward.org/wp-content/uploads/2026/12/14-admin-stay-oder.pdf\">blocked</a> the Trump administration's attempt to target for potential deportation more than 4,400 Somali refugees who were legally admitted into the US.</p>\n\n<p>The move provides immediate relief for families who have had to grapple with the threat of public ambushes and arrests by Immigration and Customs Enforcement (ICE) agents, including the use of violent tactics.</p>\n\n<p>On Tuesday, Homeland Security Secretary Markwayne Mullin had warned that Somali refugees had until 15 February 2027 to accept $3,000 from the US government to leave, or else be detained and deported.</p>\n\n<p>Judge Myong J Joun of the US District Court for the District of Massachusetts said the administrative stay was to \"permit the Court adequate time for briefing and deliberation, preserve the status quo, and prevent irreparable harm to Plaintiffs and impacted parties\".</p>\n\n<p>It will be in effect until 8 January 2027.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>The decision came just one day after several advocacy groups, including African Communities Together, the International Institute of New England and Church World Service, represented by Democracy Forward and the International Refugee Assistance Project (Irap), filed a lawsuit challenging the directive.</p>\n\n<p>The directive was announced by the State Department on 18 December.</p>\n\n<p>\"The administration cannot declare an entire group of people a threat to our country simply because of where they were born,\" the groups said in a joint statement on Wednesday. \"Nor can it obstruct refugees' ability to obtain permanent residency and then use the very circumstances it created to justify their deportation. This directive is unlawful, xenophobic, and against American values.\"</p>\n\n<h3>'Stopped in court'</h3>\n\n<p>In a bid to boost deportation numbers under the presidency of Donald Trump - as he had pledged during his election campaign - officials announced that Somali nationals who have refugee status and have not yet received permanent legal residency could be removed from the US.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/2026-12-16T003145Z_1423568771_RC2F8PAZXMXN_RTRMADP_3_G20-SUMMIT-2.jpg.webp?itok=DGEY_vjf\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">US to remove thousands of Somalis who have 'not integrated into American society'</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society\">Read More »</a>\n</div>\n\n<p>\"Secretary [of State] Marco Rubio using authorities granted in the Immigration and Nationality Act, determined that Somali nationals who were admitted to the United States as refugees but failed to acquire lawful permanent resident status present serious adverse foreign policy consequences for the United States,\" Assistant Secretary of State for Global Public Affairs Dylan Johnson said in a statement.</p>\n\n<p>\"This determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society.\"</p>\n\n<p>Refugees admitted into the US are typically required to file for their green card <a href=\"https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-refugees\" target=\"_blank\">after one year</a> in the country.</p>\n\n<p>But many refugees face obstacles, including educational and language barriers, as well as financial strain in obtaining legal assistance.</p>\n\n<p>A separate White House statement on Saturday said President Donald Trump \"is cracking down on Somalis who exploit taxpayer-funded programs, rip off hardworking Americans, and funnel taxpayer dollars into fraudulent schemes\".</p>\n\n<p>The Council on American-Islamic Relations - Minnesota (Cair-Minnesota) welcomed the ruling but said the move by the Trump administration was driven by vindictiveness.</p>\n\n<p>\"In January, federal agents killed our neighbors Renee Good and Alex Pretti. And in November 2026, voters across this country rejected the politics that took their lives. This administration lost, and instead of listening, it doubled down,\" Cair-Minnesota's executive director Jaylani Hussein said in an emailed statement.</p>\n\n<p>\"It could not win over the American people, so now it is coming for Somali refugees: mothers, fathers, elders and children who survived war and did everything this country asked of them. That is not strength. That is the revenge of a failed agenda.\"</p>\n\n<p>\"They lost at the ballot box. Today they were stopped in court,\" Hussein added.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>The US State Department has assessed Somalia as \"Level 4 - Do not travel\", meaning Americans are advised not to go there \"<a href=\"https://travel.state.gov/en/international-travel/travel-advisories/somalia.html\" target=\"_blank\">for any reason</a>\".</p>\n\n<p>The White House admits as much, but does not then explain why it is safe enough to send Somali refugees there.</p>\n\n<p>\"Somalia remains a terrorist safe haven, with terrorist organizations operating throughout the country and using it to recruit, plan, and facilitate operations,\" Saturday's statement said. \"These threats, combined with serious gaps in Somalia's ability to verify identities and issue reliable official documents, like passports, create significant challenges for U.S. security screening and vetting.\"</p>\n\n<p>Somalia is on Trump's <a href=\"https://www.middleeasteye.net/news/what-know-about-new-trump-travel-ban-now-in-effect\" target=\"_blank\">travel ban</a>, as it was during his first administration. Former President Joe Biden revoked the earlier ban on his first day in office in January 2021, and Trump restricted the entry of Somali nationals again in 2025.</p>\n\n<p>Trump also ended Temporary Protected Status (TPS) in 2026 for Somalis in the US who largely fled persecution and crippling poverty.</p></div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/us-politics\" hreflang=\"en\">US Politics</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees",
+      "published": "Wed, 23 Dec 2026 21:34:53 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "published": "Wed, 23 Dec 2026 21:34:45 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "summary": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a year of a tight global LNG market, with European and Asian prices doubling from last year. While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely…",
+      "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "published": "Wed, 23 Dec 2026 15:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Sanctions now cover a fifth of global crude tanker capacity",
+      "summary": "<p>A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment, published on Tuesday, put the proportion of global shipping tonnage subject to individual sanctions listings at …</p>\n</p>",
+      "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+      "published": "Wed, 23 Dec 2026 20:54:21 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Cuba-bound shipping faces mounting US enforcement risks",
+      "summary": "<p>Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US enforcement activity beyond conventional oil tanker operations to include containerised fuel shipments. Ambrey director of …</p>\n</p>",
+      "link": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+      "published": "Wed, 23 Dec 2026 20:40:17 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+      "summary": "<p>Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product and chemical tanker specialist, is expected to close towards the end of …</p>\n</p>",
+      "link": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime/",
+      "published": "Wed, 23 Dec 2026 20:37:31 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
+      "summary": "<p>India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 dwt apiece from an undisclosed Far Eastern shipyard. The ships are due in 2030, …</p>\n</p>",
+      "link": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/",
+      "published": "Wed, 23 Dec 2026 20:31:18 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Eisenkot, UK's Burnham discuss bilateral relations, issues incl. Gaza, West Bank, Iran, Lebanon",
+      "summary": "<img align=\"right\" alt=\"Israel\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3061,w_4592/751910\" /><br />Eisenkot also updated Burnham on Tuesday's talks with US President Donald Trump at Mar-a-Lago.<br />",
+      "link": "https://www.jpost.com/international/article-919184",
+      "published": "Wed, 23 Dec 2026 19:14:12 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic fuel subsidies. According to Reuters calculations released Wednesday, Russia will collect an estimated 7.94 trillion rubles ($96 billion) in oil and gas revenue this year, down 6% from 2025 and nearly 1 trillion rubles short of what Moscow originally budgeted. This is despite…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+      "published": "Wed, 23 Dec 2026 13:00:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "U.S. Oil Rig Count Continues to Creep Up",
+      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69 from this same time last year.  The number of active oil rigs rose to 477 during the latest reporting period, according to the data. This is 68 above this same time last year. The number of gas rigs rose by 1 to 127, which is exactly what it was this time last year. Miscellaneous rigs stayed the same at 10. Primary Vision’s…",
+      "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+      "published": "Wed, 23 Dec 2026 12:53:10 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+      "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+      "link": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+      "published": "Wed, 23 Dec 2026 18:36:43 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+      "summary": "<p>Campaigners push for curbs on outside income as senior Tories shown to be among big earners</p><p>More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms.</p><p>More than two years after Labour was elected on a manifesto promising to ban MPs from taking paid advisory and consultancy roles, dozens of them are working for multiple different companies alongside their parliamentary duties.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+      "published": "Wed, 23 Dec 2026 18:00:38 GMT",
       "source": "The Guardian"
     },
     {
-      "title": "Trump and Eisenkot shook hands for 36 seconds, but what did Israel walk away with? - analysis",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751917\" title=\"US President Donald Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" /><br />Trump left open how long he would give Hamas to disarm. On Iran, Eisenkot’s warning about chemical weapons broadened the case for another strike.<br />",
-      "link": "https://www.jpost.com/israel-news/article-919138",
-      "published": "Wed, 23 Dec 2026 12:21:51 GMT",
+      "title": "Five Stories That Shook the Maritime World in 2026",
+      "summary": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+      "link": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+      "published": "Wed, 23 Dec 2026 17:02:34 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+      "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+      "link": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+      "published": "Wed, 23 Dec 2026 16:45:43 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+      "summary": "<p>Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security  </p><p>A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government.</p><p>The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a long-running court case that has riveted Greeks and turned up the heat on Mitsotakis’s conservative government as it heads toward a general election next year.</p> <a href=\"https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+      "published": "Wed, 23 Dec 2026 16:32:16 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "summary": "<p>Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end</p><p>The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027.</p><p>The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "published": "Wed, 23 Dec 2026 14:22:17 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump-Eisenkot meeting: Six key takeaways from their 35-second handshake - analysis",
+      "summary": "<img align=\"right\" alt=\"US President Donald Trump (R) speaks during a bilateral meeting with Prime Minister Gadi Eisenkot at his Mar-a-Lago resort on December 22, 2026 in Palm Beach, Florida. (photo credit: JOE RAEDLE/GETTY IMAGES)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3471,w_5207/752027\" title=\"US President Donald Trump (R) speaks during a bilateral meeting with Prime Minister Gadi Eisenkot at his Mar-a-Lago resort on December 22, 2026 in Palm Beach, Florida. (photo credit: JOE RAEDLE/GETTY IMAGES)\" /><br />While Iran, Gaza, and Lebanon were discussed, the leaders did not mention the West Bank issues during their meeting, nor was a resolution reached regarding dialogue with Syria.<br />",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919149",
+      "published": "Wed, 23 Dec 2026 14:01:42 GMT",
       "source": "Jerusalem Post"
+    },
+    {
+      "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
+      "summary": "<img align=\"right\" alt=\"Defense Minister Avigdor Liberman speaks to The Jerusalem Post, December 23, 2026. (photo credit: MARC ISRAEL SELLEM)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3032,w_4548/752022\" title=\"Defense Minister Avigdor Liberman speaks to The Jerusalem Post, December 23, 2026. (photo credit: MARC ISRAEL SELLEM)\" /><br />Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.<br />",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
+      "published": "Wed, 23 Dec 2026 14:00:15 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
+      "summary": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 13:54:28 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+      "summary": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 13:44:37 GMT",
+      "source": "BBC News"
     },
     {
       "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
@@ -77,158 +287,11 @@
       "source": "Naval News"
     },
     {
-      "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
-      "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros per megawatt-hour (MWh) again.  At $76.15 (71.295 euros) per MWh, the European price hit the highest level so far this week, following renewed concerns about the security of LNG shipments through the Strait of Hormuz, where gas flows…",
-      "link": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
-      "published": "Wed, 23 Dec 2026 06:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Congress takes aim at California emissions rules",
-      "summary": "Congressional moves to overturn California’s stringent vessel emissions regulations could offer relief to shipowners and tanker operators facing costly compliance requirements. However, international law firm Watson Farley & Williams (WFW) has warned that the measures remain in force for now, with operators urged to maintain compliance plans ahead of important regulatory deadlines in 2027. The ...",
-      "link": "https://www.hellenicshippingnews.com/congress-takes-aim-at-california-emissions-rules/",
-      "published": "Wed, 23 Dec 2026 11:00:55 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Safe Shipping operations in ice-affected waters",
-      "summary": "Shipping operations in ice-affected waters present navigational and operational challenges. Ice can restrict manoeuvrability, affect propulsion and machinery performance and disrupt ballasting and cargo operations, affecting both the safe navigation and the efficient loading and carriage of cargo. The Club has experienced incidents where freezing conditions prevented ballast water from being discharged at the loading ...",
-      "link": "https://www.hellenicshippingnews.com/safe-shipping-operations-in-ice-affected-waters/",
-      "published": "Wed, 23 Dec 2026 11:00:49 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Recap 2026: Gasoil rally and full EU ETS narrowed B100’s gap with LSMGO in Rotterdam",
-      "summary": "A gasoil rally that began with Middle East tensions in March and a fully phased-in EU ETS narrowed Rotterdam B100’s energy-adjusted cost premium over LSMGO in 2026, even before FuelEU Maritime surplus was counted. Counting FuelEU Maritime and EU ETS costs, B100 has been cheaper than LSMGO in Rotterdam in every month since FuelEU took ...",
-      "link": "https://www.hellenicshippingnews.com/recap-2026-gasoil-rally-and-full-eu-ets-narrowed-b100s-gap-with-lsmgo-in-rotterdam-2/",
-      "published": "Wed, 23 Dec 2026 11:00:45 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:59:03 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-      "summary": "<p>Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’</p><ul><li><p><a href=\"https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update\">UK politics live – latest updates</a></p></li></ul><p>Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians.</p><p>The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning nationals from countries that he said had the highest crime crimes, including Albania, Somalia, Iraq, Iran and Afghanistan.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-      "published": "Wed, 23 Dec 2026 10:47:26 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Iraq orders team to Iran, implying blame for tanker attacks",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks\" rel=\"bookmark\">\n<span class=\"field field-title\">Iraq orders team to Iran, implying blame for tanker attacks</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iraq's prime minister has ordered officials to travel to Tehran to determine the \"causes and motivations\" behind a spate of attacks on oil tankers, implicitly accusing Iran.</p>\n\n<p>Shipping experts have told AFP that Iran was likely behind the unclaimed drone attacks on at least seven tankers in Gulf waters off Iraq in recent days.</p>\n\n<p><em>Reporting by AFP</em></p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
-      "published": "Wed, 23 Dec 2026 10:32:15 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 10:07:28 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 10:06:54 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Saudi prepared to host talks between Eisenkot, PA’s Abbas to advance two-state solution - report",
-      "summary": "<img align=\"right\" alt=\"(R) Palestinian Authority President Mahmoud Abbas. (L) Prime Minister Gadi Eisenkot. (photo credit: Mohammed Torokman/Reuters, YONATAN SINDEL/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751992\" title=\"(R) Palestinian Authority President Mahmoud Abbas. (L) Prime Minister Gadi Eisenkot. (photo credit: Mohammed Torokman/Reuters, YONATAN SINDEL/FLASH90)\" /><br />According to the official, Riyadh believed that Eisenkot’s new government created an opportunity for negotiations that were not possible under former prime minister Benjamin Netanyahu’s coalition.<br />",
-      "link": "https://www.jpost.com/israel-news/article-919107",
-      "published": "Wed, 23 Dec 2026 10:01:31 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
-      "summary": "An oil tanker caught fire early on Wednesday after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, the Iranian Navy said in the third such incident it has reported over the past 24 hours. The tanker caught fire after hitting a naval mine in the restricted waters east of the Strait of Hormuz, the Iranian Navy said early on Wednesday local time, as carried by the Islamic Republic News Agency (IRNA). “Insecurity in the Strait of Hormuz, along with tensions and instability in the region, is the consequence…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
-      "published": "Wed, 23 Dec 2026 04:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "summary": "<p>China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday. Zhiyuan emerged ahead of …</p>\n</p>",
-      "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
-      "published": "Wed, 23 Dec 2026 09:00:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "US slashes offshore decom guarantees by $6.2bn",
-      "summary": "<p>The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plugging wells and removing platforms, pipelines and other offshore infrastructure. The changes, first …</p>\n</p>",
-      "link": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
-      "published": "Wed, 23 Dec 2026 08:57:14 +0000",
-      "source": "Splash247"
-    },
-    {
       "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
       "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
       "link": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
       "published": "Wed, 23 Dec 2026 08:55:01 +0000",
       "source": "gCaptain"
-    },
-    {
-      "title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
-      "summary": "The war between the United States and Israel with Iran has created a “new energy world” and will continue to affect the global energy system in 2027 in an even more obvious way, the head of the International Energy Agency, Fatih Birol, told the Financial Times. In fact, Birol said, the impact of the war on energy globally will last for another 25 years amid what he described as the unprecedented influence of geopolitics over the energy sector. “Energy security concerns have fired the starting pistol on a new energy world; we will…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
-      "published": "Wed, 23 Dec 2026 02:40:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
-      "summary": "<p>Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit will be moored in around 60 m of …</p>\n</p>",
-      "link": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
-      "published": "Wed, 23 Dec 2026 08:39:43 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Subsea 7 keeps Solstad CSV busy through 2028",
-      "summary": "<p>Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, extending the vessel’s firm charter until the end of 2028. Subsea7 retains two further one-year options, potentially keeping the vessel …</p>\n</p>",
-      "link": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028/",
-      "published": "Wed, 23 Dec 2026 08:30:00 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 07:55:25 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Five troubling questions raised by Netanyahu's last-minute plans to strike Iran - analysis",
-      "summary": "<img align=\"right\" alt=\"Opposition Leader Benjamin Netanyahu attends a plenum session at the Knesset, the Israeli parliament in Jerusalem, December 21, 2026.  (photo credit: CHAIM GOLDBERG/FLASH90)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_2391,w_3586/751843\" title=\"Opposition Leader Benjamin Netanyahu attends a plenum session at the Knesset, the Israeli parliament in Jerusalem, December 21, 2026.  (photo credit: CHAIM GOLDBERG/FLASH90)\" /><br />Netanyahu appears to maintain that he consulted cabinet members before issuing the directive, but that is not how the process should work.<br />",
-      "link": "https://www.jpost.com/israel-news/defense-news/article-919088",
-      "published": "Wed, 23 Dec 2026 07:40:29 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
-      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-      "summary": "Woodside Energy has started shipping liquefied gas from the Scarborough LNG project in Western Australia, with the first cargo headed for Japan, Bloomberg reported today, citing a regulatory filing. The facility is worth $12.5 billion and will have an annual capacity of 8 million tons of liquefied natural gas. It is a crucial part of Woodside’s plans to boost its total LNG export capacity by over 30% by 2032 and an important new source of liquefied gas for the Asian market, which has been hit hard by the war-driven LNG export disruption in…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
-      "published": "Wed, 23 Dec 2026 01:35:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-      "summary": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 07:23:19 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Abrupt end to US military aid in 2027 would create ‘serious problem’ for IDF, Eisenkot tells 'Post'",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump and Israeli Prime Minister Gadi Eisenkot shake hands during a meeting at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3694,w_4960/751935\" title=\"US President Donald Trump and Israeli Prime Minister Gadi Eisenkot shake hands during a meeting at Mar-a-Lago in Palm Beach, Florida, US December 22, 2026. (photo credit: REUTERS/Nathan Howard)\" /><br />The prime minister said he would seek clarification from Netanyahu on his agreement with Trump, while revealing a joint US-Israel decision to prevent Iran from developing chemical weapons.<br />",
-      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
-      "published": "Wed, 23 Dec 2026 05:25:58 GMT",
-      "source": "Jerusalem Post"
     },
     {
       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
@@ -238,73 +301,10 @@
       "source": "The Guardian"
     },
     {
-      "title": "Israel's Eisenkot meets Trump for first talks",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks\" rel=\"bookmark\">\n<span class=\"field field-title\">Israel's Eisenkot meets Trump for first talks</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Israel's Prime Minister Gadi Eisenkot met US President Donald Trump for the first time Tuesday, with Iran high on the agenda for the talks between the two leaders.</p>\n\n<p>\"Looks like a nice man to me. I hear he's plenty tough, too,\" Trump told reporters as he shook hands with Eisenkot at his Mar-a-Lago estate in Florida.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks",
-      "published": "Tue, 22 Dec 2026 22:40:57 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
-      "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
-      "link": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
-      "published": "Tue, 22 Dec 2026 22:19:27 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "UN reports ‘clear progress’ on Hormuz mechanism after Tehran talks",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks\" rel=\"bookmark\">\n<span class=\"field field-title\">UN reports ‘clear progress’ on Hormuz mechanism after Tehran talks</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The head of the UN Office for Project Services (Unops), Jorge Moreira da Silva said there is a “clear progress” in discussions on a UN-proposed mechanism for the Strait of Hormuz after a meeting with Iranian Foreign Minister Abbas Araghchi in Tehran.</p>\n\n<p>In a post on X, Moreira da Silva said the meeting was “very productive, adding that he will continue engaging “with all relevant Parties in the coming days” through the UN Task Force, which includes UNOPS, the UN trade body UNCTAD, the International Maritime Organization and the International Chamber of Commerce.</p>\n\n<p>“Once a political agreement is reached, the UN is ready to quickly operationalize it,” he said.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">Very productive meeting in Tehran with Iran’s Minister of Foreign Affairs HE Abbas Araghchi @araghchi. There is clear progress on the discussions on the @UN proposed Mechanism for the Strait of Hormuz. I will continue engaging - in the context of the UN Task Force (@UNOPS, @UNCTAD, @IMOHQ, @iccwbo) - with all relevant Parties in the coming days. Once a political agreement is reached, the UN is ready to quickly operationalize it.</p>\n— Jorge Moreira da Silva (@UNOPS_Chief) <a href=\"https://x.com/UNOPS_Chief/status/2135422956490678751?ref_src=twsrc%5Etfw\">December 22, 2026</a></blockquote>\n\n\n\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
-      "published": "Tue, 22 Dec 2026 22:12:46 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-      "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
-      "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
-      "published": "Tue, 22 Dec 2026 20:19:08 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-      "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
-      "link": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
-      "published": "Tue, 22 Dec 2026 20:09:49 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi\" rel=\"bookmark\">\n<span class=\"field field-title\">Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The <a href=\"https://www.middleeasteye.net/countries/us\" target=\"_blank\">US</a> State Department has notified Congress that it plans to sell <a href=\"https://www.middleeasteye.net/countries/saudi-arabia\" target=\"_blank\">Saudi Arabia</a> a ballistic missile warning and satellite communications system, as the kingdom struggles to repel missile and drone strikes from <a href=\"https://www.middleeasteye.net/countries/yemen\" target=\"_blank\">Yemen's</a> Houthis.</p>\n\n<p>The sale price is estimated at $12bn and includes ballistic missile warning satellites, ground control stations and ground-to-space encryption units along with spare parts. The US will also provide training and training support services to the kingdom for the purchase.</p>\n\n<p>\"This proposed sale will contribute to the foreign policy goals and national security objectives of the United States by improving the security of a Major Non-NATO Ally,\" the State Department said in a statement on Monday.</p>\n\n<h3>Read more: <a href=\"https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks\">Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks</a></h3>\n\n  <figure class=\"media-block\">\n  <div class=\"group-inner\">\n    <div alt=\"The Taawanyah Tower in Riyadh shows damage on 3 December 2026, after Saudi authorities reported intercepting a Houthi missile (AFP)\" class=\"embedded-entity\">  <img alt=\"The Taawanyah Tower in Riyadh shows damage on 3 December 2026, after Saudi authorities reported intercepting a Houthi missile (AFP)\" height=\"675\" src=\"https://www.middleeasteye.net/sites/default/files/images-story/Saudi-Arabia-Riyadh-AFP-2026.jpg\" width=\"1200\" />\n\n</div>\n\n    <figcaption>The Taawanyah Tower in Riyadh shows damage on 3 December 2026, after Saudi authorities reported intercepting a Houthi missile (AFP)</figcaption>\n  </div>\n</figure>\n\n\n<p><span><img height=\"15\" src=\"data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==\" title=\"Click and drag to move\" width=\"15\" /></span></p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
-      "published": "Tue, 22 Dec 2026 20:04:36 +0000",
-      "source": "Middle East Eye"
-    },
-    {
       "title": "Houthis and Yemen government trade blame after strike kills 17",
       "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
       "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 17:11:51 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-      "summary": "<p>An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’</p><p>Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway.</p><p>Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-      "published": "Tue, 22 Dec 2026 13:27:25 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:47:13 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 06:00:17 GMT",
       "source": "BBC News"
     },
     {
@@ -320,32 +320,9 @@
       "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
       "published": "Mon, 21 Dec 2026 16:51:00 +0000",
       "source": "Sky News"
-    },
-    {
-      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "summary": "Among the first actions Sen. Chris Coons plans as the new chair of the U.S. Senate Foreign Relations Committee is a hard look at the U.S. war with Iran.",
-      "link": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-      "published": "Mon, 21 Dec 2026 16:50:03 +0000",
-      "source": "Defense News"
-    },
-    {
-      "title": "Kraken Opens First U.S. Manufacturing Facility for USV Production",
-      "summary": "<p>Kraken opened its first U.S. factory in Florida and plans to invest up to $50M to produce K3 SCOUT uncrewed surface vessels (USVs) starting in 2027. Kraken Technology Group press release Kraken Technology Group (Kraken), a leading autonomous maritime defence technology company, today announced the opening of its first U.S. manufacturing facility in Flagler Beach, ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/\">Kraken Opens First U.S. Manufacturing Facility for USV Production</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-      "link": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
-      "published": "Mon, 21 Dec 2026 13:45:22 +0000",
-      "source": "Naval News"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-09 05:59",
-      "threat_level": "CRITICAL",
-      "value": 4,
-      "sentiment_score": 92,
-      "incidents": 37,
-      "brent": 88.44,
-      "usd_czk": 22.575
-    },
     {
       "date": "2026-12-09 19:46",
       "threat_level": "CRITICAL",
@@ -606,6 +583,15 @@
       "incidents": 40,
       "brent": 89.0,
       "usd_czk": 22.858
+    },
+    {
+      "date": "2026-12-24 05:59",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 78,
+      "incidents": 38,
+      "brent": 87.66,
+      "usd_czk": 22.916
     }
   ],
   "locations": [
@@ -617,11 +603,25 @@
       "name_en": "Yemen"
     },
     {
+      "key": "Red Sea",
+      "lat": 20.5,
+      "lon": 38.0,
+      "name_cs": "Rudé moře",
+      "name_en": "Red Sea"
+    },
+    {
       "key": "Hormuz",
       "lat": 26.5667,
       "lon": 56.25,
       "name_cs": "Hormuzský průliv",
       "name_en": "Strait of Hormuz"
+    },
+    {
+      "key": "Suez",
+      "lat": 30.5852,
+      "lon": 32.2654,
+      "name_cs": "Suezský průplav",
+      "name_en": "Suez Canal"
     },
     {
       "key": "Saudi Arabia",
@@ -667,6 +667,14 @@
       "auto": true
     },
     {
+      "key": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24,
+      "name_cs": "Los Angeles",
+      "name_en": "Los Angeles",
+      "auto": true
+    },
+    {
       "key": "California",
       "lat": 36.8,
       "lon": -119.4,
@@ -675,11 +683,19 @@
       "auto": true
     },
     {
-      "key": "Florida",
-      "lat": 27.8,
-      "lon": -81.7,
-      "name_cs": "Florida",
-      "name_en": "Florida",
+      "key": "Minneapolis",
+      "lat": 44.98,
+      "lon": -93.27,
+      "name_cs": "Minneapolis",
+      "name_en": "Minneapolis",
+      "auto": true
+    },
+    {
+      "key": "Cuba",
+      "lat": 21.5,
+      "lon": -79,
+      "name_cs": "Kuba",
+      "name_en": "Cuba",
       "auto": true
     },
     {
@@ -691,6 +707,30 @@
       "auto": true
     },
     {
+      "key": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "name_cs": "Sýrie",
+      "name_en": "Syria",
+      "auto": true
+    },
+    {
+      "key": "Lebanon",
+      "lat": 33.9,
+      "lon": 35.9,
+      "name_cs": "Libanon",
+      "name_en": "Lebanon",
+      "auto": true
+    },
+    {
+      "key": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8,
+      "name_cs": "Egypt",
+      "name_en": "Egypt",
+      "auto": true
+    },
+    {
       "key": "Qatar",
       "lat": 25.3,
       "lon": 51.2,
@@ -699,35 +739,19 @@
       "auto": true
     },
     {
-      "key": "China",
-      "lat": 35.9,
-      "lon": 104.2,
-      "name_cs": "Čína",
-      "name_en": "China",
+      "key": "India",
+      "lat": 20.6,
+      "lon": 79,
+      "name_cs": "Indie",
+      "name_en": "India",
       "auto": true
     },
     {
-      "key": "Japan",
-      "lat": 36.2,
-      "lon": 138.3,
-      "name_cs": "Japonsko",
-      "name_en": "Japan",
-      "auto": true
-    },
-    {
-      "key": "Afghanistan",
-      "lat": 33.9,
-      "lon": 67.7,
-      "name_cs": "Afghánistán",
-      "name_en": "Afghanistan",
-      "auto": true
-    },
-    {
-      "key": "Australia",
-      "lat": -25.3,
-      "lon": 133.8,
-      "name_cs": "Austrálie",
-      "name_en": "Australia",
+      "key": "Singapore",
+      "lat": 1.35,
+      "lon": 103.8,
+      "name_cs": "Singapur",
+      "name_en": "Singapore",
       "auto": true
     },
     {
@@ -739,35 +763,11 @@
       "auto": true
     },
     {
-      "key": "Spain",
-      "lat": 40.4,
-      "lon": -3.7,
-      "name_cs": "Madrid",
-      "name_en": "Spain",
-      "auto": true
-    },
-    {
-      "key": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "name_cs": "Brusel",
-      "name_en": "Brussels",
-      "auto": true
-    },
-    {
       "key": "Somalia",
       "lat": 5.2,
       "lon": 46.2,
       "name_cs": "Somálsko",
       "name_en": "Somalia",
-      "auto": true
-    },
-    {
-      "key": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "name_cs": "Nigérie",
-      "name_en": "Nigeria",
       "auto": true
     }
   ],
@@ -781,44 +781,44 @@
     "Irák": 5,
     "Bab-el-Mandeb": 45,
     "Suezský průplav": 2,
-    "Yemen": 190,
-    "Red Sea": 106,
-    "Hormuz": 186,
+    "Yemen": 191,
+    "Red Sea": 107,
+    "Hormuz": 187,
     "Mecca": 48,
-    "Saudi Arabia": 189,
+    "Saudi Arabia": 190,
     "Oman": 95,
-    "Iraq": 76,
-    "Suez": 56,
+    "Iraq": 77,
+    "Suez": 57,
     "Mokha": 18,
     "Los Angeles": 1,
     "Kalifornie": 1,
     "Ukrajina": 1,
     "Rusko": 1,
     "Írán": 4,
-    "Katar": 1,
+    "Katar": 2,
     "Jižní Korea": 2,
     "Pákistán": 1,
     "Indonésie": 1,
     "Singapur": 1,
     "Etiopie": 1,
     "Kolumbie": 2,
-    "Washington, D.C.": 5,
+    "Washington, D.C.": 3,
     "Brazílie": 1,
     "Argentina": 1,
     "Izrael": 1,
     "Egypt": 1,
-    "Londýn": 1,
+    "Londýn": 6,
     "Paříž": 1,
     "Súdán": 1,
     "Somálsko": 1,
     "Eritrea": 24,
-    "Iran": 155,
-    "Eilat": 147,
+    "Iran": 156,
+    "Eilat": 148,
     "Maine": 1,
     "Kanada": 1,
     "Venezuela": 1,
     "Čína": 1,
-    "Indie": 2,
+    "Indie": 1,
     "Djibouti": 22,
     "Jeddah": 33,
     "Port Sudan": 23,
@@ -827,7 +827,7 @@
     "Mexiko": 1,
     "Turecko": 3,
     "Austrálie": 1,
-    "Gulf of Aden": 50,
+    "Gulf of Aden": 51,
     "Texas": 1,
     "Boston": 1,
     "Libanon": 2,
@@ -874,17 +874,9 @@
     "key": "Yemen",
     "name_cs": "Jemen",
     "name_en": "Yemen",
-    "count": 190
+    "count": 191
   },
   "archive": [
-    {
-      "date": "2026-12-17 06:00",
-      "threat_level": "CRITICAL",
-      "security_status_cs": "Bezpečnostní situace v oblasti Rudého moře a Perského zálivu nadále eskaluje. Hútíové stupňují své útoky na strategické cíle, včetně nedávného potopení ropného tankeru u Džibuti a útoků na energetickou infrastrukturu v Saúdské Arábii.",
-      "security_status_en": "The security situation in the Red Sea and the Persian Gulf continues to escalate. The Houthis are intensifying their attacks on strategic targets, including the recent sinking of an oil tanker off Djibouti and strikes on energy infrastructure in Saudi Arabia.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující útoky v oblasti Rudého moře a Perského zálivu, které udrží ceny ropy na zvýšených úrovních a vyvolají další tlak na mezinárodní lodní dopravu.",
-      "forecast_en": "Over the coming days, continued attacks in the Red Sea and Persian Gulf are expected, keeping oil prices elevated and placing further pressure on international shipping."
-    },
     {
       "date": "2026-12-17 12:10",
       "threat_level": "CRITICAL",
@@ -988,24 +980,32 @@
       "security_status_en": "The security situation in the Middle East and maritime chokepoints remains highly tense following a series of attacks on oil and LNG tankers near the Strait of Hormuz. The Houthis continue to threaten regional stability, while the US and Israel coordinate strategic moves including bolstering Saudi Arabia's air defense.",
       "forecast_cs": "V nejbližších dnech lze očekávat vysokou volatilitu cen energetických komodit a další tlak na růst sazeb tankerové dopravy kvůli přetrvávajícím incidentům v oblasti Perského zálivu.",
       "forecast_en": "High volatility in energy commodity prices and continued upward pressure on tanker shipping rates are expected over the coming days due to ongoing incidents in the Persian Gulf."
+    },
+    {
+      "date": "2026-12-24 05:59",
+      "threat_level": "HIGH",
+      "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras zůstává vysoce napjatá kvůli pokračujícím útokům Houthiů na energetickou infrastrukturu a plavidla v Perském zálivu. Přes diplomatická jednání na vysoké úrovni mezi USA a Izraelem přetrvávají hrozby pro globální dodávky ropy a LNG.",
+      "security_status_en": "The security situation in the Middle East and maritime chokepoints remains highly tense due to ongoing Houthi attacks on energy infrastructure and vessels in the Persian Gulf. Despite high-level diplomatic talks between the US and Israel, threats to global oil and LNG supplies persist.",
+      "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu na trhu s energiemi a zvýšenou ostražitost v námořní dopravě kvůli neustávajícím hrozbám v oblasti Hormuzského průlivu.",
+      "forecast_en": "Continued volatility in energy markets and heightened vigilance in maritime shipping are expected over the coming days due to persistent threats in the Strait of Hormuz."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× HIGH, 3× CRITICAL.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 4× HIGH, 3× CRITICAL.",
   "oil_prices": {
     "brent": {
-      "value": 89.0,
-      "date": "2026-12-23",
+      "value": 87.66,
+      "date": "2026-12-24",
       "cached": false
     },
     "wti": {
-      "value": 82.03,
-      "date": "2026-12-23",
+      "value": 80.73,
+      "date": "2026-12-24",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.858,
-    "date": "2026-12-22"
+    "value": 22.916,
+    "date": "2026-12-23"
   }
 }

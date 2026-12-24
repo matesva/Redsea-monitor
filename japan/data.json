@@ -1,107 +1,86 @@
 {
-  "last_updated": "2026-12-23T12:59:41Z",
+  "last_updated": "2026-12-24T06:01:04Z",
   "assessment": {
-    "threat_level": "MEDIUM",
-    "sentiment_score": 45,
-    "security_status_cs": "Japonská centrální banka (BoJ) potřetí v tomto roce zvýšila úrokové sazby, což v kombinaci s globálními otřesy v technologickém sektoru vyvolalo posílení jenu a opatrnost investorů. Politická scéna mezitím zaznamenává stabilitu díky očekávanému schválení klíčových legislativních cílů premiérky Takaiči, včetně daňových změn. Domácí ekonomika však čelí i novým výzvám, jako jsou rostoucí protesty proti výstavbě datových center v rezidenčních oblastech.",
-    "security_status_en": "The Bank of Japan (BoJ) raised interest rates for the third time this year, which, combined with global shocks in the tech sector, drove the yen higher and prompted investor caution. Meanwhile, the political scene remains stable with Prime Minister Takaichi expected to secure major legislative goals, including tax cuts. However, the domestic economy faces emerging challenges, such as growing pushback against data center construction in residential neighborhoods.",
+    "threat_level": "STABLE",
+    "sentiment_score": 35,
+    "security_status_cs": "Japonská korporátní důvěra dosahuje nejvyšších hodnot od bubliny 80. let, zatímco domácnosti čelí inflaci poháněné slabým jenem. Vláda mezitím omezuje práva akcionářů kvůli obavám z aktivistických investorů a bezpečný přístav v podobě jenu posílil v reakci na globální technologické výkyvy.",
+    "security_status_en": "Japanese corporate confidence has reached its highest level since the 1980s bubble era, even as households struggle with inflation driven by a weak yen. Meanwhile, the government is moving to curb shareholder rights amid concerns over activist investors, and the yen has strengthened as a safe haven following global tech sector jitters.",
     "recommendations": [
       {
         "sector_cs": "Široký japonský akciový trh (Nikkei 225 ETF)",
         "sector_en": "Broad Japanese Equities (Nikkei 225 ETFs)",
         "action": "HOLD",
-        "reason_cs": "Trh čelí tlaku ze strany sílícího jenu a globální nervozity v technologickém sektoru po zprávách o AI konkurenci.",
-        "reason_en": "The market faces headwinds from a strengthening yen and global tech sector jitters following AI competitive pressures."
+        "reason_cs": "Rekordní korporátní důvěra je vyvážena obavami z vládních zásahů do akcionářských práv a globální volatilitou.",
+        "reason_en": "Record corporate confidence is balanced by concerns over government intervention in shareholder rights and global volatility."
       },
       {
         "sector_cs": "Automobilový průmysl (Toyota, Honda)",
         "sector_en": "Automotive Industry (Toyota, Honda)",
         "action": "HOLD",
-        "reason_cs": "Rostoucí úrokové sazby a silnější měna vytvářejí tlak na exportní marže, což vyžaduje opatrnost.",
-        "reason_en": "Rising interest rates and a stronger currency pressure export margins, warranting a cautious stance."
+        "reason_cs": "Kolísání kurzu jenu a tlaky na exportně orientované sektory vyžadují opatrnost.",
+        "reason_en": "Fluctuations in the yen and pressures on export-oriented sectors warrant caution."
       },
       {
         "sector_cs": "Technologie (Sony, SoftBank)",
         "sector_en": "Technology (Sony, SoftBank)",
-        "action": "HOLD",
-        "reason_cs": "SoftBank agresivně investuje do AI a robotiky, ale globální tržní šoky v technologickém sektoru zvyšují volatilitu.",
-        "reason_en": "SoftBank is aggressively betting on AI and robotics, but global tech market shocks are increasing short-term volatility."
+        "action": "SELL",
+        "reason_cs": "Globální tlaky a obavy v technologickém sektoru po zprávách o AI modelech negativně doléhají na sentiment.",
+        "reason_en": "Global pressures and tech sector jitters following AI model news are negatively impacting sentiment."
       },
       {
         "sector_cs": "Průmyslová robotika (Fanuc, Mitsubishi Electric)",
         "sector_en": "Industrial Robotics (Fanuc, Mitsubishi Electric)",
         "action": "BUY",
-        "reason_cs": "Dlouhodobé strukturální propojení umělé inteligence a fyzické robotiky slibuje masivní růst poptávky.",
-        "reason_en": "The long-term structural convergence of artificial intelligence and physical robotics points to massive demand growth."
+        "reason_cs": "Silná domácí korporátní nálada a poptávka po efektivitě podporují dlouhodobý výhled robotiky.",
+        "reason_en": "Strong domestic corporate sentiment and demand for efficiency support the long-term outlook for robotics."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Japonsku má na české tituly pouze zanedbatelný nepřímý vliv skrze globální náladu na trzích.",
-        "reason_en": "Japanese developments have only a negligible indirect impact on Czech equities via broader global market sentiment."
+        "reason_cs": "Dění v Japonsku má na české banky a energetiku pouze zanedbatelný nepřímý vliv skrze globální makroekonomický vývoj.",
+        "reason_en": "Japanese developments have only negligible indirect impact on Czech banks and energy utilities through global macro trends."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu na technologických trzích a bedlivé sledování měnové politiky BoJ ze strany investorů. Silnější jen bude nadále testovat exportně orientované japonské společnosti.",
-    "forecast_en": "In the coming days, continued volatility in tech markets and close investor monitoring of BoJ monetary policy can be expected. A stronger yen will continue to test export-oriented Japanese corporations.",
-    "forecast_review_cs": "Předchozí předpověď o tlaku na silný jen a opatrnosti vůči technologickým titulům se plně potvrdila díky novým měnovým krokům BoJ a globálním šokům v sektoru AI.",
-    "forecast_review_en": "The previous forecast regarding upward pressure on the yen and investor caution toward tech stocks was fully confirmed by BoJ's rate hikes and global AI sector shocks."
+    "forecast_cs": "V nejbližších dnech lze očekávat pokračující citlivost japonských trhů na globální technologické trendy a vývoj měnové politiky. Omezení akcionářských práv může rovněž přitáhnout pozornost zahraničních institucionálních investorů.",
+    "forecast_en": "In the coming days, continued sensitivity of Japanese markets to global tech trends and monetary policy developments can be expected. Restrictions on shareholder rights may also attract scrutiny from foreign institutional investors.",
+    "forecast_review_cs": "Předchozí předpověď o volatilitě na technologických trzích a sledování BoJ se potvrdila, zejména vlivem globálních událostí v technologickém sektoru.",
+    "forecast_review_en": "The previous forecast regarding tech market volatility and BoJ monitoring was confirmed, particularly driven by global events in the tech sector."
   },
   "articles": [
     {
-      "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-      "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
-      "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-      "published": "Wed, 23 Dec 2026 10:58:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Japan’s Antarctic research vessel berths off Showa Station",
-      "summary": "With the ice relatively thin, the vessel did not need to ram the ice even once during its outbound voyage.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/showa-station-antarctic-research-vessel/",
-      "published": "Wed, 23 Dec 2026 19:29:00 +0900",
+      "title": "The Bank of Japan is now among the ranks of the normies",
+      "summary": "Corporate confidence is at its highest level since the 1980s bubble era, even as households struggle with higher inflation driven by a weak yen.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/",
+      "published": "Thu, 24 Dec 2026 13:17:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "Japanese Red Cross marks 100 years of lifesaving training",
-      "summary": "The society began to offer lifesaving training to the general public in December 1926.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/",
-      "published": "Wed, 23 Dec 2026 19:20:00 +0900",
+      "title": "Takaichi critical of delay in defense ministry report of GSDF officer’s death",
+      "summary": "The prime minister said that she was briefed on the incident through her secretary on the morning of Dec. 8, when it was first reported by media.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/takaichi-raps-late-gsdf-death-report/",
+      "published": "Thu, 24 Dec 2026 12:50:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "Takaichi expected to accomplish major legislative goals with parliament session’s end",
-      "summary": "The anticipated passage of a bill to cut Lower House seats and the passage of the consumption tax cut bill mark key victories for the prime minister.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/parliament-wrap-up/",
-      "published": "Wed, 23 Dec 2026 16:57:00 +0900",
+      "title": "Japan moves to curb shareholder rights amid activist concerns",
+      "summary": "The revisions would eliminate a provision allowing investors with at least 300 voting rights to submit shareholder proposals.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/",
+      "published": "Thu, 24 Dec 2026 12:21:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "Osaka apartment complex latest flashpoint in backlash against data centers",
-      "summary": "A sprawling danchi has become the focal point of a wider conflict between data center operators and residents living near the facilities.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/society/data-center-osaka-danchi/",
-      "published": "Wed, 23 Dec 2026 16:21:00 +0900",
+      "title": "Challenging road lies ahead for Japan’s new ambassador to Russia",
+      "summary": "Hideki Uyama, the new Japanese ambassador to Russia, has inherited a laundry list of diplomatic grievances.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/new-japan-ambassador-russia/",
+      "published": "Thu, 24 Dec 2026 11:11:00 +0900",
       "source": "Japan Times"
     },
     {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 01:18:57 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
-      "summary": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 02:57:03 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 08:12:12 GMT",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:00:52 GMT",
       "source": "BBC News"
     },
     {
@@ -113,15 +92,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-09 06:00",
-      "threat_level": "STABLE",
-      "value": 1,
-      "sentiment_score": 25,
-      "incidents": 5,
-      "nikkei": 59305.65,
-      "usd_czk": 22.575
-    },
     {
       "date": "2026-12-09 19:48",
       "threat_level": "STABLE",
@@ -382,6 +352,15 @@
       "incidents": 9,
       "nikkei": 60196.63,
       "usd_czk": 22.858
+    },
+    {
+      "date": "2026-12-24 06:01",
+      "threat_level": "STABLE",
+      "value": 1,
+      "sentiment_score": 35,
+      "incidents": 6,
+      "nikkei": 60666.87,
+      "usd_czk": 22.916
     }
   ],
   "locations": [
@@ -393,18 +372,11 @@
       "name_en": "Tokyo"
     },
     {
-      "key": "Osaka",
-      "lat": 34.6937,
-      "lon": 135.5023,
-      "name_cs": "Ósaka",
-      "name_en": "Osaka"
-    },
-    {
-      "key": "Washington",
-      "lat": 38.9,
-      "lon": -77.04,
-      "name_cs": "Washington, D.C.",
-      "name_en": "Washington",
+      "key": "Russia",
+      "lat": 55.75,
+      "lon": 37.62,
+      "name_cs": "Rusko",
+      "name_en": "Russia",
       "auto": true
     },
     {
@@ -414,18 +386,10 @@
       "name_cs": "Čína",
       "name_en": "China",
       "auto": true
-    },
-    {
-      "key": "India",
-      "lat": 20.6,
-      "lon": 79,
-      "name_cs": "Indie",
-      "name_en": "India",
-      "auto": true
     }
   ],
   "location_counts": {
-    "Tokyo": 178,
+    "Tokyo": 179,
     "Okinawa": 42,
     "Nagoya": 16,
     "Hokkaido": 22,
@@ -469,17 +433,9 @@
     "key": "Tokyo",
     "name_cs": "Tokio",
     "name_en": "Tokyo",
-    "count": 178
+    "count": 179
   },
   "archive": [
-    {
-      "date": "2026-12-17 06:02",
-      "threat_level": "MEDIUM",
-      "security_status_cs": "Vláda premiérky Sanae Takaičiové schválila revizi klíčových bezpečnostních dokumentů a urychluje plány na komerční těžbu vzácných zemin do roku 2031, což posiluje strategickou soběstačnost země. Japonský jen mezitím posílil jako bezpečné útočiště v reakci na globální výkyvy na technologických trzích způsobené novinkami kolem umělé inteligence.",
-      "security_status_en": "Prime Minister Sanae Takaichi's administration has approved revisions to key security documents and accelerated plans for commercial rare-earth mining by 2031, boosting the nation's strategic self-reliance. Meanwhile, the Japanese yen strengthened as a safe-haven asset in response to global tech market volatility sparked by artificial intelligence developments.",
-      "forecast_cs": "V nejbližších dnech lze očekávat zvýšenou citlivost japonských aktiv na globální pohyby měn a technologického sektoru. Politická stabilita a nové strategické vládní iniciativy však poskytnou trhům solidní protiváhu.",
-      "forecast_en": "Over the coming days, heightened sensitivity of Japanese assets to global currency and tech sector movements is expected. However, political stability and new strategic government initiatives will provide a solid counterweight for the markets."
-    },
     {
       "date": "2026-12-17 12:10",
       "threat_level": "STABLE",
@@ -583,25 +539,33 @@
       "security_status_en": "The Bank of Japan (BoJ) raised interest rates for the third time this year, which, combined with global shocks in the tech sector, drove the yen higher and prompted investor caution. Meanwhile, the political scene remains stable with Prime Minister Takaichi expected to secure major legislative goals, including tax cuts. However, the domestic economy faces emerging challenges, such as growing pushback against data center construction in residential neighborhoods.",
       "forecast_cs": "V nejbližších dnech lze očekávat pokračující volatilitu na technologických trzích a bedlivé sledování měnové politiky BoJ ze strany investorů. Silnější jen bude nadále testovat exportně orientované japonské společnosti.",
       "forecast_en": "In the coming days, continued volatility in tech markets and close investor monitoring of BoJ monetary policy can be expected. A stronger yen will continue to test export-oriented Japanese corporations."
+    },
+    {
+      "date": "2026-12-24 06:01",
+      "threat_level": "STABLE",
+      "security_status_cs": "Japonská korporátní důvěra dosahuje nejvyšších hodnot od bubliny 80. let, zatímco domácnosti čelí inflaci poháněné slabým jenem. Vláda mezitím omezuje práva akcionářů kvůli obavám z aktivistických investorů a bezpečný přístav v podobě jenu posílil v reakci na globální technologické výkyvy.",
+      "security_status_en": "Japanese corporate confidence has reached its highest level since the 1980s bubble era, even as households struggle with inflation driven by a weak yen. Meanwhile, the government is moving to curb shareholder rights amid concerns over activist investors, and the yen has strengthened as a safe haven following global tech sector jitters.",
+      "forecast_cs": "V nejbližších dnech lze očekávat pokračující citlivost japonských trhů na globální technologické trendy a vývoj měnové politiky. Omezení akcionářských práv může rovněž přitáhnout pozornost zahraničních institucionálních investorů.",
+      "forecast_en": "In the coming days, continued sensitivity of Japanese markets to global tech trends and monetary policy developments can be expected. Restrictions on shareholder rights may also attract scrutiny from foreign institutional investors."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× MEDIUM, 2× STABLE.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 5× MEDIUM, 2× STABLE.",
   "market_data": {
     "nikkei": {
-      "value": 60196.63,
-      "date": "2026-12-23",
+      "value": 60666.87,
+      "date": "2026-12-24",
       "cached": false
     },
     "topix": null,
     "usdjpy": {
-      "value": 161.75,
-      "date": "2026-12-23",
+      "value": 161.87,
+      "date": "2026-12-24",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.858,
-    "date": "2026-12-22"
+    "value": 22.916,
+    "date": "2026-12-23"
   }
 }
