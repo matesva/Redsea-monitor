@@ -1,53 +1,221 @@
 {
-  "last_updated": "2026-12-24T13:02:05Z",
+  "last_updated": "2026-12-25T06:00:31Z",
   "assessment": {
     "threat_level": "HIGH",
-    "sentiment_score": 72,
-    "security_status_cs": "Asijský region čelí zvýšené volatilitě v důsledku šoku v technologickém sektoru způsobeného čínskou AI inovacemi (DeepSeek), která vyvolala globální výprodej na trzích s AI infrastrukturou. Současně se prohlubují obavy z japonské a čínské ekonomické stagnace, zatímco Jižní Korea udržuje vysokou vojenskou připravenost a pákistánská bezpečnostní situace zůstává nestabilní po sérii sebevražedných útoků.",
-    "security_status_en": "The Asian region faces heightened volatility driven by a technology sector shock sparked by Chinese AI innovation (DeepSeek), triggering a global sell-off in AI infrastructure markets. Simultaneously, concerns over economic stagnation in Japan and China are deepening, while South Korea maintains high military readiness and Pakistan's security situation remains volatile following a series of suicide attacks.",
+    "sentiment_score": 75,
+    "security_status_cs": "Asijský region a globální trhy čelí silné nervozitě v důsledku technologického průlomu čínského startupu DeepSeek a následného propadu akcií v sektoru umělé inteligence. Washington mezitím zpřísňuje exportní kontroly čipů a Japonsko navyšuje výdaje na obranu a hostování amerických sil na rekordní úroveň kvůli rostoucím geopolitickým rizikům.",
+    "security_status_en": "The Asian region and global markets are facing severe nervousness following a tech breakthrough by Chinese startup DeepSeek and the subsequent rout in AI-related stocks. Meanwhile, Washington is tightening AI chip export controls, and Japan is raising defense spending and host-nation support for US forces to record levels amid rising geopolitical risks.",
     "recommendations": [
       {
         "sector_cs": "Polovodiče (TSMC, Samsung, ASML)",
         "sector_en": "Semiconductors (TSMC, Samsung, ASML)",
         "action": "SELL",
-        "reason_cs": "Globální výprodej v technologickém sektoru a nové americké zákony o kontrole exportu AI vyvíjejí silný tlak na ocenění a marže výrobců čipů.",
-        "reason_en": "Global tech sector sell-offs and new U.S. AI export control legislation exert strong downward pressure on chipmaker valuations and margins."
+        "reason_cs": "Sektor čelí masivnímu tlaku kvůli americkým restrikcím, zpřísňujícím se exportním zákonům a propadu hodnoty předních hráčů vyvolanému čínskou konkurencí.",
+        "reason_en": "The sector faces massive pressure due to U.S. restrictions, tightening export bills, and a sell-off in leading players triggered by Chinese competition."
       },
       {
         "sector_cs": "Čínské akcie (ETF FXI, MCHI)",
         "sector_en": "Chinese Equities (FXI, MCHI ETFs)",
         "action": "HOLD",
-        "reason_cs": "Přestože technologický sektor ukazuje silné inovace (DeepSeek), širší ekonomika čelí slabé domácí spotřebě, rekordně nízkým výnosům dluhopisů a tlaku na exportéry.",
-        "reason_en": "Although the tech sector shows strong innovation (DeepSeek), the broader economy faces weak domestic consumption, record-low bond yields, and exporter pressures."
+        "reason_cs": "Přestože čínský technologický sektor ukazuje sílu skrze inovace, celková ekonomika se potýká s rekordně nízkými výnosy dluhopisů a rizikem japonského typu stagnace.",
+        "reason_en": "Although China's tech sector shows strength through innovation, the broader economy struggles with record-low bond yields and Japan-style stagnation risks."
       },
       {
         "sector_cs": "Japonské akcie (Nikkei 225 ETF)",
         "sector_en": "Japanese Equities (Nikkei 225 ETFs)",
         "action": "HOLD",
-        "reason_cs": "Japonský trh je zasažen poklesem prodejů automobilů v Číně a rekordně nízkou produktivitou práce, což vyvažují kapitálové přílivy do bezpečných aktiv.",
-        "reason_en": "The Japanese market is weighed down by falling car sales in China and record-low labor productivity, balanced by safe-haven capital inflows into the yen."
+        "reason_cs": "Japonský trh těží z rekordních fiskálních výdajů a silných daňových příjmů, ale posilující bezpečný jenu po globálních trzích zvyšuje tlak na exportéry.",
+        "reason_en": "The Japanese market benefits from record fiscal spending and tax windfalls, but a strengthening safe-haven yen adds pressure on exporters."
       },
       {
         "sector_cs": "Obranný průmysl (Lockheed Martin, RTX, Mitsubishi Heavy)",
         "sector_en": "Defense Industry (Lockheed Martin, RTX, Mitsubishi Heavy)",
         "action": "BUY",
-        "reason_cs": "Geopolitické napětí v regionu a přetrvávající bezpečnostní hrozby na Korejském poloostrově a v Jihočínském moři nadále podporují poptávku po obranných systémech.",
-        "reason_en": "Regional geopolitical tensions and persistent security threats on the Korean Peninsula and South China Sea continue to support defense system demand."
+        "reason_cs": "Rostoucí geopolitické napětí v Indo-Pacifiku a rekordní investice do obrany a alianční bezpečnosti (např. v Japonsku) zajišťují sektoru stabilní poptávku.",
+        "reason_en": "Rising geopolitical tensions in the Indo-Pacific and record investments in defense and alliance security (e.g., in Japan) ensure steady sector demand."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí bankovní sektor a energetika zůstávají vůči asijským technologickým šokům primárně imunní, ale globální averze k riziku omezuje prostor pro růst.",
-        "reason_en": "The domestic banking and energy sectors remain largely immune to Asian tech shocks, but global risk aversion limits upside potential."
+        "reason_cs": "Akcie na BCPP jsou vůči přímým šokům z asijských technologických trhů imunní, avšak globální makroekonomická nálada a vývoj sazeb mohou ovlivnit sentiment.",
+        "reason_en": "Prague stocks are largely insulated from direct Asian tech shocks, though broader global macroeconomic sentiment and rate trends may influence them."
       }
     ],
-    "forecast_cs": "V nejbližších dnech lze očekávat pokračující nervozitu na globálních trzích a přeceňování aktiv spojených s umělou inteligencí v návaznosti na čínský technologický průlom.",
-    "forecast_en": "Over the coming days, continued nervousness in global markets and the repricing of AI-related assets following the Chinese tech breakthrough are expected.",
-    "forecast_review_cs": "Předchozí předpověď o zvýšené volatilitě v technologickém sektoru a rotaci do bezpečných aktiv se plně potvrdila po šoku vyvolaném čínským modelem DeepSeek.",
-    "forecast_review_en": "The previous forecast regarding elevated tech sector volatility and safe-haven rotation was fully confirmed following the shock triggered by China's DeepSeek model."
+    "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu na globálních trzích a pokračující přeceňování technologických aktiv v reakci na dominenci nových čínských modelů umělé inteligence.",
+    "forecast_en": "Over the coming days, persistent volatility in global markets and the ongoing repricing of tech assets are expected in response to the rise of competitive Chinese AI models.",
+    "forecast_review_cs": "Předchozí předpověď o nervozitě na trzích a přeceňování aktiv spojených s umělou inteligencí byla dnešními zprávami o výprodejích po nástupu DeepSeek plně potvrzena.",
+    "forecast_review_en": "The previous forecast regarding market nervousness and the repricing of AI-related assets was fully confirmed by today's news of sell-offs following the DeepSeek breakthrough."
   },
   "articles": [
+    {
+      "title": "EQT-backed AI services firm Straive files for IPO in India",
+      "summary": "",
+      "link": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+      "published": "Fri, 25 Dec 2026 13:43:18 +0800",
+      "source": "CNA"
+    },
+    {
+      "title": "Families of children with cancer in Japan face gaps in support, survey finds",
+      "summary": "Transportation costs as well as living and accommodation expenses were cited as major financial burdens, as many receive treatment far from home.",
+      "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/",
+      "published": "Fri, 25 Dec 2026 14:36:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
+      "summary": "A Hong Kong rural leader has taken in four horses from a private riding school facing closure but warned that one of the animals may have to be euthanised because of a serious leg injury.\nTai Tong Riding Club, run by former Shap Pat Heung rural committee chairman Leung Fuk-yuen, recently accepted the animals from the International Riding Centre in Lam Tsuen, which is set to close at the end of the month.\nSpeaking on a radio programme on Friday, Leung said the manager at his Yuen Long stable had...",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure",
+      "published": "Fri, 25 Dec 2026 05:33:55 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+      "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company.\nThe charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+      "published": "Fri, 25 Dec 2026 05:30:06 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
+      "summary": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data.\nThe charitable foundation of bourse operator Hong Kong Exchanges and Clearing (HKEX) raised HK$188.5 million (US$24 million) in the first nine months of 2026, up 64 per cent from HK$114.8 million in the same period last year, data showed.\nThe growth was driven by a surge in new listings, which boosted...",
+      "link": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+      "published": "Fri, 25 Dec 2026 05:00:08 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "Today in Korean history",
+      "summary": "Dec. 26",
+      "link": "https://en.yna.co.kr/view/AEN20261225001300320",
+      "published": "Fri, 25 Dec 2026 14:00:00 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
+      "summary": "Japan will increase its contribution to the cost of hosting US troops by more than 50 per cent to a ‌record 1.66 trillion yen (US$10.25 billion) over five years, the government said on Friday.\nJapan’s contribution, known as “host nation support”, will cover the financial years 2027 to 2031, up from around 1.1 trillion yen over the previous five-year period. The new budget also includes ⁠funding for a new headquarters building for US Forces Japan.\n“As the regional ‌security environment becomes...",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+      "published": "Fri, 25 Dec 2026 04:54:14 +0000",
+      "source": "SCMP"
+    },
+    {
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 04:52:42 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "An owl’s guide to navigating U.S.–China coexistence",
+      "summary": "What the China debate needs are not binary hawks and doves, but owls, who see the challenges clearly and flex their talons judiciously.",
+      "link": "https://www.japantimes.co.jp/commentary/2026/12/25/world/us-china-coexistence/",
+      "published": "Fri, 25 Dec 2026 13:22:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "summary": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
+      "link": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641",
+      "published": "Fri, 25 Dec 2026 12:03:00 +0800",
+      "source": "CNA"
+    },
+    {
+      "title": "I thought I was good at wrapping Christmas gifts. Volunteering taught me it takes more than skill",
+      "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
+      "link": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0800",
+      "source": "CNA"
+    },
+    {
+      "title": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause",
+      "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy, which is spearheading the development.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+      "published": "Fri, 25 Dec 2026 12:59:00 +0900",
+      "source": "Japan Times"
+    },
+    {
+      "title": "Two men get suspended sentences in South Korea for stealing 840 Pokemon cards worth $40,000",
+      "summary": "<p>They used a handcart and a rented car to take 28 boxes that were bound for a pop-up store.</p>",
+      "link": "https://www.straitstimes.com/asia/east-asia/two-men-get-suspended-sentences-in-south-korea-for-stealing-840-pokemon-cards-worth-40000",
+      "published": "Fri, 25 Dec 2026 11:45:00 +0800",
+      "source": "Straits Times"
+    },
+    {
+      "title": "South Korea battles oil spill in rough seas after tankers collide",
+      "summary": "<p>No casualties were reported among the 35 crew aboard the two vessels.</p>",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-battles-oil-spill-in-rough-seas-after-tankers-collide",
+      "published": "Fri, 25 Dec 2026 11:25:57 +0800",
+      "source": "Straits Times"
+    },
+    {
+      "title": "China shares lab findings on MERS cases: WHO",
+      "summary": "<p>Beijing notified the WHO of the three cases – one fatal, two hospitalised – on Dec 18.</p>",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-shares-lab-findings-on-mers-cases-who",
+      "published": "Fri, 25 Dec 2026 11:25:00 +0800",
+      "source": "Straits Times"
+    },
+    {
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 03:07:41 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "summary": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 02:37:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+      "summary": "SEOUL, Dec. 25 (Yonhap) -- Two tankers collided in waters off the southwestern c...",
+      "link": "https://en.yna.co.kr/view/AEN20261225001200315",
+      "published": "Fri, 25 Dec 2026 11:27:22 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "Three dead as Syria security source reports Damascus car bomb",
+      "summary": "State television reported \"an explosion in a taxi... in the Mazzeh district of Damascus\", an area home to international embassies and United Nations offices, adding that it took place near a security checkpoint",
+      "link": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+      "published": "Fri, 25 Dec 2026 07:35:53 +0530",
+      "source": "The Hindu"
+    },
+    {
+      "title": "'Tender Gaze' brings together candid self-portraits of 72 artists",
+      "summary": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
+      "link": "https://en.yna.co.kr/view/AEN20261224008400315",
+      "published": "Fri, 25 Dec 2026 10:00:01 +0900",
+      "source": "Yonhap"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 21:15:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+      "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "published": "Fri, 25 Dec 2026 02:15:20 +0530",
+      "source": "The Hindu"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 20:30:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Beyond retaliation: China’s export curbs",
+      "summary": "Beijing now operates one of the world’s most extensive export control systems, with its controls increasingly seeking denial alongside coercion; but effective denial requires market concentration and a capability gap; China has the former through its dominance of global supply chains but lacks the knowledge advantage over rivals that U.S. enjoys",
+      "link": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
+      "published": "Thu, 24 Dec 2026 22:40:22 +0530",
+      "source": "The Hindu"
+    },
     {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
@@ -56,165 +224,25 @@
       "source": "BBC News"
     },
     {
-      "title": "ComfortDelGro's Zig to increase platform fee from Jan 1",
-      "summary": "Zig by ComfortDelGro will raise its platform fee from S$1.00-S$1.30 to S$1.30–S$1.70 per booking.",
-      "link": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096",
-      "published": "Thu, 24 Dec 2026 20:22:00 +0800",
-      "source": "CNA"
+      "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+      "summary": "The data centers – to be built by an American company – would sit right next door to China.",
+      "link": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
+      "published": "Thu, 24 Dec 2026 15:16:00 +0900",
+      "source": "The Diplomat"
     },
     {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "summary": "“Her employer does not offer any retirement plan.”",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:15:00 GMT",
-      "source": "MarketWatch"
+      "title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
+      "summary": "Even as economic insecurity and poor employment prospects fueled one of the most remarkable youth uprisings of Narendra Modi’s tenure, his BJP conquered new territories.",
+      "link": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/",
+      "published": "Thu, 24 Dec 2026 14:48:00 +0900",
+      "source": "The Diplomat"
     },
     {
-      "title": "Thailand jails three royal protest leaders",
-      "summary": "<p>All three will remain behind bars pending a bail application before the appeals court.</p>",
-      "link": "https://www.straitstimes.com/asia/se-asia/thailand-jails-three-royal-protest-leaders",
-      "published": "Thu, 24 Dec 2026 20:15:00 +0800",
-      "source": "Straits Times"
-    },
-    {
-      "title": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-      "summary": "",
-      "link": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
-      "published": "Thu, 24 Dec 2026 20:12:16 +0800",
-      "source": "CNA"
-    },
-    {
-      "title": "Toyota car sales fall for tenth month as China slump worsens",
-      "summary": "Toyota's sales in November, including those of subsidiary Daihatsu Motor, declined 7.8% from a year earlier to 890,849 units, it said Thursday.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
-      "published": "Thu, 24 Dec 2026 20:49:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "published": "Thu, 24 Dec 2026 11:43:44 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
-      "summary": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
-      "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 11:42:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "summary": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "published": "Thu, 24 Dec 2026 11:32:38 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
-      "summary": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine.\n\nThe strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies.\n\nThe temporary truce is the first of three planned ceasefires over the festive period.\n\nWith previous ceasefires marred by accusations of violations and no breakthrough in negotiations for lasting peace, questions remain over whether the Christmas truce will hold.",
-      "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
-      "published": "Thu, 24 Dec 2026 17:01:31 +0530",
-      "source": "The Hindu"
-    },
-    {
-      "title": "India weighs easing pilot, fleet rules for new airlines, sources say",
-      "summary": "<p>The measures, along with others being considered, could lower entry barriers to India’s fast-growing aviation market.</p>",
-      "link": "https://www.straitstimes.com/asia/south-asia/india-weighs-easing-pilot-fleet-rules-for-new-airlines-sources-say",
-      "published": "Thu, 24 Dec 2026 19:30:00 +0800",
-      "source": "Straits Times"
-    },
-    {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 11:30:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
-      "summary": "",
-      "link": "https://www.channelnewsasia.com/asia/air-india-mumbai-flights-pakistan-airspace-curbs-6736071",
-      "published": "Thu, 24 Dec 2026 19:26:15 +0800",
-      "source": "CNA"
-    },
-    {
-      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-      "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
-      "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
-      "published": "Thu, 24 Dec 2026 11:11:38 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Malaysian police to take ‘stern action’ against vehicles obstructing traffic near RTS Link station",
-      "summary": "<p>Police action will include issuing summonses and towing vehicles obstructing traffic around the Bukit Chagar RTS Link station.</p>",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-police-to-take-stern-action-against-vehicles-obstructing-traffic-near-rts-link-station",
-      "published": "Thu, 24 Dec 2026 18:40:00 +0800",
-      "source": "Straits Times"
-    },
-    {
-      "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-      "summary": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State",
-      "link": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-      "published": "Thu, 24 Dec 2026 15:24:09 +0530",
-      "source": "The Hindu"
-    },
-    {
-      "title": "At least 15 killed, 12 injured in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "summary": "KPK police attributed the attack to Fitna-al-Khawarij, a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan",
-      "link": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "published": "Thu, 24 Dec 2026 14:50:14 +0530",
-      "source": "The Hindu"
-    },
-    {
-      "title": "Suicide attack kills several at funeral in Pakistan",
-      "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-      "published": "Thu, 24 Dec 2026 08:46:50 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "JCS chief inspects military readiness ahead of year-end holidays",
-      "summary": "SEOUL, Dec. 24 (Yonhap) -- South Korea's top military officer visited the Marine...",
-      "link": "https://en.yna.co.kr/view/AEN20261224008200315",
-      "published": "Thu, 24 Dec 2026 17:45:30 +0900",
-      "source": "Yonhap"
-    },
-    {
-      "title": "Top women's tennis players ready to put on great show at holiday exhibition in S. Korea",
-      "summary": "SEOUL, Dec. 24 (Yonhap) -- They may only be playing in an exhibition event in So...",
-      "link": "https://en.yna.co.kr/view/AEN20261224008100315",
-      "published": "Thu, 24 Dec 2026 17:40:53 +0900",
-      "source": "Yonhap"
-    },
-    {
-      "title": "Japan’s labor productivity ranked at record low, below South Korea and Poland",
-      "summary": "The country sank to its lowest level since 1970 for hourly productivity and productivity per worker, although its manufacturing sector fared better.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/24/economy/japan-labor-productivity/",
-      "published": "Thu, 24 Dec 2026 17:36:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "Goldman Sachs to become largest shareholder of S. Korean navigation service provider Tmap Mobility",
-      "summary": "SEOUL, Dec. 24 (Yonhap) -- Goldman Sachs is set to purchase an 81.5 percent stak...",
-      "link": "https://en.yna.co.kr/view/AEN20261224007400320",
-      "published": "Thu, 24 Dec 2026 17:12:02 +0900",
-      "source": "Yonhap"
-    },
-    {
-      "title": "Japan to launch sex offense check system for people working with children",
-      "summary": "The framework, however, comes without the digital system meant to facilitate the background checks after numerous security risks were found.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/japan-dbs-launch/",
-      "published": "Thu, 24 Dec 2026 16:55:00 +0900",
-      "source": "Japan Times"
-    },
-    {
-      "title": "(LEAD) Top diplomats of S. Korea, U.S. reaffirm 'firm' commitment to alliance in 1st phone talks",
-      "summary": "SEOUL, Dec. 24 (Yonhap) -- Foreign Minister Lim Woongsoon and U.S. Secretary of ...",
-      "link": "https://en.yna.co.kr/view/AEN20261224001551315",
-      "published": "Thu, 24 Dec 2026 16:32:46 +0900",
-      "source": "Yonhap"
+      "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
+      "summary": "He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?",
+      "link": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias/",
+      "published": "Thu, 24 Dec 2026 14:32:00 +0900",
+      "source": "The Diplomat"
     },
     {
       "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
@@ -236,34 +264,6 @@
       "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
       "published": "Wed, 23 Dec 2026 23:58:09 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 23:00:52 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "The Pacific Money Blog: 2026 Year in Review",
-      "summary": "Tariffs, trade wars and military adventurism were big stories in the first half of the year.",
-      "link": "https://thediplomat.com/2026/12/the-pacific-money-blog-2026-year-in-review/",
-      "published": "Thu, 24 Dec 2026 03:10:00 +0900",
-      "source": "The Diplomat"
-    },
-    {
-      "title": "China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill",
-      "summary": "Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.",
-      "link": "https://thediplomat.com/2026/12/chinas-upward-balance-leaves-asias-manufacturers-footing-the-bill/",
-      "published": "Thu, 24 Dec 2026 01:18:00 +0900",
-      "source": "The Diplomat"
-    },
-    {
-      "title": "The Hollow Landslide: Sarawak and the Election Before the Election",
-      "summary": "GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.",
-      "link": "https://thediplomat.com/2026/12/the-hollow-landslide-sarawak-and-the-election-before-the-election/",
-      "published": "Thu, 24 Dec 2026 00:09:00 +0900",
-      "source": "The Diplomat"
     },
     {
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -301,44 +301,35 @@
       "source": "WSJ Markets"
     },
     {
-      "title": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
+      "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
       "summary": "",
-      "link": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria",
-      "published": "2026-12-24 13:01",
+      "link": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+      "published": "2026-12-25 06:00",
       "source": "Nikkei Asia"
     },
     {
-      "title": "Introducing The Nikkei Asia Podcast",
+      "title": "Visual investigation: How location data is siphoned in Japan",
       "summary": "",
-      "link": "https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast",
-      "published": "2026-12-24 13:01",
+      "link": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan",
+      "published": "2026-12-25 06:00",
       "source": "Nikkei Asia"
     },
     {
-      "title": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
+      "title": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
       "summary": "",
-      "link": "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35",
-      "published": "2026-12-24 13:01",
+      "link": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout",
+      "published": "2026-12-25 06:00",
       "source": "Nikkei Asia"
     },
     {
-      "title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+      "title": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
       "summary": "",
-      "link": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
-      "published": "2026-12-24 13:01",
+      "link": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn",
+      "published": "2026-12-25 06:00",
       "source": "Nikkei Asia"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-10 06:01",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 75,
-      "incidents": 40,
-      "hangseng": 22419.29,
-      "usd_czk": 22.475
-    },
     {
       "date": "2026-12-10 21:43",
       "threat_level": "HIGH",
@@ -599,6 +590,15 @@
       "incidents": 40,
       "hangseng": 22697.41,
       "usd_czk": 22.916
+    },
+    {
+      "date": "2026-12-25 06:00",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 75,
+      "incidents": 40,
+      "hangseng": 22697.41,
+      "usd_czk": 22.901
     }
   ],
   "locations": [
@@ -624,6 +624,13 @@
       "name_en": "Seoul"
     },
     {
+      "key": "Hong Kong",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "name_cs": "Hongkong",
+      "name_en": "Hong Kong"
+    },
+    {
       "key": "Delhi",
       "lat": 28.6139,
       "lon": 77.209,
@@ -631,18 +638,11 @@
       "name_en": "New Delhi"
     },
     {
-      "key": "Islamabad",
-      "lat": 33.6844,
-      "lon": 73.0479,
-      "name_cs": "Islámábád",
-      "name_en": "Islamabad"
-    },
-    {
-      "key": "Bangkok",
-      "lat": 13.7563,
-      "lon": 100.5018,
-      "name_cs": "Bangkok",
-      "name_en": "Bangkok"
+      "key": "Hanoi",
+      "lat": 21.0285,
+      "lon": 105.8542,
+      "name_cs": "Hanoj",
+      "name_en": "Hanoi"
     },
     {
       "key": "Singapore",
@@ -650,27 +650,6 @@
       "lon": 103.8198,
       "name_cs": "Singapur",
       "name_en": "Singapore"
-    },
-    {
-      "key": "Kuala Lumpur",
-      "lat": 3.139,
-      "lon": 101.6869,
-      "name_cs": "Kuala Lumpur",
-      "name_en": "Kuala Lumpur"
-    },
-    {
-      "key": "Canberra",
-      "lat": -35.2809,
-      "lon": 149.13,
-      "name_cs": "Canberra",
-      "name_en": "Canberra"
-    },
-    {
-      "key": "Kabul",
-      "lat": 34.5553,
-      "lon": 69.2075,
-      "name_cs": "Kábul",
-      "name_en": "Kabul"
     },
     {
       "key": "Dhaka",
@@ -688,35 +667,19 @@
       "auto": true
     },
     {
-      "key": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "name_cs": "Kanada",
-      "name_en": "Canada",
+      "key": "Israel",
+      "lat": 31.5,
+      "lon": 34.8,
+      "name_cs": "Izrael",
+      "name_en": "Israel",
       "auto": true
     },
     {
-      "key": "Ukrain",
-      "lat": 50.45,
-      "lon": 30.52,
-      "name_cs": "Ukrajina",
-      "name_en": "Ukrain",
-      "auto": true
-    },
-    {
-      "key": "Russia",
-      "lat": 55.75,
-      "lon": 37.62,
-      "name_cs": "Rusko",
-      "name_en": "Russia",
-      "auto": true
-    },
-    {
-      "key": "Turkey",
-      "lat": 39,
-      "lon": 35,
-      "name_cs": "Turecko",
-      "name_en": "Turkey",
+      "key": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "name_cs": "Sýrie",
+      "name_en": "Syria",
       "auto": true
     },
     {
@@ -736,35 +699,11 @@
       "auto": true
     },
     {
-      "key": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "name_cs": "Pákistán",
-      "name_en": "Pakistan",
-      "auto": true
-    },
-    {
-      "key": "Australia",
-      "lat": -25.3,
-      "lon": 133.8,
-      "name_cs": "Austrálie",
-      "name_en": "Australia",
-      "auto": true
-    },
-    {
-      "key": "Poland",
-      "lat": 52.23,
-      "lon": 21,
-      "name_cs": "Varšava",
-      "name_en": "Poland",
-      "auto": true
-    },
-    {
-      "key": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "name_cs": "Brusel",
-      "name_en": "Brussels",
+      "key": "London",
+      "lat": 51.5,
+      "lon": -0.12,
+      "name_cs": "Londýn",
+      "name_en": "London",
       "auto": true
     },
     {
@@ -777,11 +716,11 @@
     }
   ],
   "location_counts": {
-    "Beijing": 189,
-    "Hong Kong": 173,
-    "Tokyo": 164,
+    "Beijing": 190,
+    "Hong Kong": 174,
+    "Tokyo": 165,
     "Shanghai": 36,
-    "Seoul": 166,
+    "Seoul": 167,
     "South China Sea": 21,
     "Taipei": 99,
     "Manila": 91,
@@ -791,10 +730,10 @@
     "Florida": 1,
     "Rusko": 2,
     "Írán": 2,
-    "Čína": 6,
+    "Čína": 10,
     "Tchaj-wan": 3,
     "Japonsko": 1,
-    "Indie": 7,
+    "Indie": 5,
     "Londýn": 1,
     "Berlín": 1,
     "Paříž": 1,
@@ -804,8 +743,8 @@
     "Ukrajina": 1,
     "Singapur": 1,
     "Austrálie": 1,
-    "Delhi": 156,
-    "Singapore": 118,
+    "Delhi": 157,
+    "Singapore": 119,
     "Kuala Lumpur": 121,
     "Canberra": 118,
     "New York": 1,
@@ -819,7 +758,7 @@
     "Turecko": 1,
     "Indonésie": 1,
     "Kabul": 36,
-    "Dhaka": 67,
+    "Dhaka": 68,
     "Yangon": 73,
     "Venezuela": 1,
     "Egypt": 1,
@@ -828,7 +767,7 @@
     "Brusel": 1,
     "Jihoafrická republika": 1,
     "Bangkok": 73,
-    "Hanoi": 59,
+    "Hanoi": 60,
     "Taiwan Strait": 4,
     "Kalifornie": 1,
     "Paraguay": 1,
@@ -872,17 +811,9 @@
     "key": "Beijing",
     "name_cs": "Peking",
     "name_en": "Beijing",
-    "count": 189
+    "count": 190
   },
   "archive": [
-    {
-      "date": "2026-12-18 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Trhy v Asii i globálně zažívají otřesy vyvolané dominancí čínských AI modelů (DeepSeek), které drasticky srážejí valuace západních technologických gigantů a Nvidia. Geopolitické napětí se mezitím vyostřuje v důsledku omezování vývozu čipů, politického otřesu na Filipínách po sesazení Sary Duterte a pokračujícího tlaku na status quo v Tchaj-wanské úžině.",
-      "security_status_en": "Markets in Asia and globally are experiencing shocks triggered by the dominance of Chinese AI models (DeepSeek), which are drastically depressing valuations of Western tech giants and Nvidia. Meanwhile, geopolitical tensions are intensifying due to chip export restrictions, political upheaval in the Philippines following the ouster of Sara Duterte, and ongoing pressure on the Taiwan Strait status quo.",
-      "forecast_cs": "V nejbližších dnech lze očekávat pokračující nervozitu na trzích s technologickými aktivy a zvýšený tlak na bezpečné přístavy, jako jsou japonský jen a švýcarský frank. Geopolitické třenice v Asii a Tichomoří budou nadále generovat sektorovou volatilitu.",
-      "forecast_en": "Over the coming days, continued nervousness in tech asset markets and heightened pressure on safe havens such as the Japanese yen and Swiss franc can be expected. Geopolitical friction in Asia and the Pacific will continue to generate sector-specific volatility."
-    },
     {
       "date": "2026-12-18 11:50",
       "threat_level": "HIGH",
@@ -986,6 +917,14 @@
       "security_status_en": "The Asian region faces heightened volatility driven by a technology sector shock sparked by Chinese AI innovation (DeepSeek), triggering a global sell-off in AI infrastructure markets. Simultaneously, concerns over economic stagnation in Japan and China are deepening, while South Korea maintains high military readiness and Pakistan's security situation remains volatile following a series of suicide attacks.",
       "forecast_cs": "V nejbližších dnech lze očekávat pokračující nervozitu na globálních trzích a přeceňování aktiv spojených s umělou inteligencí v návaznosti na čínský technologický průlom.",
       "forecast_en": "Over the coming days, continued nervousness in global markets and the repricing of AI-related assets following the Chinese tech breakthrough are expected."
+    },
+    {
+      "date": "2026-12-25 06:00",
+      "threat_level": "HIGH",
+      "security_status_cs": "Asijský region a globální trhy čelí silné nervozitě v důsledku technologického průlomu čínského startupu DeepSeek a následného propadu akcií v sektoru umělé inteligence. Washington mezitím zpřísňuje exportní kontroly čipů a Japonsko navyšuje výdaje na obranu a hostování amerických sil na rekordní úroveň kvůli rostoucím geopolitickým rizikům.",
+      "security_status_en": "The Asian region and global markets are facing severe nervousness following a tech breakthrough by Chinese startup DeepSeek and the subsequent rout in AI-related stocks. Meanwhile, Washington is tightening AI chip export controls, and Japan is raising defense spending and host-nation support for US forces to record levels amid rising geopolitical risks.",
+      "forecast_cs": "V nejbližších dnech lze očekávat přetrvávající volatilitu na globálních trzích a pokračující přeceňování technologických aktiv v reakci na dominenci nových čínských modelů umělé inteligence.",
+      "forecast_en": "Over the coming days, persistent volatility in global markets and the ongoing repricing of tech assets are expected in response to the rise of competitive Chinese AI models."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
@@ -997,18 +936,18 @@
       "cached": false
     },
     "nikkei": {
-      "value": 60615.39,
-      "date": "2026-12-24",
+      "value": 60243.56,
+      "date": "2026-12-25",
       "cached": false
     },
     "usdcny": {
-      "value": 6.67,
-      "date": "2026-12-24",
+      "value": 6.68,
+      "date": "2026-12-25",
       "cached": false
     }
   },
   "usd_czk": {
-    "value": 22.916,
-    "date": "2026-12-23"
+    "value": 22.901,
+    "date": "2026-12-24"
   }
 }

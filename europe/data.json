@@ -1,108 +1,192 @@
 {
-  "last_updated": "2026-12-24T13:01:51Z",
+  "last_updated": "2026-12-25T06:00:14Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 68,
-    "security_status_cs": "Dočasné vánoční příměří na Ukrajině čelí narušením ze strany obou stran, zatímco Kyjev volá po jeho prodloužení a buduje vlastní nezávislou satelitní síť kvůli obavám ze spolehlivosti Starlinku. Evropská centrální banka aktualizuje makroobezřetnostní strategii pro bankovní sektor se zaměřením na kapitálové polštáře a politická nestabilita roste v souvislosti s předvolebním děním ve Francii a ruskými právními kroky proti západním politikům.",
-    "security_status_en": "The temporary Christmas ceasefire in Ukraine faces violations from both sides as Kyiv pushes for an extension and pursues its own independent satellite network amid Starlink reliability concerns. The ECB is updating its macroprudential strategy focusing on releasable capital buffers, while political instability rises ahead of French electoral dynamics and Russian legal actions against Western officials.",
+    "security_status_cs": "Vánoční příměří na Ukrajině částečně drží navzdory vzájemným obviněním z porušování, avšak Kreml odmítl jeho prodloužení, což udržuje vysoké geopolitické napětí. Francie čelí politické nestabilitě před volbami, vysokému podílu zahraničních investorů na státním dluhu a rostoucím bezpečnostním incidentům včetně napětí s Íránem.",
+    "security_status_en": "The Christmas ceasefire in Ukraine is largely holding despite mutual accusations of violations, but the Kremlin has rejected its extension, keeping geopolitical tensions elevated. France faces political instability ahead of elections, a high share of foreign investors holding public debt, and mounting security incidents including tensions with Iran.",
     "recommendations": [
       {
         "sector_cs": "Široký evropský akciový trh (Euro Stoxx 50 ETF)",
         "sector_en": "Broad European Equities (Euro Stoxx 50 ETFs)",
         "action": "HOLD",
-        "reason_cs": "Trhy čelí nejistotě ohledně trvání příměří na Ukrajině, politickému napětí ve Francii a regulačním tlakům ze strany EU.",
-        "reason_en": "Markets face uncertainty regarding the Ukraine ceasefire durability, French political tensions, and emerging EU regulatory pressures."
+        "reason_cs": "Trhy jsou zatížené geopolitickou nejistotou na Ukrajině a politickým napětím ve Francii, které vyvažují stabilizační kroky ECB a mírnější růst mezd.",
+        "reason_en": "Markets are weighed down by geopolitical uncertainty in Ukraine and political tension in France, which offset the ECB's stabilizing measures and moderate wage growth."
       },
       {
         "sector_cs": "Evropské banky (BNP Paribas, Deutsche Bank, Santander)",
         "sector_en": "European Banks (BNP Paribas, Deutsche Bank, Santander)",
         "action": "HOLD",
-        "reason_cs": "Nová makroobezřetnostní strategie ECB klade důraz na budování kapitálových polštářů, což omezuje agresivní růst dividend či úvěrové expanze.",
-        "reason_en": "The ECB's new macroprudential strategy emphasizes building releasable capital buffers, capping aggressive dividend growth or loan expansions."
+        "reason_cs": "Nová makroprudenciální politika ECB a zaměření na kapitálové rezervy omezují rizikovost, ale expozice vůči volatilnímu dluhu a geopolitice brzdí růst.",
+        "reason_en": "The ECB's new macroprudential policy and focus on capital buffers limit risk, but exposure to volatile public debt and geopolitics dampens upside."
       },
       {
         "sector_cs": "Obranný průmysl (Rheinmetall, Thales, Leonardo)",
         "sector_en": "Defense Industry (Rheinmetall, Thales, Leonardo)",
         "action": "BUY",
-        "reason_cs": "Přetrvávající konflikt na Ukrajině, rozšiřování anti-dronových zón v Evropě a nejistota ohledně spolehlivosti komerčních technologií udržují vysokou poptávku po vojenských zakázkách.",
-        "reason_en": "The ongoing conflict in Ukraine, the expansion of anti-drone zones across Europe, and doubts over commercial tech reliability sustain high defense demand."
+        "reason_cs": "Odmítnutí prodloužení příměří ze strany Ruska a trvající konflikt na Ukrajině zajišťují dlouhodobě vysokou poptávku po vojenském vybavení a zakázky.",
+        "reason_en": "Russia's refusal to extend the ceasefire and the ongoing conflict in Ukraine ensure sustained long-term demand for military equipment and defense orders."
       },
       {
         "sector_cs": "Energetika (TotalEnergies, Shell, RWE)",
         "sector_en": "Energy (TotalEnergies, Shell, RWE)",
-        "action": "HOLD",
-        "reason_cs": "Zatímco americké snahy nahradit ruský LNG vytvářejí nové tržní dynamiky, stabilní ruské ropné exporty navzdory sankcím tlumí výraznější cenové výkyvy.",
-        "reason_en": "While US efforts to replace Russian LNG create new market dynamics, stable Russian crude exports despite sanctions dampen sharp price volatility."
+        "action": "BUY",
+        "reason_cs": "Sankce vůči ruskému LNG otevírají prostor pro americké a evropské dodavatele, přičemž exporty z Ruska zůstávají pod tlakem navzdory stabilním objemům.",
+        "reason_en": "Sanctions on Russian LNG create a windfall for alternative suppliers, while Russian energy exports remain under pressure despite stable volumes."
       },
       {
         "sector_cs": "Automobilový průmysl (Volkswagen, BMW, Stellantis)",
         "sector_en": "Automotive Industry (Volkswagen, BMW, Stellantis)",
-        "action": "HOLD",
-        "reason_cs": "Sektor nadále bojuje se slabší globální poptávkou, nejistým přechodem na elektromobilitu a hrozbou budoucích obchodních sporů či cel.",
-        "reason_en": "The sector continues to struggle with weaker global demand, an uncertain EV transition, and the threat of future trade disputes and tariffs."
+        "action": "SELL",
+        "reason_cs": "Sektor čelí slábnoucí spotřebitelské důvěře, regulačním tlakům v EU a rizikům spojeným s mezinárodními celními spory.",
+        "reason_en": "The sector faces softening consumer confidence, EU regulatory pressures, and risks stemming from international trade disputes and tariffs."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí bankovní tituly reagují na evropské regulatorní trendy ECB, zatímco energetika zůstává citlivá na vývoj komoditních cen a vládní regulace.",
-        "reason_en": "Domestic bank stocks are reacting to broader ECB regulatory trends, while the energy sector remains sensitive to commodity price trends and state regulation."
+        "reason_cs": "Domácí tituly těží ze stabilního makroekonomického prostředí v regionu, ale celkovou náladu určuje širší evropská nejistota a bezpečnostní rizika.",
+        "reason_en": "Domestic stocks benefit from a stable regional macroeconomic environment, but overall sentiment is dictated by broader European uncertainty and security risks."
       }
     ],
-    "forecast_cs": "V nejbližších dnech se očekává vypršení dočasného příměří na Ukrajině a stupňující se diplomatické i vojenské manévry, přičemž pozornost investorů se zaměří na reakce ECB na makroekonomická data.",
-    "forecast_en": "Over the coming days, the temporary Ukraine ceasefire is set to expire, leading to intensified diplomatic and military maneuvering, while investor attention focuses on ECB macro data responses.",
-    "forecast_review_cs": "Předchozí předpověď o doznívání dočasného vánočního příměří, debatách o satelitní komunikaci a francouzské předvolební nervozitě se plně potvrdila.",
-    "forecast_review_en": "The previous forecast regarding the fading Christmas truce in Ukraine, satellite communication debates, and French election nervousness was fully confirmed."
+    "forecast_cs": "V nejbližších dnech lze očekávat vypršení vánočního příměří a obnovení intenzivnějších bojových akcí na Ukrajině, zatímco evropské trhy budou vyhodnocovat makroekonomická data a politický vývoj.",
+    "forecast_en": "Over the coming days, the Christmas ceasefire is expected to expire with a resumption of intense combat in Ukraine, while European markets evaluate macroeconomic data and political developments.",
+    "forecast_review_cs": "Předchozí předpověď o vypršení příměří a diplomatickém manévrování se částečně potvrdila, jelikož příměří bylo sice dočasně dodržováno, ale Rusko odmítlo jeho plánované prodloužení.",
+    "forecast_review_en": "The previous forecast regarding the expiration of the ceasefire and diplomatic maneuvering was partially confirmed, as the truce was briefly observed but Russia ultimately refused its planned extension."
   },
   "articles": [
+    {
+      "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+      "summary": "<p>Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins</p><p>When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivities currently under way, to the eating and drinking and gift-giving from which, as you read this, you may be taking a brief and doubtless well-earned pause. I am thinking mainly of what has become a seasonal custom of my own: devoting the column that appears at Christmastime to reasons to be hopeful.</p><p>For the last several years, amid so much darkness, that has been a tall order. If it’s not been wars in the Middle East, what the UN calls <a href=\"https://news.un.org/en/story/2025/02/1160161\">the world’s largest and most devastating humanitarian crisis in Sudan</a> or the return of Donald Trump, it’s been fresh confirmation of a boiling planet. We live with those menaces still, along with some newer ones, including AI, a technology apparently galloping out of human control and bent on wrecking the systems on which we’ve come to rely. And yet, as 2026 draws to a close, we can look back on a year when a few things went right – and which allowed us to feel a sensation that many had almost forgotten, like the twinge of a phantom limb: hope.</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
+      "published": "Fri, 25 Dec 2026 05:00:45 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "summary": "<p>Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce</p><p>The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect.</p><p>The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published": "Fri, 25 Dec 2026 02:59:32 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
+      "summary": "Originally from Odesa, 30-year-old photographer Daria Svertilova has been documenting Tuzly Lagoons National Park in southwestern Ukraine since 2024. Her photographs capture the environmental damage the conflict has inflicted on this unique natural sanctuary.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html",
+      "published": "Fri, 25 Dec 2026 03:04:44 +0100",
+      "source": "Le Monde"
+    },
+    {
+      "title": "Foreign investors now hold 60% of France's debt",
+      "summary": "Foreign investors now hold 60% of France's public debt, a level last seen in 2016, according to figures released on December 23 by the French Treasury's debt management agency.",
+      "link": "https://www.lemonde.fr/en/politics/article/2026/12/25/foreign-investors-now-hold-60-of-france-s-debt_6812335_5.html",
+      "published": "Fri, 25 Dec 2026 00:59:44 +0100",
+      "source": "Le Monde"
+    },
+    {
+      "title": "War in Ukraine: Christmas truce holds despite violations",
+      "summary": "The US-brokered truce, which began late Wednesday, is the first of three 48-hour ceasefires between Russia and Ukraine to coincide with the December 25 Christmas, the New Year and the Orthodox Christmas in January.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
+      "published": "Thu, 24 Dec 2026 23:56:05 +0100",
+      "source": "Le Monde"
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+      "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+      "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+      "published": "Thu, 24 Dec 2026 18:25:00 +0000",
+      "source": "Sky News"
+    },
+    {
+      "title": "A Christmas of division for French Catholics, ahead of presidential election",
+      "summary": "The joy that greeted Pope Leo XIV's visit to France in September has given way to social unrest and a presidential campaign that is pitting parents against children, from the far right to the radical left.",
+      "link": "https://www.lemonde.fr/en/france/article/2026/12/24/a-christmas-of-division-for-french-catholics-ahead-of-presidential-election_6812203_7.html",
+      "published": "Thu, 24 Dec 2026 19:00:08 +0100",
+      "source": "Le Monde"
+    },
+    {
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
+      "summary": "Tehran dismissed the accusations as \"baseless\"",
+      "link": "https://www.rapporteur.com/news/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
+      "published": "Thu, 24 Dec 2026 15:17:35 +0000",
+      "source": "Euractiv"
+    },
+    {
+      "title": "US mulls building warships in Turkey",
+      "summary": "Turkey's defence industry is currently booming",
+      "link": "https://www.rapporteur.com/news/us-mulls-building-warships-in-turkey/",
+      "published": "Thu, 24 Dec 2026 14:24:48 +0000",
+      "source": "Euractiv"
+    },
+    {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "summary": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+      "link": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 14:15:54 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "summary": "<p>Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia\">Zelenskyy calls for two-week Christmas ceasefire</a></p></li></ul><p><strong>Ukraine received the bodies of 251 slain soldiers in an exchange with Russia,</strong> according to the Ukrainian security service (SBU), while Moscow reported it brought home <strong>22 military personnel killed in the war</strong>.</p><p>Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published": "Thu, 24 Dec 2026 14:06:53 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Russia and Ukraine largely observe holiday ceasefire",
+      "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+      "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 14:02:45 GMT",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "summary": "<p>Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’</p><p>A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p><p>Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "published": "Thu, 24 Dec 2026 14:01:14 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Dutch court bans Meta smart glasses over privacy concerns",
+      "summary": "The sale of smart glasses will be prohibited on the Dutch market with immediate effect",
+      "link": "https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/",
+      "published": "Thu, 24 Dec 2026 13:29:08 +0000",
+      "source": "Euractiv"
+    },
+    {
+      "title": "Ben Wallace charged with terrorism by Russian military court",
+      "summary": "Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’",
+      "link": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 13:15:02 GMT",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Milei pretends to cry at opposition after budget win in Congress",
+      "summary": "Argentina's president appeared on a balcony in Congress and mocked protesting opposition lawmakers after the 2027 budget was approved.",
+      "link": "https://www.euronews.com/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress",
+      "published": "Thu, 24 Dec 2026 14:04:56 +0100",
+      "source": "Euronews"
+    },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 12:52:12 GMT",
       "source": "BBC News"
-    },
-    {
-      "title": "Ben Wallace charged with terrorism by Russian military court",
-      "summary": "Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’",
-      "link": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
-      "published": "Thu, 24 Dec 2026 12:48:46 GMT",
-      "source": "Financial Times"
-    },
-    {
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "summary": "<p>Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia\">Zelenskyy calls for two-week Christmas ceasefire</a></p></li></ul><p><strong>Ukraine received the bodies of 251 slain soldiers in an exchange with Russia,</strong> according to the Ukrainian security service (SBU), while Moscow reported it brought home <strong>22 military personnel killed in the war</strong>.</p><p>Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "published": "Thu, 24 Dec 2026 12:42:38 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:22:55 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:14:10 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Russia and Ukraine begin holiday ceasefire",
-      "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-      "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-      "published": "Thu, 24 Dec 2026 11:40:08 GMT",
-      "source": "Financial Times"
-    },
-    {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 11:15:00 GMT",
-      "source": "MarketWatch"
     },
     {
       "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
@@ -112,13 +196,6 @@
       "source": "Euronews"
     },
     {
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "summary": "<p>President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates\">Ukraine-Russia ceasefire – latest updates</a></p></li></ul><p>The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks despite claims from Moscow that Kyiv broke the first 48-hour truce by launching hundreds of drone and artillery attacks.</p><p>The first of the three US-brokered ceasefires came into effect at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "published": "Thu, 24 Dec 2026 10:10:38 GMT",
-      "source": "The Guardian"
-    },
-    {
       "title": "Germany explores new curbs on drug discounts amid EU dispute",
       "summary": "Berlin has two months to respond to Commission’s concerns over its ban on prescription drug discounts",
       "link": "https://www.rapporteur.com/news/germany-explores-new-curbs-on-drug-discounts-amid-eu-dispute/",
@@ -126,46 +203,11 @@
       "source": "Euractiv"
     },
     {
-      "title": "Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce'",
-      "summary": "By destroying bridges across the Dnipro River and threatening a drone 'human safari,' Moscow is trying to make life unbearable in a city its troops have failed to capture.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/russia-batters-ukraine-s-zaporizhzhia-ahead-of-christmas-truce_6811841_4.html",
-      "published": "Thu, 24 Dec 2026 10:30:04 +0100",
-      "source": "Le Monde"
-    },
-    {
-      "title": "European leaders call for two-week Christmas truce in Ukraine",
-      "summary": "The ceasefire follows a deadly wave of Russian missile and drone attacks on Wednesday",
-      "link": "https://www.rapporteur.com/news/european-leaders-call-for-two-week-christmas-truce-in-ukraine/",
-      "published": "Thu, 24 Dec 2026 08:59:27 +0000",
-      "source": "Euractiv"
-    },
-    {
-      "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-      "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
+      "title": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
+      "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow on terrorism charges on Thursday, after Russia launched legal proceedings against him.",
       "link": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
       "published": "Thu, 24 Dec 2026 07:18:00 +0000",
       "source": "Sky News"
-    },
-    {
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "summary": "<p>Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt</p><p>The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.</p><p>Lars Aagaard, the former climate minister who helped devise a <a href=\"https://www.theguardian.com/environment/2025/jan/31/more-carrot-less-stick-how-meat-loving-danes-were-sold-a-plant-led-world-first\">world-first levy on livestock emissions</a>, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "published": "Thu, 24 Dec 2026 06:00:54 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "summary": "<p>At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service</p><p>SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.</p><p>The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over <a href=\"https://www.theguardian.com/world/2026/nov/14/spacex-not-honest-slowing-starshield-elon-musk-volodymyr-zelenskyy\">who ordered the slowdown</a>.</p> <a href=\"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "published": "Thu, 24 Dec 2026 05:02:56 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Let them eat foie gras! France falls out over Christmas hampers",
-      "summary": "Free festive treats for pensioners have become an unlikely generational divide shaping France’s presidential race",
-      "link": "https://www.rapporteur.com/news/let-them-eat-foie-gras-frances-falls-out-over-christmas-hampers/",
-      "published": "Thu, 24 Dec 2026 05:00:58 +0000",
-      "source": "Euractiv"
     },
     {
       "title": "US eyes $45bn windfall from EU ban on Russian LNG",
@@ -180,27 +222,6 @@
       "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
       "published": "Thu, 24 Dec 2026 05:00:09 GMT",
       "source": "Financial Times"
-    },
-    {
-      "title": "Macron and the French, 10 years of mutual suspicion",
-      "summary": "Elected in 2017 on a promise to forge a direct bond with the people, the president leaves office a decade later, estranged from a public largely disappointed by his policies.",
-      "link": "https://www.lemonde.fr/en/politics/article/2026/12/24/macron-and-the-french-10-years-of-mutual-suspicion_6811675_5.html",
-      "published": "Thu, 24 Dec 2026 05:00:00 +0100",
-      "source": "Le Monde"
-    },
-    {
-      "title": "Sweden's 'education vouchers,' cited by Lisnard in France, have contributed to school segregation",
-      "summary": "In the Scandinavian country, enrolling in either public or private schools is free. Funded by municipalities, schools receive a set amount of money for every student. This competitive system, which has led to numerous negative side effects, is now the subject of intense debate.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/sweden-s-education-voucher-system-championed-by-french-presidential-hopeful-lisnard-has-contributed-to-school-segregation_6811642_4.html",
-      "published": "Thu, 24 Dec 2026 03:37:01 +0100",
-      "source": "Le Monde"
-    },
-    {
-      "title": "More than 150 UK defence sites become anti-drone zones",
-      "summary": "The military is now authorised to take out drones in those zones without first alerting the police",
-      "link": "https://www.rapporteur.com/news/more-than-150-uk-defence-sites-become-anti-drone-zones/",
-      "published": "Thu, 24 Dec 2026 00:01:57 +0000",
-      "source": "Euractiv"
     },
     {
       "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
@@ -224,20 +245,6 @@
       "source": "Euronews"
     },
     {
-      "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
-      "summary": "An Argentine court has sentenced three members of Diego Maradona's medical team to between eight and 10 years in prison for their criminal responsibility in the football legend's death. Maradona's daughters said they were relieved after years of seeking justice.",
-      "link": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
-      "published": "Wed, 23 Dec 2026 11:55:42 +0100",
-      "source": "Euronews"
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-      "source": "BBC News"
-    },
-    {
       "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
       "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
       "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
@@ -257,13 +264,6 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
       "published": "Mon, 21 Dec 2026 12:00:00 +0100",
       "source": "ECB"
-    },
-    {
-      "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
-      "summary": "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
-      "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
-      "published": "Sun, 20 Dec 2026 17:57:00 +0000",
-      "source": "Sky News"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -337,15 +337,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-10 06:00",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 78,
-      "incidents": 40,
-      "stoxx50": 6210.3,
-      "eur_czk": 24.453
-    },
     {
       "date": "2026-12-10 21:43",
       "threat_level": "HIGH",
@@ -606,6 +597,15 @@
       "incidents": 40,
       "stoxx50": 6241.5,
       "eur_czk": 24.47
+    },
+    {
+      "date": "2026-12-25 06:00",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 40,
+      "stoxx50": 6257.19,
+      "eur_czk": 24.493
     }
   ],
   "locations": [
@@ -666,18 +666,40 @@
       "name_en": "Moscow"
     },
     {
-      "key": "Stockholm",
-      "lat": 59.3293,
-      "lon": 18.0686,
-      "name_cs": "Stockholm",
-      "name_en": "Stockholm"
+      "key": "Budapest",
+      "lat": 47.4979,
+      "lon": 19.0402,
+      "name_cs": "Budapešť",
+      "name_en": "Budapest"
     },
     {
-      "key": "Copenhagen",
-      "lat": 55.6761,
-      "lon": 12.5683,
-      "name_cs": "Kodaň",
-      "name_en": "Copenhagen"
+      "key": "Amsterdam",
+      "lat": 52.3676,
+      "lon": 4.9041,
+      "name_cs": "Amsterdam",
+      "name_en": "Amsterdam"
+    },
+    {
+      "key": "Belgrade",
+      "lat": 44.7866,
+      "lon": 20.4489,
+      "name_cs": "Bělehrad",
+      "name_en": "Belgrade"
+    },
+    {
+      "key": "Istanbul",
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "name_cs": "Istanbul",
+      "name_en": "Istanbul"
+    },
+    {
+      "key": "Washington",
+      "lat": 38.9,
+      "lon": -77.04,
+      "name_cs": "Washington, D.C.",
+      "name_en": "Washington",
+      "auto": true
     },
     {
       "key": "Texas",
@@ -693,6 +715,14 @@
       "lon": -97.5,
       "name_cs": "Oklahoma",
       "name_en": "Oklahoma",
+      "auto": true
+    },
+    {
+      "key": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "name_cs": "Brazílie",
+      "name_en": "Brazil",
       "auto": true
     },
     {
@@ -720,6 +750,14 @@
       "auto": true
     },
     {
+      "key": "Turkey",
+      "lat": 39,
+      "lon": 35,
+      "name_cs": "Turecko",
+      "name_en": "Turkey",
+      "auto": true
+    },
+    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
@@ -744,6 +782,14 @@
       "auto": true
     },
     {
+      "key": "Sudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "name_cs": "Súdán",
+      "name_en": "Sudan",
+      "auto": true
+    },
+    {
       "key": "Colombia",
       "lat": 4.57,
       "lon": -74.3,
@@ -761,30 +807,30 @@
     }
   ],
   "location_counts": {
-    "Brussels": 177,
+    "Brussels": 178,
     "Strasbourg": 57,
-    "Kyiv": 186,
-    "Berlin": 166,
+    "Kyiv": 187,
+    "Berlin": 167,
     "Prague": 12,
-    "Paris": 178,
+    "Paris": 179,
     "Warsaw": 96,
     "Madrid": 140,
-    "Rome": 108,
-    "Frankfurt": 162,
-    "London": 151,
-    "Moscow": 162,
-    "Budapest": 38,
+    "Rome": 109,
+    "Frankfurt": 163,
+    "London": 152,
+    "Moscow": 163,
+    "Budapest": 39,
     "Texas": 1,
     "Oklahoma": 1,
     "Kanada": 1,
     "Izrael": 1,
-    "Írán": 1,
+    "Írán": 2,
     "Čína": 2,
     "Kolumbie": 1,
     "Dublin": 53,
     "Chisinau": 6,
-    "Istanbul": 45,
-    "Brazílie": 2,
+    "Istanbul": 46,
+    "Brazílie": 1,
     "Turecko": 1,
     "Pákistán": 1,
     "Lisbon": 17,
@@ -805,7 +851,7 @@
     "Jihoafrická republika": 1,
     "Peru": 1,
     "Vienna": 19,
-    "Amsterdam": 28,
+    "Amsterdam": 29,
     "Oslo": 26,
     "Florida": 1,
     "Džibutsko": 1,
@@ -824,7 +870,7 @@
     "Afghánistán": 1,
     "Sýrie": 2,
     "Austrálie": 1,
-    "Belgrade": 44,
+    "Belgrade": 45,
     "Tallinn": 30,
     "Bern": 10,
     "Nigérie": 1,
@@ -855,17 +901,9 @@
     "key": "Kyiv",
     "name_cs": "Kyjev",
     "name_en": "Kyiv",
-    "count": 186
+    "count": 187
   },
   "archive": [
-    {
-      "date": "2026-12-18 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Evropská centrální banka navzdory poklesu cen energií opět zvýšila úrokové sazby na 2,75 % kvůli inflačním rizikům, zatímco EU uzavřela významnou obchodní dohodu s Indií a udělila rekordní pokutu společnosti TikTok. Geopolitické napětí zůstává vysoké kvůli probíhající válce na Ukrajině, kde Kyjev hledá vlastní alternativu k nespolehlivému systému Starlink.",
-      "security_status_en": "The European Central Bank raised interest rates to 2.75% amid lingering inflation forecasts despite falling energy prices, while the EU signed a landmark trade deal with India and slapped TikTok with a record fine. Geopolitical tensions remain elevated due to the ongoing war in Ukraine, where Kyiv is actively seeking its own satellite network alternative to Starlink.",
-      "forecast_cs": "V nejbližších dnech lze očekávat debaty o implementaci nové obchodní dohody s Indií a reakce na kroky ECB v oblasti sazeb.",
-      "forecast_en": "Over the coming days, discussions surrounding the implementation of the India trade deal and responses to the ECB's rate decisions are expected."
-    },
     {
       "date": "2026-12-18 11:50",
       "threat_level": "HIGH",
@@ -969,13 +1007,21 @@
       "security_status_en": "The temporary Christmas ceasefire in Ukraine faces violations from both sides as Kyiv pushes for an extension and pursues its own independent satellite network amid Starlink reliability concerns. The ECB is updating its macroprudential strategy focusing on releasable capital buffers, while political instability rises ahead of French electoral dynamics and Russian legal actions against Western officials.",
       "forecast_cs": "V nejbližších dnech se očekává vypršení dočasného příměří na Ukrajině a stupňující se diplomatické i vojenské manévry, přičemž pozornost investorů se zaměří na reakce ECB na makroekonomická data.",
       "forecast_en": "Over the coming days, the temporary Ukraine ceasefire is set to expire, leading to intensified diplomatic and military maneuvering, while investor attention focuses on ECB macro data responses."
+    },
+    {
+      "date": "2026-12-25 06:00",
+      "threat_level": "HIGH",
+      "security_status_cs": "Vánoční příměří na Ukrajině částečně drží navzdory vzájemným obviněním z porušování, avšak Kreml odmítl jeho prodloužení, což udržuje vysoké geopolitické napětí. Francie čelí politické nestabilitě před volbami, vysokému podílu zahraničních investorů na státním dluhu a rostoucím bezpečnostním incidentům včetně napětí s Íránem.",
+      "security_status_en": "The Christmas ceasefire in Ukraine is largely holding despite mutual accusations of violations, but the Kremlin has rejected its extension, keeping geopolitical tensions elevated. France faces political instability ahead of elections, a high share of foreign investors holding public debt, and mounting security incidents including tensions with Iran.",
+      "forecast_cs": "V nejbližších dnech lze očekávat vypršení vánočního příměří a obnovení intenzivnějších bojových akcí na Ukrajině, zatímco evropské trhy budou vyhodnocovat makroekonomická data a politický vývoj.",
+      "forecast_en": "Over the coming days, the Christmas ceasefire is expected to expire with a resumption of intense combat in Ukraine, while European markets evaluate macroeconomic data and political developments."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
   "weekly_summary_en": "Over the last 7 recorded analyses: 7× HIGH.",
   "market_data": {
     "stoxx50": {
-      "value": 6241.5,
+      "value": 6257.19,
       "date": "2026-12-24",
       "cached": false
     },
@@ -985,13 +1031,13 @@
       "cached": false
     },
     "eurusd": {
-      "value": 1.0695,
-      "date": "2026-12-24",
+      "value": 1.0711,
+      "date": "2026-12-25",
       "cached": false
     }
   },
   "eur_czk": {
-    "value": 24.47,
-    "date": "2026-12-23"
+    "value": 24.493,
+    "date": "2026-12-24"
   }
 }
