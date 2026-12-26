@@ -1,87 +1,178 @@
 {
-  "last_updated": "2026-12-25T12:54:49Z",
+  "last_updated": "2026-12-26T06:01:01Z",
   "assessment": {
     "threat_level": "HIGH",
     "sentiment_score": 72,
-    "security_status_cs": "Jižní Ameriku těžce zasahují extrémní projevy jevu El Niño, které vyvolaly ničivé záplavy, sesuvy půdy a desítky obětí v Peru, Bolívii, Ekvádoru a Argentině. Geopolitické napětí se vyostřuje kolem Venezuely a Kuby v důsledku přitvrzení americké politiky a hrozeb vojenskými zásahy. V Argentině mezitím ekonomická krize a politický boj o kandidaturu pro rok 2027 nadále zatěžují dluhovou udržitelnost a sociální stabilitu.",
-    "security_status_en": "South America is severely impacted by extreme El Niño weather patterns, triggering catastrophic floods, deadly mudslides, and dozens of casualties across Peru, Bolivia, Ecuador, and Argentina. Geopolitical tensions are escalating around Venezuela and Cuba amid aggressive US foreign policy postures and threats of military intervention. Meanwhile, Argentina's economic distress and political maneuvering ahead of the 2027 elections continue to strain debt sustainability and social stability.",
+    "security_status_cs": "Jižní Ameriku ochromují extrémní projevy jevu El Niño, které způsobují ničivé záplavy a sesuvy půdy v Ekvádoru, Peru, Bolívii a Argentině a si vyžádaly desítky obětí. Politické napětí roste kvůli argentinskému prezidentovi Mileimu, který čelí kritice za využívání státní reklamy k potlačování opozičních médií, zatímco Washington vyhostuje rétoriku vůči Kubě.",
+    "security_status_en": "South America is paralyzed by extreme El Niño weather events causing devastating floods and landslides in Ecuador, Peru, Bolivia, and Argentina, resulting in dozens of deaths. Political tensions are mounting as Argentine President Milei faces scrutiny for utilizing state advertising to suppress critical media, while Washington escalates aggressive rhetoric toward Cuba.",
     "recommendations": [
       {
-        "sector_cs": "Brazilský akciový trh (Bovespa, ETF EWZ)",
+        "sector_cs": "Brazilský akciový trh (Bovespa, EWZ ETF)",
         "sector_en": "Brazilian Equities (Bovespa, EWZ ETF)",
         "action": "HOLD",
-        "reason_cs": "Trh vyčkává na vývoj brazilské politické scény, přičemž nedávné nákupy izraelské vojenské techniky a kulturní aktivity ukazují na stabilní, avšak opatrný ekonomický sentiment.",
-        "reason_en": "The market is awaiting domestic political developments, while recent military procurement and steady domestic activities reflect a stable yet cautious economic sentiment."
+        "reason_cs": "Brazílie se potýká s extrémními teplotami a záplavami v jižních regionech, což tlumí krátkodobou aktivitu, avšak makroekonomická stabilita zůstává odolná.",
+        "reason_en": "Brazil is grappling with extreme heatwaves and floods in southern regions, dampening short-term activity, though macroeconomic stability remains resilient."
       },
       {
         "sector_cs": "Argentina (Merval, YPF, MercadoLibre)",
         "sector_en": "Argentina (Merval, YPF, MercadoLibre)",
         "action": "HOLD",
-        "reason_cs": "Vysoká inflace, politická nejistota a nutnost čerpat čínský měnový swap na lednové dluhové závazky zvyšují riziko pro investory, přestože reformy prezidenta Mileie pokračují.",
-        "reason_en": "High inflation, political uncertainty, and the reliance on a Chinese currency swap for January debt obligations elevate risk for investors despite President Milei's ongoing reforms."
+        "reason_cs": "Zatímco Milei přiznává ekonomickou recesi a zmírňuje tón před volbami v roce 2027, vládní přerozdělování zdrojů přes státní podniky vytváří politická rizika.",
+        "reason_en": "While Milei acknowledges economic recession and softens his tone ahead of the 2027 elections, government resource channeling through state firms creates political risks."
       },
       {
         "sector_cs": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
         "sector_en": "Mining: Copper & Lithium (Southern Copper, SQM, Freeport)",
-        "action": "SELL",
-        "reason_cs": "Pozastavení provozu klíčového měděného dolu Los Bronces společnosti Anglo American v Chile kvůli ekologickým incidentům a protestům narušuje dodávky komodit.",
-        "reason_en": "The suspension of Anglo American's key Los Bronces copper mine in Chile due to environmental spills and protests disrupts critical commodity supply chains."
+        "action": "BUY",
+        "reason_cs": "Poptávka po kritických kovech zůstává silná, přičemž nedávné logistické a povětrnostní výkyvy v Andách mají na produkci pouze přechodný vliv.",
+        "reason_en": "Demand for critical metals remains robust, while recent Andean weather and logistical disruptions have only a transient impact on production."
       },
       {
         "sector_cs": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
         "sector_en": "Oil & Energy (Petrobras, Ecopetrol, Chevron)",
         "action": "HOLD",
-        "reason_cs": "Ceny ropy jsou podpořeny globálními sankcemi, ale regionální energetický sektor čelí rostoucím politickým rizikům a bezpečnostním tlakům ze strany USA.",
-        "reason_en": "Oil prices are supported by global sanctions, but the regional energy sector faces rising political risks and intensified US security pressures."
+        "reason_cs": "Globální ceny ropy reagují na přetrvávající geopolitická rizika a americké sankce, regionální producenti však těží ze stabilního exportu.",
+        "reason_en": "Global oil prices respond to persistent geopolitical risks and US sanctions, yet regional producers continue to benefit from stable export flows."
       },
       {
         "sector_cs": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
         "sector_en": "Agriculture & Food (JBS, Bunge, Cosan)",
-        "action": "HOLD",
-        "reason_cs": "Ceny kávy dosahují rekordních hodnot v důsledku napětí kolem amerických cel, zatímco zemědělská produkce v Argentině čelí rozsáhlým záplavám.",
-        "reason_en": "Coffee prices are hitting record highs amid tariff tensions, while agricultural production in Argentina faces widespread disruptions from heavy floods."
+        "action": "BUY",
+        "reason_cs": "Ceny kávy dosahují rekordních výšin v důsledku kolumbijských celních sporů a globální poptávka po jihoamerických komoditách zůstává vysoká.",
+        "reason_en": "Coffee prices are hitting record highs amid tariff disputes involving Colombia, and global demand for South American soft commodities remains strong."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Dění v Jižní Americe má na české tituly pouze zanedbatelný, nepřímý vliv skrze globální makroekonomické trendy a inflační tlaky.",
-        "reason_en": "South American developments have negligible, indirect impact on Czech equities, which remain driven by domestic and broader European macro trends."
+        "reason_cs": "Dění v Jižní Americe má na české tituly jen minimální nepřímý vliv; hlavní motorem zůstává domácí makroekonomický vývoj a evropská monetární politika.",
+        "reason_en": "South American developments have minimal indirect impact on Czech equities; the primary drivers remain domestic macroeconomic trends and European monetary policy."
       }
     ],
-    "forecast_cs": "V nejbližších dnech se očekává pokračování záchranných prací v oblastech postižených záplavami v Andách a Jižním kuželu a zvýšené napětí kolem americké politiky vůči Kubě a Venezuele.",
-    "forecast_en": "Over the coming days, rescue operations in flood-affected regions of the Andes and Southern Cone will continue, accompanied by heightened diplomatic and security friction regarding US policy toward Cuba and Venezuela.",
-    "forecast_review_cs": "Předchozí předpověď se potvrdila, protože záchranné operace po záplavách pokračovaly a vyjednávání ohledně pozastavených důlních projektů v Chile zůstávají ústředním tématem.",
-    "forecast_review_en": "The previous forecast was confirmed as rescue operations following floods continued and negotiations regarding suspended mining projects in Chile remained a central focus."
+    "forecast_cs": "V nejbližších dnech budou pokračovat rozsáhlé záchranné operace v oblastech zasažených záplavami v Andách a Jižním kuželu, přičemž na povrch vystoupí dopady extrémního počasí na regionální infrastrukturu.",
+    "forecast_en": "Over the coming days, large-scale rescue operations will continue in flood-hit areas across the Andes and Southern Cone, with the impacts of extreme weather on regional infrastructure becoming more apparent.",
+    "forecast_review_cs": "Předchozí předpověď se plně potvrdila, neboť záchranné práce v zaplavených oblastech And a Jižního kuželu dominovaly zprávám vedle rostoucího napětí kolem USA, Kuby a Venezuely.",
+    "forecast_review_en": "The previous forecast was fully confirmed, as rescue efforts in flooded Andean and Southern Cone regions dominated the news alongside rising geopolitical tensions involving the US, Cuba, and Venezuela."
   },
   "articles": [
     {
-      "title": "Best Places to Live in Venezuela for Expats 2026",
-      "summary": "<p>A sourced ranking of six Venezuelan places for foreigners, with US$ rents, power cuts, safety data and what the US, UK and Canada advise.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/best-places-to-live-in-venezuela-for-expats-2026/\">Best Places to Live in Venezuela for Expats 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/best-places-to-live-in-venezuela-for-expats-2026/",
-      "published": "Fri, 25 Dec 2026 12:18:59 +0000",
+      "title": "LatAm Expat & Nomad Daily Guide for Saturday, December 26, 2026",
+      "summary": "<p>A red heat alert in Brazil to Monday, storms in the south, New Year’s Eve bank closures and five exchange rates: your guide for 26 December 2026.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/\">LatAm Expat & Nomad Daily Guide for Saturday, December 26, 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-saturday-december-26-2026/",
+      "published": "Sat, 26 Dec 2026 05:43:15 +0000",
       "source": "The Rio Times"
     },
     {
-      "title": "Is Venezuela Safe for Expats? An Area Guide 2026",
-      "summary": "<p>Venezuela is Level 3 for the US, and Canada says avoid all travel. This guide sorts the risks by area, from Caracas to the Andes.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/venezuela-safety-by-area-expats-2026/\">Is Venezuela Safe for Expats? An Area Guide 2026</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/venezuela-safety-by-area-expats-2026/",
-      "published": "Fri, 25 Dec 2026 12:18:39 +0000",
+      "title": "Uruguay Drops Visa Rule for Chinese Tourists",
+      "summary": "<p>Uruguay lets Chinese tourists and business visitors in without a visa from 1 January 2027, for up to 90 days plus 90. Americans see no change.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/uruguay-lifts-visa-chinese-tourists-january-2027/\">Uruguay Drops Visa Rule for Chinese Tourists</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/uruguay-lifts-visa-chinese-tourists-january-2027/",
+      "published": "Sat, 26 Dec 2026 05:42:59 +0000",
       "source": "The Rio Times"
     },
     {
-      "title": "Nigeria December Business Mood Rises to 11.6",
-      "summary": "<p>Nigeria’s central bank says business confidence rose to 11.6 points in December from 8.5 and should reach 31.6 by June 2027, though insecurity and taxes weigh.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/nigeria-business-confidence-december-2026/\">Nigeria December Business Mood Rises to 11.6</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/nigeria-business-confidence-december-2026/",
-      "published": "Fri, 25 Dec 2026 12:08:39 +0000",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "summary": "<p>Christmas Day blaze that injured eight others under investigation by local authorities</p><p>At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.</p><p>The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "published": "Sat, 26 Dec 2026 05:27:33 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "NexMetals Raises US$13M for Botswana Mines",
+      "summary": "<p>NexMetals, listed on Nasdaq, raised US$13.3 million to fund first studies of Botswana's Selebi and Selkirk mines. A funding partner is still needed.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/nexmetals-raises-us14-million-for-botswana-copper-nickel/\">NexMetals Raises US$13M for Botswana Mines</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
+      "link": "https://www.riotimesonline.com/nexmetals-raises-us14-million-for-botswana-copper-nickel/",
+      "published": "Sat, 26 Dec 2026 05:23:25 +0000",
       "source": "The Rio Times"
     },
     {
-      "title": "Colombia Quake Fund Orders Contract Review",
-      "summary": "<p>Colombia’s quake fund ordered a full review of its demolition adviser contract after the state watchdog asked it to weigh suspending new work.</p>\n<p>The post <a href=\"https://www.riotimesonline.com/colombia-quake-fund-orders-demolition-contract-review/\">Colombia Quake Fund Orders Contract Review</a> appeared first on <a href=\"https://www.riotimesonline.com\">The Rio Times</a>.</p>",
-      "link": "https://www.riotimesonline.com/colombia-quake-fund-orders-demolition-contract-review/",
-      "published": "Fri, 25 Dec 2026 11:48:07 +0000",
-      "source": "The Rio Times"
+      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 04:53:51 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 04:19:01 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 03:50:18 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 03:31:11 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
+      "summary": "<p><img alt=\"Pauta document.\" src=\"https://fotos.perfil.com/2026/12/23/trim/540/304/pauta-document-2380167.jpg\" /></p>Newly uncovered document reveals how President Javier Milei’s administration discriminates against three media groups. While claiming to have eliminated official advertising, the government has in fact channelled record sums through state-owned companies including YPF and Banco Nación.\n <a href=\"https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/opinion-and-analysis/how-milei-uses-argentinas-state-advertising-budget-to-reward-friends-and-punish-critics.phtml",
+      "published": "Sat, 26 Dec 2026 03:30:00 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Perfil must die!",
+      "summary": "<p><img alt=\"Milei versus Perfil ART\" src=\"https://fotos.perfil.com/2026/12/23/trim/540/304/milei-versus-perfil-art-2380163.jpg\" /></p>There is clear political and economic pressure from President Javier Milei’s government to strangle, and ultimately kill, Editorial Perfil SA. <a href=\"https://www.batimes.com.ar/news/opinion-and-analysis/perfil-must-die.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/opinion-and-analysis/perfil-must-die.phtml",
+      "published": "Sat, 26 Dec 2026 03:28:00 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "‘House in order, Merry Christmas’",
+      "summary": "<p><img alt=\"Milei the Grinch / ART\" src=\"https://fotos.perfil.com/2026/12/23/trim/540/304/milei-the-grinch-art-2380136.jpg\" /></p>President Javier Milei seems to have recognised for almost the first time that violet need not be a synonym of violent. Could it be festive cheer?\n <a href=\"https://www.batimes.com.ar/news/op-ed/house-in-order-merry-christmas.phtml\">Leer más</a>",
+      "link": "https://www.batimes.com.ar/news/op-ed/house-in-order-merry-christmas.phtml",
+      "published": "Sat, 26 Dec 2026 03:01:00 GMT",
+      "source": "Buenos Aires Times"
+    },
+    {
+      "title": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
+      "summary": "<p>\n\t   \t      <img alt=\"President Javier Milei acknowledged the toughest year of his term in his end-of-year message.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112554/100x80/milei.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         President Javier Milei acknowledged Argentina's economic difficulties and softened his tone after the toughest year of his term.</p>",
+      "link": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Sat, 26 Dec 2026 01:42:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Armed group raids Peru border post with Brazil and steals police weapons",
+      "summary": "<p>\n\t   \t      <img alt=\"The San Fernando border post sits in Peru's Amazon region of Loreto, on the border with Brazil.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112552/100x80/frontera-peru.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         About 15 armed people raided a Peruvian border post with Brazil and fled with police weapons after a clash with officers.</p>",
+      "link": "https://en.mercopress.com/2026/12/26/armed-group-raids-peru-border-post-with-brazil-and-steals-police-weapons?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Sat, 26 Dec 2026 01:38:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
+      "summary": "<p>\n\t   \t      <img alt=\"Flooding in Paraguay has left thousands of families displaced from their homes.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112550/100x80/inundaciones-paraguay.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         President Lula ordered a humanitarian mission to Paraguay after El Niño-linked floods left more than 25 people dead.</p>",
+      "link": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Sat, 26 Dec 2026 01:34:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Burnham's Christmas message: Falklands 'will remain British for as long as you wish'",
+      "summary": "<p>\n\t   \t      <img alt=\"British Prime Minister Andy Burnham delivered his Christmas message to the Falkland Islands.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112548/100x80/andy-burnham.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         British Prime Minister Andy Burnham used his Christmas message to the Falklands to reaffirm the UK's commitment to the Islanders' right to self-determination.</p>",
+      "link": "https://en.mercopress.com/2026/12/26/burnham-s-christmas-message-falklands-will-remain-british-for-as-long-as-you-wish?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published": "Sat, 26 Dec 2026 01:30:00 GMT",
+      "source": "MercoPress"
+    },
+    {
+      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      "summary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
+      "link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "published": "Fri, 25 Dec 2026 18:45:39 GMT",
+      "source": "France 24"
     },
     {
       "title": "Trump refuses to rule out military action against Cuba",
@@ -91,13 +182,6 @@
       "source": "France 24"
     },
     {
-      "title": "A Christmas of grief for Venezuela families six months after earthquake",
-      "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 08:46:24 +0000",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
       "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
       "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
@@ -105,32 +189,11 @@
       "source": "France 24"
     },
     {
-      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 08:15:01 +0000",
-      "source": "Al Jazeera"
-    },
-    {
       "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
       "summary": "<p>Street party bands inspired by the classic British music stars have been multiplying in recent years</p><p>The unmistakable two-note bass line from David Bowie and Queen’s Under Pressure filled the auditorium in downtown Rio. But when the drums kicked in, it wasn’t Roger Taylor’s punchy rock beat driving the song – it was a 30-strong percussion section playing baião, a syncopated rhythm from the rural backlands of north-east Brazil.</p><p>“It’s the terror of knowing what this world is about,” vocalist <a href=\"https://www.instagram.com/pelluzzolucas/\">Lucas Pelluzzo</a> roared into his mic as the rhythmists behind him hammered Brazilian snare drums, floor toms and hand repiques with sticks.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos\">Continue reading...</a>",
       "link": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
       "published": "Fri, 25 Dec 2026 08:00:47 GMT",
       "source": "The Guardian"
-    },
-    {
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 06:55:02 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Falkland Islands’ dispute, a barometer of Anglo American relations",
-      "summary": "<p>\n\t   \t      <img alt=\"A June 6, 1982, photo of President Ronald Reagan and Prime Minister Margaret Thatcher meeting in France while the war was ongoing.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112546/100x80/regan-thtcher.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         By Michelle D. Paranzino, Director, Latin America Studies Group; Associate Professor of Strategy & Policy,  - U.S. President Donald Trump, a few weeks ago, announced that he was reviewing the U.S. position on the Falkland Islands – the disputed South Atlantic archipelago claimed by both the United Kingdom and Argentina, where they are known as the Malvinas.aval War College  -</p>",
-      "link": "https://en.mercopress.com/2026/12/25/falkland-islands-dispute-a-barometer-of-anglo-american-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Fri, 25 Dec 2026 06:45:00 GMT",
-      "source": "MercoPress"
     },
     {
       "title": "Best of 2026: ‘Lawrence is karma’: the gangster who became an icon of Modi’s India – podcast",
@@ -147,27 +210,6 @@
       "source": "France 24"
     },
     {
-      "title": "Kicillof and Milei in statistical tie ahead of 2027, Zentrix poll finds",
-      "summary": "<p>\n\t   \t      <img alt=\"Buenos Aires Governor Axel Kicillof and President Javier Milei are in a statistical tie in voting intention for 2027, a new poll shows.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112544/100x80/milei-kicilof.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         A Zentrix Consultora poll shows Buenos Aires Governor Axel Kicillof and President Javier Milei in a statistical tie for 2027.</p>",
-      "link": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:00:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-      "summary": "<p>\n\t   \t      <img alt=\"Rescue teams are working to reach 34 miners trapped underground in Sorata, Bolivia.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112539/100x80/bolivia.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz.</p>",
-      "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:44:00 GMT",
-      "source": "MercoPress"
-    },
-    {
-      "title": "Chile: Thousands protest in Santiago against Anglo American over Mapocho river pollution",
-      "summary": "<p>\n\t   \t      <img alt=\"Demonstrators protested outside Anglo American's offices in Santiago over the Mapocho river pollution.\" height=\"80\" src=\"https://en.mercopress.com/data/cache/noticias/112536/100x80/chile.jpg\" style=\"float: left; margin: 0 12px 6px 0; border: 1px solid #333;\" width=\"100\" />\n\t         Thousands of people protested in Santiago, Chile, against Anglo American over toxic spills from its Los Bronces mine into the Mapocho river.</p>",
-      "link": "https://en.mercopress.com/2026/12/24/chile-thousands-protest-in-santiago-against-anglo-american-over-mapocho-river-pollution?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:42:00 GMT",
-      "source": "MercoPress"
-    },
-    {
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "summary": "<p>One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked</p><p>One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon.</p><p>The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.</p> <a href=\"https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground\">Continue reading...</a>",
       "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
@@ -182,13 +224,6 @@
       "source": "Latin America Reports"
     },
     {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "summary": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
-      "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "published": "Thu, 24 Dec 2026 12:22:21 GMT",
-      "source": "France 24"
-    },
-    {
       "title": "Milei says alignment with US will help Argentina recover Malvinas",
       "summary": "<p><img alt=\"Javier Milei and Pedro Rosemblat.\" src=\"https://fotos.perfil.com/2026/12/24/trim/540/304/javier-milei-and-pedro-rosemblat-2380258.jpg\" /></p>President claims closer ties with Washington give Argentina a much better chance of reclaiming sovereignty over islands in interview with Gelatina's Pedro Rosemblat. <a href=\"https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml\">Leer más</a>",
       "link": "https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml",
@@ -196,39 +231,11 @@
       "source": "Buenos Aires Times"
     },
     {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "<p>Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced </p><p>Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.</p><p>In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.</p> <a href=\"https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "published": "Wed, 23 Dec 2026 22:46:32 GMT",
-      "source": "The Guardian"
-    },
-    {
       "title": "Christmas underwater: 9,000 people evacuated from Argentina floods thus far",
       "summary": "<p>Flooding caused by heavy rains has affected homes and roads in Argentina’s northeast near the borders with Paraguay and Brazil. The provinces of Chaco, Formosa, Corrientes, and Misiones are experiencing the most significant damage, while the National Water Institute of Argentina warns that the flooding will continue advancing toward Santa Fe and Entre Ríos, with […]</p>\n<p>The post <a href=\"https://latinamericareports.com/christmas-underwater-9000-people-evacuated-from-argentina-floods-thus-far/15887/\">Christmas underwater: 9,000 people evacuated from Argentina floods thus far</a> appeared first on <a href=\"https://latinamericareports.com\">Latin America Reports</a>.</p>",
       "link": "https://latinamericareports.com/christmas-underwater-9000-people-evacuated-from-argentina-floods-thus-far/15887/",
       "published": "Wed, 23 Dec 2026 22:12:53 +0000",
       "source": "Latin America Reports"
-    },
-    {
-      "title": "Horacio Verbitsky: ‘Cristina is the candidate. For now, there is nothing else to discuss’",
-      "summary": "<p><img alt=\"Horacio Verbitsky.\" src=\"https://fotos.perfil.com/2026/12/23/trim/540/304/horacio-verbitsky-2380143.jpg\" /></p>Veteran journalist and director of 'El Cohete a la Luna' says ex-president Cristina Fernández de Kirchner still intends to stand as a candidate in next year’s election and rules out her backing a run by Axel Kicillof for president. Looking ahead to next year, he warns that while Javier Milei has strengthened his position in Congress, the main economic risk facing his administration is deflation.\n <a href=\"https://www.batimes.com.ar/news/argentina/horacio-verbitsky-cristina-is-the-candidate-for-now-there-is-nothing-else-to-discuss.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/horacio-verbitsky-cristina-is-the-candidate-for-now-there-is-nothing-else-to-discuss.phtml",
-      "published": "Wed, 23 Dec 2026 19:10:10 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Argentina turns to China swap as Caputo seeks 2027 debt funding",
-      "summary": "<p><img alt=\"Economy Minister Luis Caputo.\" src=\"https://fotos.perfil.com/2026/12/23/trim/540/304/economy-minister-luis-caputo-2380086.jpg\" /></p>Economy Minister Luis Caputo confirms US$1.8-billion drawdown from Argentina’s currency swap with China to help meet January debt payments, insists 2027 financing needs are covered.  <a href=\"https://www.batimes.com.ar/news/economy/argentina-turns-to-china-swap-as-caputo-seeks-2027-debt-funding.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/economy/argentina-turns-to-china-swap-as-caputo-seeks-2027-debt-funding.phtml",
-      "published": "Wed, 23 Dec 2026 17:29:41 GMT",
-      "source": "Buenos Aires Times"
-    },
-    {
-      "title": "Milei backs Santilli for Buenos Aires Province as 2027 line-ups take shape",
-      "summary": "<p><img alt=\"Javier Milei and Diego Santilli STOCK\" src=\"https://fotos.perfil.com/2025/10/21/trim/540/304/javier-milei-and-diego-santilli-stock-2122362.jpg\" /></p>President endorses former PRO politician as La Libertad Avanza's candidate for governor; Opposition figures Victoria Tolosa Paz and Leandro Santoro announce intentions to contest provincial and City elections on Peronist tickets.\n <a href=\"https://www.batimes.com.ar/news/argentina/milei-backs-santilli-for-buenos-aires-province-as-2027-line-ups-take-shape.phtml\">Leer más</a>",
-      "link": "https://www.batimes.com.ar/news/argentina/milei-backs-santilli-for-buenos-aires-province-as-2027-line-ups-take-shape.phtml",
-      "published": "Wed, 23 Dec 2026 16:37:23 GMT",
-      "source": "Buenos Aires Times"
     },
     {
       "title": "Argentina court finds Maradona doctors guilty over football legend’s 2020 death",
@@ -271,13 +278,6 @@
       "link": "https://insightcrime.org/news/gamechangers-2026-year-review/",
       "published": "Mon, 21 Dec 2026 09:00:00 +0000",
       "source": "InSight Crime"
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 19:07:20 GMT",
-      "source": "BBC News"
     },
     {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -337,15 +337,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-11 06:01",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 68,
-      "incidents": 40,
-      "bovespa": 165566.44,
-      "brl_czk": null
-    },
     {
       "date": "2026-12-11 22:44",
       "threat_level": "HIGH",
@@ -606,6 +597,15 @@
       "incidents": 40,
       "bovespa": 166987.44,
       "brl_czk": 4.054
+    },
+    {
+      "date": "2026-12-26 06:01",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 72,
+      "incidents": 40,
+      "bovespa": 166987.44,
+      "brl_czk": 4.054
     }
   ],
   "locations": [
@@ -622,13 +622,6 @@
       "lon": -58.3816,
       "name_cs": "Buenos Aires",
       "name_en": "Buenos Aires"
-    },
-    {
-      "key": "Santiago",
-      "lat": -33.4489,
-      "lon": -70.6693,
-      "name_cs": "Santiago",
-      "name_en": "Santiago"
     },
     {
       "key": "Lima",
@@ -671,6 +664,13 @@
       "lon": -57.5759,
       "name_cs": "Asunción",
       "name_en": "Asunción"
+    },
+    {
+      "key": "Montevideo",
+      "lat": -34.9011,
+      "lon": -56.1645,
+      "name_cs": "Montevideo",
+      "name_en": "Montevideo"
     },
     {
       "key": "Amazon",
@@ -764,6 +764,14 @@
       "auto": true
     },
     {
+      "key": "Iran",
+      "lat": 32.4,
+      "lon": 53.7,
+      "name_cs": "Írán",
+      "name_en": "Iran",
+      "auto": true
+    },
+    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
@@ -796,14 +804,6 @@
       "auto": true
     },
     {
-      "key": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "name_cs": "Nigérie",
-      "name_en": "Nigeria",
-      "auto": true
-    },
-    {
       "key": "Peru",
       "lat": -9.2,
       "lon": -75.0,
@@ -821,26 +821,26 @@
     }
   ],
   "location_counts": {
-    "Brasilia": 164,
+    "Brasilia": 165,
     "Sao Paulo": 39,
     "Rio de Janeiro": 34,
-    "Buenos Aires": 162,
+    "Buenos Aires": 163,
     "Santiago": 137,
-    "Lima": 111,
-    "Bogota": 164,
-    "Caracas": 151,
-    "Quito": 121,
-    "La Paz": 82,
-    "Asuncion": 69,
-    "Washington": 164,
-    "New York": 1,
+    "Lima": 112,
+    "Bogota": 165,
+    "Caracas": 152,
+    "Quito": 122,
+    "La Paz": 83,
+    "Asuncion": 70,
+    "Washington": 165,
+    "New York": 2,
     "Texas": 1,
     "Colorado": 1,
-    "Kanada": 3,
+    "Kanada": 1,
     "Mexiko": 1,
-    "Venezuela": 5,
-    "Brazílie": 4,
-    "Argentina": 8,
+    "Venezuela": 2,
+    "Brazílie": 8,
+    "Argentina": 5,
     "Ukrajina": 1,
     "Rusko": 1,
     "Pákistán": 1,
@@ -848,9 +848,9 @@
     "Paříž": 1,
     "Madrid": 1,
     "Peru": 3,
-    "Bolívie": 3,
-    "Montevideo": 93,
-    "Falklands": 87,
+    "Bolívie": 1,
+    "Montevideo": 94,
+    "Falklands": 88,
     "Ohio": 1,
     "Michigan": 3,
     "Severní Karolína": 1,
@@ -858,9 +858,9 @@
     "Maine": 1,
     "Indie": 1,
     "Atacama": 29,
-    "Beijing": 60,
+    "Beijing": 61,
     "Čína": 2,
-    "Amazon": 103,
+    "Amazon": 104,
     "Medellin": 11,
     "Tchaj-wan": 1,
     "Řím": 1,
@@ -869,7 +869,7 @@
     "Berlín": 1,
     "Panama": 38,
     "Austrálie": 1,
-    "Izrael": 1,
+    "Izrael": 2,
     "Detroit": 1,
     "Etiopie": 1,
     "Nigérie": 1,
@@ -884,7 +884,7 @@
     "Atlanta": 1,
     "Georgetown": 16,
     "Kalifornie": 1,
-    "Cuba": 64,
+    "Cuba": 65,
     "Egypt": 1,
     "San Francisco": 1,
     "SAE": 1,
@@ -912,17 +912,9 @@
     "key": "Brasilia",
     "name_cs": "Brasília",
     "name_en": "Brasília",
-    "count": 164
+    "count": 165
   },
   "archive": [
-    {
-      "date": "2026-12-19 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Jižní Ameriku zasahují extrémní klimatické jevy v podobě ničivých záplav a sesuvů půdy, zejména v Peru a Paraguayi. Mezitím pokračují politické a bezpečnostní otřesy, včetně Mezinárodního trestního soudu vydávajícího zatykače ve Venezuele a bezpečnostních krizí v Kolumbii a Hondurasu, zatímco Argentina získala prodloužení swapové linky od USA pod vedením prezidenta Mileie.",
-      "security_status_en": "South America is hit by extreme weather events including devastating floods and landslides, notably in Peru and Paraguay. Political and security turbulence continues alongside the ICC issuing warrants related to Venezuela and security crises in Colombia and Honduras, while Argentina secured a US currency swap renewal under President Milei.",
-      "forecast_cs": "V následujících dnech se očekává vyhodnocení dopadů nouzového stavu způsobeného záplavami v Peru a reakce trhů na politický vývoj v Argentině po zajištění americké finanční pomoci.",
-      "forecast_en": "Over the coming days, markets will monitor the fallout from emergency floods in Peru and gauge economic reactions to Argentina's secured US financial backing."
-    },
     {
       "date": "2026-12-19 11:18",
       "threat_level": "HIGH",
@@ -1026,6 +1018,14 @@
       "security_status_en": "South America is severely impacted by extreme El Niño weather patterns, triggering catastrophic floods, deadly mudslides, and dozens of casualties across Peru, Bolivia, Ecuador, and Argentina. Geopolitical tensions are escalating around Venezuela and Cuba amid aggressive US foreign policy postures and threats of military intervention. Meanwhile, Argentina's economic distress and political maneuvering ahead of the 2027 elections continue to strain debt sustainability and social stability.",
       "forecast_cs": "V nejbližších dnech se očekává pokračování záchranných prací v oblastech postižených záplavami v Andách a Jižním kuželu a zvýšené napětí kolem americké politiky vůči Kubě a Venezuele.",
       "forecast_en": "Over the coming days, rescue operations in flood-affected regions of the Andes and Southern Cone will continue, accompanied by heightened diplomatic and security friction regarding US policy toward Cuba and Venezuela."
+    },
+    {
+      "date": "2026-12-26 06:01",
+      "threat_level": "HIGH",
+      "security_status_cs": "Jižní Ameriku ochromují extrémní projevy jevu El Niño, které způsobují ničivé záplavy a sesuvy půdy v Ekvádoru, Peru, Bolívii a Argentině a si vyžádaly desítky obětí. Politické napětí roste kvůli argentinskému prezidentovi Mileimu, který čelí kritice za využívání státní reklamy k potlačování opozičních médií, zatímco Washington vyhostuje rétoriku vůči Kubě.",
+      "security_status_en": "South America is paralyzed by extreme El Niño weather events causing devastating floods and landslides in Ecuador, Peru, Bolivia, and Argentina, resulting in dozens of deaths. Political tensions are mounting as Argentine President Milei faces scrutiny for utilizing state advertising to suppress critical media, while Washington escalates aggressive rhetoric toward Cuba.",
+      "forecast_cs": "V nejbližších dnech budou pokračovat rozsáhlé záchranné operace v oblastech zasažených záplavami v Andách a Jižním kuželu, přičemž na povrch vystoupí dopady extrémního počasí na regionální infrastrukturu.",
+      "forecast_en": "Over the coming days, large-scale rescue operations will continue in flood-hit areas across the Andes and Southern Cone, with the impacts of extreme weather on regional infrastructure becoming more apparent."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 7× HIGH.",
@@ -1042,8 +1042,8 @@
       "cached": false
     },
     "usdbrl": {
-      "value": 5.6474,
-      "date": "2026-12-25",
+      "value": 5.6487,
+      "date": "2026-12-26",
       "cached": false
     }
   },
