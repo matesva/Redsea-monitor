@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T02:16",
+ "updated": "2026-12-27T01:26",
  "band": {
   "7": 2.0,
   "30": 5.0
  },
- "signals_total": 603,
+ "signals_total": 612,
  "summary": {
   "7": {
    "ALL": {
-    "n": 554,
-    "ok": 247,
+    "n": 555,
+    "ok": 248,
     "avg": -0.57
    },
    "BUY": {
@@ -18,9 +18,9 @@
     "avg": -0.37
    },
    "SELL": {
-    "n": 80,
-    "ok": 49,
-    "avg": -1.41
+    "n": 81,
+    "ok": 50,
+    "avg": -1.39
    },
    "HOLD": {
     "n": 276,
@@ -30,14 +30,14 @@
   },
   "30": {
    "ALL": {
-    "n": 366,
-    "ok": 155,
-    "avg": -4.98
+    "n": 368,
+    "ok": 156,
+    "avg": -4.92
    },
    "BUY": {
-    "n": 128,
-    "ok": 43,
-    "avg": -4.79
+    "n": 129,
+    "ok": 44,
+    "avg": -4.71
    },
    "SELL": {
     "n": 52,
@@ -45,9 +45,9 @@
     "avg": -6.15
    },
    "HOLD": {
-    "n": 186,
+    "n": 187,
     "ok": 70,
-    "avg": -4.78
+    "avg": -4.72
    }
   }
  },
@@ -102,14 +102,14 @@
   },
   "Čína a Asie": {
    "7": {
-    "n": 97,
-    "ok": 47,
-    "avg": -1.37
+    "n": 98,
+    "ok": 48,
+    "avg": -1.36
    },
    "30": {
-    "n": 68,
-    "ok": 34,
-    "avg": -8.09
+    "n": 69,
+    "ok": 35,
+    "avg": -7.89
    }
   },
   "Japonsko": {
@@ -119,9 +119,9 @@
     "avg": -0.23
    },
    "30": {
-    "n": 35,
+    "n": 36,
     "ok": 15,
-    "avg": -3.4
+    "avg": -3.15
    }
   },
   "Jižní Amerika": {
@@ -138,6 +138,131 @@
   }
  },
  "signals": [
+  {
+   "monitor": "Rudé moře",
+   "sector": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
+   "action": "HOLD",
+   "date": "2026-12-26",
+   "tickers": [
+    "VOLV-B.ST",
+    "BMW.DE"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Evropa",
+   "sector": "Energetika (TotalEnergies, Shell, RWE)",
+   "action": "HOLD",
+   "date": "2026-12-26",
+   "tickers": [
+    "SHEL",
+    "TTE.PA"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Evropa",
+   "sector": "Automobilový průmysl (Volkswagen, BMW, Stellantis)",
+   "action": "HOLD",
+   "date": "2026-12-26",
+   "tickers": [
+    "BMW.DE"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Blízký východ",
+   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
+   "action": "BUY",
+   "date": "2026-12-26",
+   "tickers": [
+    "CVX"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Široký japonský akciový trh (Nikkei 225 ETF)",
+   "action": "BUY",
+   "date": "2026-12-26",
+   "tickers": [
+    "^N225"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Technologie (Sony, SoftBank)",
+   "action": "HOLD",
+   "date": "2026-12-26",
+   "tickers": [
+    "6758.T",
+    "9984.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
+   "action": "HOLD",
+   "date": "2026-12-26",
+   "tickers": [
+    "^BVSP",
+    "EWZ"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
+   "action": "BUY",
+   "date": "2026-12-26",
+   "tickers": [
+    "SCCO",
+    "SQM",
+    "FCX"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
+   "action": "BUY",
+   "date": "2026-12-26",
+   "tickers": [
+    "JBS",
+    "BG",
+    "CSAN"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
   {
    "monitor": "USA",
    "sector": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
@@ -828,8 +953,8 @@
    "tickers": [
     "^N225"
    ],
-   "ret7": null,
-   "ok7": null,
+   "ret7": -0.39,
+   "ok7": true,
    "ret30": null,
    "ok30": null
   },
@@ -1007,6 +1132,20 @@
   },
   {
    "monitor": "Jižní Amerika",
+   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
+   "action": "SELL",
+   "date": "2026-12-16",
+   "tickers": [
+    "^BVSP",
+    "EWZ"
+   ],
+   "ret7": 3.55,
+   "ok7": false,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
    "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
    "action": "HOLD",
    "date": "2026-12-16",
@@ -1016,20 +1155,6 @@
     "FCX"
    ],
    "ret7": 5.69,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Brazilský akciový trh (Bovespa, EWZ ETF)",
-   "action": "SELL",
-   "date": "2026-12-16",
-   "tickers": [
-    "^BVSP",
-    "EWZ"
-   ],
-   "ret7": 3.55,
    "ok7": false,
    "ret30": null,
    "ok30": null
@@ -1145,135 +1270,6 @@
     "7011.T"
    ],
    "ret7": 7.48,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Jižní Amerika",
-   "sector": "Těžba kovů: měď a lithium (Southern Copper, SQM, Freeport)",
-   "action": "BUY",
-   "date": "2026-12-15",
-   "tickers": [
-    "SCCO",
-    "SQM",
-    "FCX"
-   ],
-   "ret7": 5.28,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Ropa a Plyn (např. Shell, BP, Chevron)",
-   "action": "BUY",
-   "date": "2026-12-14",
-   "tickers": [
-    "SHEL",
-    "BP",
-    "CVX"
-   ],
-   "ret7": 2.9,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "USA",
-   "sector": "Technologický sektor (Apple, Microsoft, Nvidia)",
-   "action": "HOLD",
-   "date": "2026-12-14",
-   "tickers": [
-    "NVDA",
-    "AAPL",
-    "MSFT"
-   ],
-   "ret7": 8.12,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Evropa",
-   "sector": "Energetika (TotalEnergies, Shell, RWE)",
-   "action": "BUY",
-   "date": "2026-12-14",
-   "tickers": [
-    "SHEL",
-    "TTE.PA"
-   ],
-   "ret7": 2.91,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Blízký východ",
-   "sector": "Ropa a plyn (Chevron, ExxonMobil)",
-   "action": "BUY",
-   "date": "2026-12-14",
-   "tickers": [
-    "CVX"
-   ],
-   "ret7": 3.76,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Japonské akcie (Nikkei 225 ETF)",
-   "action": "BUY",
-   "date": "2026-12-14",
-   "tickers": [
-    "^N225"
-   ],
-   "ret7": 4.7,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Obranný průmysl (Lockheed Martin, RTX, Mitsubishi Heavy)",
-   "action": "HOLD",
-   "date": "2026-12-14",
-   "tickers": [
-    "LMT",
-    "RTX",
-    "7011.T"
-   ],
-   "ret7": 4.51,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Japonsko",
-   "sector": "Technologie (Sony, SoftBank)",
-   "action": "BUY",
-   "date": "2026-12-14",
-   "tickers": [
-    "6758.T",
-    "9984.T"
-   ],
-   "ret7": 14.61,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
-   "action": "BUY",
-   "date": "2026-12-13",
-   "tickers": [
-    "MAERSK-B.CO",
-    "HLAG.DE",
-    "ZIM"
-   ],
-   "ret7": 4.3,
    "ok7": true,
    "ret30": null,
    "ok30": null
