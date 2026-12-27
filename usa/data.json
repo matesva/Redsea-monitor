@@ -1,32 +1,41 @@
 {
-  "last_updated": "2026-12-26T12:13:07Z",
+  "last_updated": "2026-12-27T06:00:07Z",
   "assessment": {
-    "threat_level": "MEDIUM",
-    "sentiment_score": 45,
-    "security_status_cs": "V USA nadále rezonují politické spory kolem migrační politiky, napětí ve vztazích s Kubou a přípravy na střet administrativy s Federálním rezervním systémem kvůli sazbám. Na technologické a tržní scéně mezitím roste důraz na kybernetickou bezpečnost a exportní kontroly polovodičů vůči Číně.",
-    "security_status_en": "Political disputes over immigration enforcement, escalating tensions with Cuba, and preparations for a clash between the administration and the Federal Reserve over interest rates continue to shape the US landscape. Meanwhile, the tech and market scenes are placing an increased emphasis on cybersecurity and semiconductor export controls targeting China.",
+    "threat_level": "HIGH",
+    "sentiment_score": 68,
+    "security_status_cs": "Napětí mezi USA a Kubou eskaluje kvůli vojenským přesunům a výhružkám z Bílého domu, což vyvolává obavy zákonodárců z nekonstitučního postupu. Současně Kongres neprošel obranný zákon, což komplikuje výplatu vojenských bonusů uprostřed rostoucích výdajů na obranu. Vnitrostátní situaci ovlivňují také imigrační spory, legislativní debaty o úvěrech a pokračující politické manévry před nadcházejícími volebními cykly.",
+    "security_status_en": "US-Cuba tensions are escalating due to military movements and threats from the White House, prompting bipartisan warnings from lawmakers over unconstitutional action. Concurrently, Congress recessed without passing the defense bill, leaving military bonuses in limbo amid rising defense spending pressures. Domestic stability is further tested by ongoing immigration controversies, proposed credit card interest rate debates, and political maneuvering ahead of future election cycles.",
     "president_comments": [
       {
-        "topic_cs": "Pokročilé čipy a exportní kontroly",
-        "topic_en": "Advanced Chips and Export Controls",
-        "statement_cs": "Prezident Trump oznámil, že podepíše legislativu omezující přístup Číny k pokročilým americkým výpočetním čipům, přičemž hodlá využít prezidentskou diskreční pravomoc.",
-        "statement_en": "President Trump stated that he will sign legislation restricting China's access to advanced U.S. computing chips while using presidential discretion.",
-        "comment_cs": "Toto opatření udržuje vysoké geopolitické napětí v technologickém sektoru a může ovlivnit globální dodavatelské řetězce polovodičů.",
-        "comment_en": "This measure maintains high geopolitical tension in the tech sector and could impact global semiconductor supply chains.",
+        "topic_cs": "Eskalace vůči Kubě",
+        "topic_en": "Escalation against Cuba",
+        "statement_cs": "Prezident Trump eskaluje hrozby vojenské akce proti Kubě, což doprovázejí nové přesuny amerických vojenských sil do blízkosti ostrova.",
+        "statement_en": "President Trump is escalating threats of military action against Cuba, accompanied by new deployments of U.S. military assets near the island.",
+        "comment_cs": "Rostoucí geopolitické napětí v Karibiku zvyšuje nervozitu na trzích a vyvolává odpor zákonodárců z obou stran.",
+        "comment_en": "Rising geopolitical tension in the Caribbean increases market nervousness and draws bipartisan legislative pushback.",
         "market_impact": "NEGATIVE",
-        "source": "NPR",
-        "date": "2026-12-26T12:13:06Z"
+        "source": "Newsweek",
+        "date": "2026-12-27T06:00:07Z"
       },
       {
-        "topic_cs": "Vánoční přání a politické stížnosti",
-        "topic_en": "Christmas Greetings and Political Grievances",
-        "statement_cs": "V příspěvku k svátkům poslal prezident Trump vřelá vánoční přání, ale současně ventiloval politické stížnosti a kritizoval kriminálníky.",
-        "statement_en": "In a holiday post, President Trump sent warm Christmas wishes while also venting political grievances and blasting criminals.",
-        "comment_cs": "Výrok podtrhuje pokračující ostrou rétoriku vůči politickým oponentům, což udržuje polarizovanou domácí atmosféru.",
-        "comment_en": "The statement underscores ongoing sharp rhetoric against political opponents, maintaining a polarized domestic atmosphere.",
+        "topic_cs": "Omezení přístupu k čipům pro Čínu",
+        "topic_en": "China Chip Access Restrictions",
+        "statement_cs": "Prezident Trump oznámil, že podepíše zákon omezující přístup Číny k pokročilým čipům.",
+        "statement_en": "President Trump stated that he will sign a bill restricting China's chip access.",
+        "comment_en": "This measure further solidifies technological decoupling, impacting semiconductor supply chains and tech equities.",
         "market_impact": "NEUTRAL",
         "source": "CBS News",
-        "date": "2026-12-26T12:13:06Z"
+        "date": "2026-12-27T06:00:07Z"
+      },
+      {
+        "topic_cs": "Úpravy výjimek v programu Medicaid",
+        "topic_en": "Medicaid Exemption Rules",
+        "statement_cs": "Administrativa prezidenta Trumpa podala odvolání proti rozhodnutí týkajícímu se pracovních výjimek v programu Medicaid, které právě vstupují v platnost.",
+        "statement_en": "The Trump administration filed an appeal against a ruling concerning Medicaid work exemptions as the new rules take effect.",
+        "comment_en": "Changes to social welfare programs could impact consumer confidence and the healthcare sector.",
+        "market_impact": "NEUTRAL",
+        "source": "Newsweek",
+        "date": "2026-12-27T06:00:07Z"
       }
     ],
     "recommendations": [
@@ -34,78 +43,253 @@
         "sector_cs": "Široký americký akciový trh (S&P 500 ETF, např. VOO, SPY)",
         "sector_en": "US Broad Equity Market (S&P 500 ETFs, e.g. VOO, SPY)",
         "action": "HOLD",
-        "reason_cs": "Trhy vykazují odolnost, avšak blížící se střety s Fedem a geopolitické třenice vyžadují opatrnost bez nutnosti unáhlených výprodejů.",
-        "reason_en": "Markets show resilience, but approaching clashes with the Fed and geopolitical friction warrant caution without hasty sell-offs."
+        "reason_cs": "Trhy čelí geopolitickému napětí a nejasnostem kolem rozpočtu, což doporučuje opatrnost a setrvání v pozicích.",
+        "reason_en": "Markets face geopolitical tensions and budgetary uncertainties, warranting caution and holding current positions."
       },
       {
         "sector_cs": "Státní dluhopisy USA (Treasuries)",
         "sector_en": "US Treasuries",
-        "action": "HOLD",
-        "reason_cs": "Očekávané utahování měnové politiky Fedu a tlaky na úrokové sazby drží výnosy dluhopisů v nejistém pásmu.",
-        "reason_en": "Expected Fed monetary tightening and interest rate pressures keep bond yields in an uncertain band."
+        "action": "BUY",
+        "reason_cs": "Zvýšená geopolitická rizika a nejistota nahrávají bezpečním aktivům, jako jsou americké vládní dluhopisy.",
+        "reason_en": "Elevated geopolitical risks and uncertainty favor safe-haven assets such as U.S. government bonds."
       },
       {
         "sector_cs": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
         "sector_en": "Defense Industry (RTX, Lockheed Martin, Northrop Grumman)",
         "action": "BUY",
-        "reason_cs": "Zvýšené mezinárodní napětí a rozpočtové zatížení Pentagonu zajišťují stabilní poptávku po obranných technologiích.",
-        "reason_en": "Heightened international tensions and Pentagon budget pressures ensure steady demand for defense technologies."
+        "reason_cs": "Eskalující vojenská rétorika vůči Kubě a globální bezpečnostní hrozby podporují poptávku po obranných kontraktech.",
+        "reason_en": "Escalating military rhetoric toward Cuba and global security threats support demand for defense contracts."
       },
       {
         "sector_cs": "Banky a finanční sektor (JPMorgan, Bank of America, Goldman Sachs)",
         "sector_en": "Banks & Financials (JPMorgan, Bank of America, Goldman Sachs)",
         "action": "HOLD",
-        "reason_cs": "Finanční instituce čelí regulačnímu tlaku a politickým debatám ohledně krypto-investic, což doporučuje vyčkávací postoj.",
-        "reason_en": "Financial institutions face regulatory scrutiny and political debates regarding crypto investments, suggesting a wait-and-see stance."
+        "reason_cs": "Návrhy na regulaci úrokových sazeb kreditních karet ze strany politické scény vyvolávají obavy Wall Streetu.",
+        "reason_en": "Political proposals targeting credit card interest rates raise concerns and regulatory risks for Wall Street."
       },
       {
         "sector_cs": "Technologický sektor (Apple, Microsoft, Nvidia)",
         "sector_en": "Technology Sector (Apple, Microsoft, Nvidia)",
         "action": "HOLD",
-        "reason_cs": "Nové exportní kontroly čipů vůči Číně a regulace AI představují krátkodobá rizika pro technologické giganty.",
-        "reason_en": "New chip export controls targeting China and AI regulations pose short-term risks for tech giants."
+        "reason_cs": "Přísnější restrikce vůči Číně a tlaky na dodavatelské řetězce vyvažují silnou poptávku po inovacích.",
+        "reason_en": "Stricter China restrictions and supply chain pressures balance out strong underlying innovation demand."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "Domácí tituly na pražské burze jsou vůči aktuálním americkým politickým a obchodním třenicím primárně imunní, vyčkávají na lokální makrodata.",
-        "reason_en": "Domestic titles on the Prague Stock Exchange remain largely immune to current US political and trade friction, waiting for local macro data."
+        "reason_cs": "Domácí tituly zůstávají vůči americkým geopolitickým šokům relativně imunní, avšak celková globální nálada omezuje růst.",
+        "reason_en": "Domestic stocks remain relatively insulated from US geopolitical shocks, though broader global sentiment limits growth."
       }
     ],
-    "forecast_cs": "V následujících dnech lze očekávat pokračující politické manévry ohledně prezidentského nástupnictví v roce 2028 a přípravy na střety mezi Bílým domem a Fedem.",
-    "forecast_en": "In the coming days, continuing political maneuvers regarding the 2028 presidential succession and preparations for clashes between the White House and the Fed can be expected.",
-    "forecast_review_cs": "Žádná předchozí předpověď k vyhodnocení.",
-    "forecast_review_en": "No previous forecast to evaluate."
+    "forecast_cs": "V nejbližších dnech lze očekávat další diplomatické i vojenské manévry v okolí Kuby a politické přestřelky v Kongresu ohledně obranného rozpočtu.",
+    "forecast_en": "Over the coming days, further diplomatic and military maneuvering around Cuba and political clashes in Congress over the defense budget can be expected.",
+    "forecast_review_cs": "Předchozí předpověď o politických manévrech ohledně prezidentského nástupnictví a střetech s Fedem byla potvrzena pokračujícími debatami v Kongresu a aktivitami politiků.",
+    "forecast_review_en": "The previous forecast regarding political maneuvers on presidential succession and clashes with the Fed was confirmed by ongoing congressional debates and political activities."
   },
   "articles": [
     {
-      "title": "Trump DOJ Dealt Blow as Judge Tosses Anti-ICE Protest Convictions",
-      "summary": "The Trump Justice Department suffered a setback after a judge tossed two anti-ICE protest convictions and ordered a new trial.",
-      "link": "https://www.newsweek.com/trump-doj-dealt-blow-as-judge-tosses-anti-ice-protest-convictions-12874879",
-      "published": "Sat, 26 Dec 2026 07:02:30 -0500",
+      "title": "Map Shows US Military Presence Around Cuba",
+      "summary": "A map shows existing U.S. military presence near Cuba as Donald Trump's threats of an invasion escalate.",
+      "link": "https://www.newsweek.com/map-shows-us-military-presence-around-cuba-12876267",
+      "published": "Sat, 26 Dec 2026 23:43:03 -0500",
       "source": "Newsweek"
     },
     {
-      "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-      "summary": "<p>Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking</p><p>We are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list. Politicians will collect gongs for being loyal and possibly never having done anything worthy of notice. Career civil servants will be honoured for being career civil servants. A lifetime achievement for mediocrity.</p><p>So in a break with tradition, this column wants to honour those people who have done the most to make the world a better place in 2026. Welcome to my end-of-year awards.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
-      "published": "Sat, 26 Dec 2026 12:00:22 GMT",
-      "source": "The Guardian"
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "published": "Sat, 26 Dec 2026 23:25:20 -0500",
+      "source": "NPR"
     },
     {
-      "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-      "summary": "<p>Fox News and Wall Street Journal have ramped up attacks on vice-president  – could that open the door to Marco Rubio?</p><p>Danny Boyle’s <a href=\"https://www.theguardian.com/film/2026/sep/02/ink-review-danny-boyle-jack-oconnell\">new film Ink</a>, a drama about Rupert Murdoch’s first year as owner of Britain’s Sun newspaper, includes a scene in which the Australian media entrepreneur tells his editor Larry Lamb: “Might need to move pieces around. As we expand; keep things fresh.”</p><p>Fifty-seven years after acquiring the Sun and turning it into Fleet Street’s bestselling newspaper, and 30 years after launching the US cable network <a href=\"https://www.theguardian.com/media/fox-news\">Fox News</a>, Murdoch is still looking to move pieces around. This time on the chessboard of the Republican party.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-      "published": "Sat, 26 Dec 2026 12:00:21 GMT",
-      "source": "The Guardian"
+      "title": "Military Bonuses in Limbo After Congress Fails to Pass Defense Bill",
+      "summary": "Service members will continue to be paid, but bonuses and are in limbo after Congress recessed without passing the Defense BIll.",
+      "link": "https://www.newsweek.com/military-bonuses-in-limbo-after-congress-fails-to-pass-defense-bill-12876395",
+      "published": "Sat, 26 Dec 2026 23:16:10 -0500",
+      "source": "Newsweek"
     },
     {
-      "title": "The identity thief may be after your 401(k), not your credit card",
-      "summary": "An unfamiliar bank account linked to your 401(k) could be the first red flag of retirement fraud. Kurt \"CyberGuy\" Knutsson shares warning signs to check.",
-      "link": "https://www.foxnews.com/tech/identity-thief-may-after-your-401k-not-your-credit-card",
-      "published": "Sat, 26 Dec 2026 06:34:29 -0500",
+      "title": "US raises pressure on Cuba amid signs of possible military action",
+      "summary": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen U.S. Air Force tankers flew to Florida on Friday and Saturday, according to a report by the Miami Herald. This...",
+      "link": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+      "published": "Sun, 27 Dec 2026 03:34:16 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "U.S. lawmakers warn Trump against military action in Cuba",
+      "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+      "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+      "published": "Sat, 26 Dec 2026 22:04:37 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+      "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+      "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+      "published": "Sat, 26 Dec 2026 21:42:33 -0500",
       "source": "Fox News"
+    },
+    {
+      "title": "Greg Abbott Accused of Election Delays for 1.9M Texans Following Midterms",
+      "summary": "Texas Democrats accuse Governor Greg Abbott of delaying two Senate elections, leaving nearly 1.9 million residents unrepresented.",
+      "link": "https://www.newsweek.com/greg-abbott-special-election-senate-seats-12876227",
+      "published": "Sat, 26 Dec 2026 21:13:00 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+      "summary": "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says.",
+      "link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+      "published": "Sat, 26 Dec 2026 20:04:09 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+      "summary": "New York State Sen. Cordell Cleare faces a Manhattan Supreme Court suit alleging $56,500 in back rent and denied access to her rent-stabilized apartment.",
+      "link": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+      "published": "Sat, 26 Dec 2026 19:30:55 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+      "summary": "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people who were taken hostage in Hamas’ attack on Oct. 7, 2023, which sparked the...",
+      "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+      "published": "Sun, 27 Dec 2026 00:23:35 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "Three children are among four killed in stabbing at apartment in Florida",
+      "summary": "<p>A man attempted to kill his family and himself on Saturday morning before calling 911, police said</p><p>A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured.</p><p>Police identified the suspect as Jonathan Gilmore Haight, 38, who had self-inflicted stab wounds and was in intensive care in critical condition.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+      "published": "Sun, 27 Dec 2026 00:11:41 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Trump Challenges Medicaid Exemptions as New Rules Take Effect",
+      "summary": "The Trump administration filed an appeal against a ruling concerning Medicaid work exemptions as the rules are set to take effect.",
+      "link": "https://www.newsweek.com/trump-challenges-medicaid-exemptions-as-new-rules-take-effect-12875898",
+      "published": "Sat, 26 Dec 2026 18:51:24 -0500",
+      "source": "Newsweek"
+    },
+    {
+      "title": "12/26: CBS Weekend News",
+      "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+      "link": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+      "published": "Sat, 26 Dec 2026 18:30:00 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+      "summary": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States after a U.S. Navy warship was spotted off the coast of Cuba Christmas Eve.",
+      "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+      "published": "Sat, 26 Dec 2026 18:27:44 -0500",
+      "source": "Fox News"
+    },
+    {
+      "title": "Texas state Rep. wins reelection by 5 votes after recount",
+      "summary": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to further contest the results.   Collin County Judge Chris Hill announced the results in a post on social platform X on Tuesday which showed...",
+      "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
+      "published": "Sat, 26 Dec 2026 23:14:56 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "summary": "<p>Republicans and Democrats warn that war without congressional approval would be illegal as country poses no threat</p><p>After Donald Trump hinted on Christmas Eve that US military action against Cuba could be imminent, the specter of another foreign conflict has drawn backlash from legislators in both major parties.</p><p>The US has <a href=\"https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump\">deployed</a> hundreds of troops to Guantánamo Bay, a military base at the south-east end of Cuba. The Pentagon described the troop movements as routine, but the move has heightened concerns about another US military intervention, 12 months after the US raid on Venezuela and 10 months into its war on Iran.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "published": "Sat, 26 Dec 2026 22:47:40 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Three people die in ICE custody in December, marking grim record",
+      "summary": "<p>Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention</p><p>Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record.</p><p>Two men, Wilmer Omar Rivera Yáñez and Ricardo Rojas Morales, died on 18 December, while a third man, Silvestre León Mateo, died on 21 December, Immigration and Customs Enforcement (<a href=\"https://www.theguardian.com/us-news/ice-us-immigration-and-customs-enforcement\">ICE</a>) reported.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "published": "Sat, 26 Dec 2026 22:44:23 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Cornyn launches a Substack as he prepares to exit Senate",
+      "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we approach a new year, and I approach a new life post-Senate and post-politics, I am thinking about occasionally writing here...",
+      "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+      "published": "Sat, 26 Dec 2026 22:00:15 +0000",
+      "source": "The Hill"
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "published": "Sat, 26 Dec 2026 21:04:40 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+      "summary": "The Trump administration asked that the case be steered away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
+      "link": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+      "published": "Sat, 26 Dec 2026 21:00:01 +0000",
+      "source": "Washington Post"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "Sat, 26 Dec 2026 18:30:00 GMT",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "summary": "<p>Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’</p><p>Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender <a href=\"https://www.theguardian.com/us-news/jeffrey-epstein\">Jeffrey Epstein</a>, with California congressman Robert Garcia accusing the Trump administration of signaling “a clear intent to double down on its illegal White House cover-up”.</p><p>Garcia, who will serve as head of the powerful House Oversight Committee after 3 January, when Democrats will take control of Congress, has sent <a href=\"https://oversightdemocrats.house.gov/news/press-releases/garcia-statement-doj-efta-ii-compliance\">a new letter</a>, accusing the administration of failing to comply with the <a href=\"https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now\">newly-passed</a> Epstein Files Transparency Act II intended to force the release of further investigative files related to the late, disgraced financier.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "published": "Sat, 26 Dec 2026 17:24:42 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "published": "Sat, 26 Dec 2026 12:13:16 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 17:10:46 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "Congress Set for Credit Card Interest Rate Debate",
+      "summary": "Joseph Zeballos-Roig, MS Now <br /> Trump and Elizabeth Warren agree on something — and Wall Street isn’t happy about it.",
+      "link": "https://www.realclearpolitics.com/markets/links/congress-set-for-credit-card-interest-rate-debate-2026-12-26",
+      "published": "Sat, 26 Dec 2026 09:58:28 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "New Business Applications in 2026 Break a Record",
+      "summary": "Wall Street Journal <br />",
+      "link": "https://www.realclearpolitics.com/markets/links/new-business-applications-in-2026-break-a-record-2026-12-26",
+      "published": "Sat, 26 Dec 2026 08:14:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "12/26: CBS Saturday Morning",
+      "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
+      "link": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0500",
+      "source": "CBS News"
+    },
+    {
+      "title": "Governors Face a Data Center Tightrope",
+      "summary": "Kainoa Lowman, Washington Monthly <br /> Can Hinojosa, Acton, and Bottoms deliver restrictions tough enough to satisfy voters without tanking the economy?",
+      "link": "https://www.realclearpolitics.com/jobs-and-labor/links/governors-face-a-data-center-tightrope-2026-12-26",
+      "published": "Sat, 26 Dec 2026 07:35:09 -0600",
+      "source": "RealClearPolitics"
+    },
+    {
+      "title": "China Policy Is Trump's Forte",
+      "summary": "Daniel McCarthy, Chronicles <br />",
+      "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/china-policy-is-trumps-forte-2026-12-26",
+      "published": "Sat, 26 Dec 2026 07:33:20 -0600",
+      "source": "RealClearPolitics"
     },
     {
       "title": "Boko Haram attack kills dozens of Chadian soldiers",
@@ -115,39 +299,11 @@
       "source": "NPR"
     },
     {
-      "title": "Three Migrants Die in ICE Custody Within Four Days",
-      "summary": "Three immigrants died in ICE custody within four days, adding to a growing death toll under Trump's mass deportation campaign.",
-      "link": "https://www.newsweek.com/three-migrants-die-in-ice-custody-within-four-days-12874848",
-      "published": "Sat, 26 Dec 2026 06:06:12 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "summary": "<p>Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions</p><p>Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.</p><p>Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "published": "Sat, 26 Dec 2026 11:00:21 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
-      "summary": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
-      "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
-      "published": "Sat, 26 Dec 2026 06:00:07 -0500",
-      "source": "Fox News"
-    },
-    {
       "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
       "summary": "The cost of the Iran war and renewed interest in joining the military have taxed the Pentagon’s budget and fueled Democrats’ accusations of mismanagement.",
       "link": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
       "published": "Sat, 26 Dec 2026 11:00:00 +0000",
       "source": "Washington Post"
-    },
-    {
-      "title": "5 Republicans most likely to succeed Trump as president",
-      "summary": "Are Republicans in disarray? It sure looked that way when Vice President Vance was battling hecklers at a Turning Point USA conference. The words Democrats and disarray have been joined for years, and that was the main political story after President Trump roared back to office in 2024. But after the terrible losses Republicans suffered...",
-      "link": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
-      "published": "Sat, 26 Dec 2026 11:00:00 +0000",
-      "source": "The Hill"
     },
     {
       "title": "She sold her likeness to an AI firm — then watched her bot go viral",
@@ -157,18 +313,11 @@
       "source": "Washington Post"
     },
     {
-      "title": "A mass shooting survivor is about to use her new statewide office to push gun laws",
-      "summary": "Nevada’s incoming lieutenant governor, Democrat Sandra Jauregui, is the nation’s first mass shooting survivor to win a statewide election.",
+      "title": "A mass shooting survivor is set to assume statewide office in Nevada",
+      "summary": "Nevada’s incoming lieutenant governor, Democrat Sandra Jauregui, has a plan to push new gun laws.",
       "link": "https://www.washingtonpost.com/politics/2026/12/26/mass-shooting-survivor-is-about-use-her-new-statewide-office-push-gun-laws/",
       "published": "Sat, 26 Dec 2026 11:00:00 +0000",
       "source": "Washington Post"
-    },
-    {
-      "title": "Trump and Federal Reserve set for confrontation in 2027",
-      "summary": "President Trump and the Federal Reserve are on a collision course heading into 2027, as the central bank is likely to further hike interest rates despite the president's opposition.  The president locking horns with the Fed would come on the heels of a year marked by Trump and his administration repeatedly threatening the Fed’s independence...",
-      "link": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
-      "published": "Sat, 26 Dec 2026 11:00:00 +0000",
-      "source": "The Hill"
     },
     {
       "title": "Ahead of 2028, Vance navigates the VP trap",
@@ -178,81 +327,11 @@
       "source": "NPR"
     },
     {
-      "title": "Canada Takes New Step to Diversify Trade Away From Trump's America",
-      "summary": "Canada is exploring a free trade deal with a Middle East nation as Mark Carney seeks to reduce reliance on the U.S. amid tariffs.",
-      "link": "https://www.newsweek.com/canada-qatar-trade-deal-carney-us-trump-tariffs-12860963",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "'Children of Men' Predicted 2027. How Much Did It Get Right?",
-      "summary": "From falling birth rates to immigration tensions, the dystopian thriller's vision of Britain feels surprisingly familiar.",
-      "link": "https://www.newsweek.com/entertainment/children-of-men-2027-predictions-birth-rate-immigration-12826984",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0500",
-      "source": "Newsweek"
-    },
-    {
-      "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
-      "summary": "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said.",
-      "link": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say",
-      "published": "Sat, 26 Dec 2026 04:09:54 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
-      "summary": "Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%.",
-      "link": "https://www.foxnews.com/deals/end-of-year-sales",
-      "published": "Sat, 26 Dec 2026 04:00:24 -0500",
-      "source": "Fox News"
-    },
-    {
-      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "summary": "<p>The world showed more resilience than expected in 2026, but a range of forces could upset its stability</p><p>The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year.</p> <a href=\"https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "published": "Sat, 26 Dec 2026 08:00:16 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with conservative podcast host Owen Shroyer, Greene predicted Trump would be “toxic” to prospective GOP candidates in 2028....",
-      "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "published": "Sat, 26 Dec 2026 01:50:22 +0000",
-      "source": "The Hill"
-    },
-    {
       "title": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
       "summary": "A stolen big rig raced across multiple counties in Tennessee on Christmas Eve with nearly two dozen police vehicles in pursuit. Matt Gutman reports.",
       "link": "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/",
       "published": "Fri, 25 Dec 2026 19:51:06 -0500",
       "source": "CBS News"
-    },
-    {
-      "title": "Trump marks Christmas with holiday greetings and political grievances",
-      "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
-      "link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
-      "published": "Fri, 25 Dec 2026 19:40:51 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
-      "summary": "Cuba’s ambassador to the United Nations Ernesto Soberón Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. “You know how a military operation starts, but you don’t know how a military operation ends,” Guzman told WABC radio’s John Catsimandis. “We are ready...",
-      "link": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
-      "published": "Fri, 25 Dec 2026 23:20:35 +0000",
-      "source": "The Hill"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:55:53 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "published": "Fri, 25 Dec 2026 05:56:42 -0500",
-      "source": "NPR"
     },
     {
       "title": "You’ve heard about Elizabeth Holmes, but what happened to her idea?",
@@ -267,102 +346,9 @@
       "link": "https://www.washingtonpost.com/politics/2026/11/29/led-by-republican-colonial-williamsburg-hopes-heal-culture-wars/",
       "published": "Fri, 25 Dec 2026 10:00:00 +0000",
       "source": "Washington Post"
-    },
-    {
-      "title": "Allies say Trump deserves sports president mantle after college sports bill",
-      "summary": "The president has made sports fandom a theme of his second term.",
-      "link": "https://www.washingtonpost.com/politics/2026/12/25/trump-bids-sports-president-mantle-after-college-sports-bill/",
-      "published": "Fri, 25 Dec 2026 10:00:00 +0000",
-      "source": "Washington Post"
-    },
-    {
-      "title": "Judge rules ICE agents who arrested man at airport violated his rights",
-      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
-      "link": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/",
-      "published": "Thu, 24 Dec 2026 23:37:02 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "Trump says he will sign export controls bill into law",
-      "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
-      "link": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-      "published": "Thu, 24 Dec 2026 21:09:17 -0500",
-      "source": "CBS News"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published": "Fri, 25 Dec 2026 00:22:25 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 22:55:49 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "published": "Thu, 24 Dec 2026 16:34:28 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Trump Will Choose a Successor--or Else",
-      "summary": "Christopher Rufo, City Journal <br /> For the 2028 presidential race, Trump will likely keep the public waiting.",
-      "link": "https://www.realclearpolitics.com/presidential/links/trump-will-choose-a-successor--or-else-2026-12-24",
-      "published": "Thu, 24 Dec 2026 09:38:17 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "US-China trade truce extended by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 14:25:11 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "The Case for Subsidizing Stay-at-Home Parents",
-      "summary": "David Schaengold, Compact <br /> On Monday, the Trump administration proposed rule changes that would enable the federal government to pay stay-at-home parents for their work as caretakers.",
-      "link": "https://www.realclearpolitics.com/cultural-issues/links/the-case-for-subsidizing-stay-at-home-parents-2026-12-24",
-      "published": "Thu, 24 Dec 2026 07:12:10 -0600",
-      "source": "RealClearPolitics"
-    },
-    {
-      "title": "Day of service, public concert part of  Hinojosa inauguration festivities",
-      "summary": "The incoming Texas governor is promising “a celebration as big as Texas.”",
-      "link": "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/",
-      "published": "Thu, 24 Dec 2026 12:45:00 +0000",
-      "source": "Washington Post"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-12 06:00",
-      "threat_level": "HIGH",
-      "value": 3,
-      "sentiment_score": 70,
-      "incidents": 16,
-      "sp500": 7066.17,
-      "usd_czk": 22.639
-    },
     {
       "date": "2026-12-12 21:22",
       "threat_level": "HIGH",
@@ -623,6 +609,15 @@
       "incidents": 10,
       "sp500": 7430.93,
       "usd_czk": 22.901
+    },
+    {
+      "date": "2026-12-27 06:00",
+      "threat_level": "HIGH",
+      "value": 3,
+      "sentiment_score": 68,
+      "incidents": 11,
+      "sp500": 7430.93,
+      "usd_czk": 22.901
     }
   ],
   "locations": [
@@ -632,6 +627,13 @@
       "lon": -77.0369,
       "name_cs": "Washington, D.C.",
       "name_en": "Washington, D.C."
+    },
+    {
+      "key": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "name_cs": "New York",
+      "name_en": "New York"
     },
     {
       "key": "Texas",
@@ -676,20 +678,6 @@
       "name_en": "Tennessee"
     },
     {
-      "key": "Seattle",
-      "lat": 47.6062,
-      "lon": -122.3321,
-      "name_cs": "Seattle",
-      "name_en": "Seattle"
-    },
-    {
-      "key": "Canada",
-      "lat": 56.1304,
-      "lon": -106.3468,
-      "name_cs": "Kanada",
-      "name_en": "Canada"
-    },
-    {
       "key": "San Francisco",
       "lat": 37.77,
       "lon": -122.42,
@@ -714,6 +702,38 @@
       "auto": true
     },
     {
+      "key": "Venezuela",
+      "lat": 7,
+      "lon": -66,
+      "name_cs": "Venezuela",
+      "name_en": "Venezuela",
+      "auto": true
+    },
+    {
+      "key": "Ukrain",
+      "lat": 50.45,
+      "lon": 30.52,
+      "name_cs": "Ukrajina",
+      "name_en": "Ukrain",
+      "auto": true
+    },
+    {
+      "key": "Russia",
+      "lat": 55.75,
+      "lon": 37.62,
+      "name_cs": "Rusko",
+      "name_en": "Russia",
+      "auto": true
+    },
+    {
+      "key": "Israel",
+      "lat": 31.5,
+      "lon": 34.8,
+      "name_cs": "Izrael",
+      "name_en": "Israel",
+      "auto": true
+    },
+    {
       "key": "Iran",
       "lat": 32.4,
       "lon": 53.7,
@@ -722,35 +742,11 @@
       "auto": true
     },
     {
-      "key": "Uae",
-      "lat": 24.3,
-      "lon": 54.4,
-      "name_cs": "SAE",
-      "name_en": "Uae",
-      "auto": true
-    },
-    {
       "key": "China",
       "lat": 35.9,
       "lon": 104.2,
       "name_cs": "Čína",
       "name_en": "China",
-      "auto": true
-    },
-    {
-      "key": "Australia",
-      "lat": -25.3,
-      "lon": 133.8,
-      "name_cs": "Austrálie",
-      "name_en": "Australia",
-      "auto": true
-    },
-    {
-      "key": "London",
-      "lat": 51.5,
-      "lon": -0.12,
-      "name_cs": "Londýn",
-      "name_en": "London",
       "auto": true
     },
     {
@@ -763,22 +759,22 @@
     }
   ],
   "location_counts": {
-    "Florida": 105,
-    "Texas": 135,
-    "Washington": 177,
-    "New York": 134,
-    "California": 118,
+    "Florida": 106,
+    "Texas": 136,
+    "Washington": 178,
+    "New York": 135,
+    "California": 119,
     "Capitol": 48,
     "Border": 56,
     "Los Angeles": 7,
-    "Wall Street": 126,
+    "Wall Street": 127,
     "Illinois": 17,
     "Colorado": 34,
     "Canada": 60,
     "Brazílie": 1,
     "Ukrajina": 1,
-    "Rusko": 2,
-    "Írán": 1,
+    "Rusko": 1,
+    "Írán": 2,
     "Čína": 2,
     "Tchaj-wan": 1,
     "Japonsko": 1,
@@ -802,7 +798,7 @@
     "Arizona": 43,
     "Minnesota": 39,
     "Virginia": 29,
-    "Izrael": 3,
+    "Izrael": 4,
     "Austrálie": 1,
     "Alaska": 62,
     "Jižní Korea": 1,
@@ -815,10 +811,10 @@
     "North Carolina": 25,
     "Brusel": 1,
     "Wisconsin": 26,
-    "Kuba": 3,
+    "Kuba": 8,
     "Somálsko": 1,
-    "Tennessee": 15,
-    "Nevada": 12,
+    "Tennessee": 16,
+    "Nevada": 13,
     "Las Vegas": 1,
     "Řím": 1,
     "Oregon": 24,
@@ -853,17 +849,9 @@
     "key": "Washington",
     "name_cs": "Washington, D.C.",
     "name_en": "Washington, D.C.",
-    "count": 177
+    "count": 178
   },
   "archive": [
-    {
-      "date": "2026-12-20 06:00",
-      "threat_level": "HIGH",
-      "security_status_cs": "Chyba při automatické analýze AI.",
-      "security_status_en": "Error during automated AI analysis.",
-      "forecast_cs": "Nepodařilo se vygenerovat předpověď.",
-      "forecast_en": "Failed to generate forecast."
-    },
     {
       "date": "2026-12-20 11:27",
       "threat_level": "MEDIUM",
@@ -967,6 +955,14 @@
       "security_status_en": "Political disputes over immigration enforcement, escalating tensions with Cuba, and preparations for a clash between the administration and the Federal Reserve over interest rates continue to shape the US landscape. Meanwhile, the tech and market scenes are placing an increased emphasis on cybersecurity and semiconductor export controls targeting China.",
       "forecast_cs": "V následujících dnech lze očekávat pokračující politické manévry ohledně prezidentského nástupnictví v roce 2028 a přípravy na střety mezi Bílým domem a Fedem.",
       "forecast_en": "In the coming days, continuing political maneuvers regarding the 2028 presidential succession and preparations for clashes between the White House and the Fed can be expected."
+    },
+    {
+      "date": "2026-12-27 06:00",
+      "threat_level": "HIGH",
+      "security_status_cs": "Napětí mezi USA a Kubou eskaluje kvůli vojenským přesunům a výhružkám z Bílého domu, což vyvolává obavy zákonodárců z nekonstitučního postupu. Současně Kongres neprošel obranný zákon, což komplikuje výplatu vojenských bonusů uprostřed rostoucích výdajů na obranu. Vnitrostátní situaci ovlivňují také imigrační spory, legislativní debaty o úvěrech a pokračující politické manévry před nadcházejícími volebními cykly.",
+      "security_status_en": "US-Cuba tensions are escalating due to military movements and threats from the White House, prompting bipartisan warnings from lawmakers over unconstitutional action. Concurrently, Congress recessed without passing the defense bill, leaving military bonuses in limbo amid rising defense spending pressures. Domestic stability is further tested by ongoing immigration controversies, proposed credit card interest rate debates, and political maneuvering ahead of future election cycles.",
+      "forecast_cs": "V nejbližších dnech lze očekávat další diplomatické i vojenské manévry v okolí Kuby a politické přestřelky v Kongresu ohledně obranného rozpočtu.",
+      "forecast_en": "Over the coming days, further diplomatic and military maneuvering around Cuba and political clashes in Congress over the defense budget can be expected."
     }
   ],
   "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 4× MEDIUM, 3× HIGH.",
