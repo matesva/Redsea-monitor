@@ -1,87 +1,234 @@
 {
-  "last_updated": "2026-12-30T05:59:51Z",
+  "last_updated": "2026-12-30T13:29:12Z",
   "assessment": {
-    "threat_level": "HIGH",
-    "sentiment_score": 82,
-    "security_status_cs": "Situace v Rudém moři a okolních strategických koridorech zůstává vysoce nestabilní po sérii houthiských útoků na energetická zařízení a výzvách k evakuačním opatřením. Geopolitické napětí se navíc rozlévá do oblasti Hormuzského průlivu a Karibiku, což dramaticky zvyšuje rizika pro globální námořní logistiku a ropné trhy.",
-    "security_status_en": "The situation in the Red Sea and surrounding strategic corridors remains highly volatile following a series of Houthi attacks on energy facilities and evacuation warnings. Furthermore, geopolitical tensions are spilling over into the Strait of Hormuz and the Caribbean, dramatically increasing risks for global maritime logistics and oil markets.",
+    "threat_level": "CRITICAL",
+    "sentiment_score": 92,
+    "security_status_cs": "Bezpečnostní situace v Rudém moři a oblasti Perského zálivu se dále vyostřuje po útocích Houthiů na saúdská energetická zařízení a výbuších tankerů poblíž Hormuzského průlivu. Hrozby vůči námořní dopravě na západním pobřeží Saúdské Arábie nutí loďaře k dalším obchvatům a eskalaci napětí.",
+    "security_status_en": "The security situation in the Red Sea and Persian Gulf is escalating further following Houthi attacks on Saudi energy facilities and tanker explosions near the Strait of Hormuz. Threats against maritime traffic on Saudi Arabia's western seaboard are forcing shipowners into further detours and escalating tensions.",
     "recommendations": [
       {
         "sector_cs": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
         "sector_en": "Maritime Shipping (e.g. Maersk, Hapag-Lloyd, ZIM)",
         "action": "BUY",
-        "reason_cs": "Přetrvávající hrozby v Rudém moři a Hormuzském průlivu nutí dopravce k pokračujícímu využívání delších tras kolem Afriky, což udržuje vysoké přepravní sazby. Růst nákladů na pojištění a bezpečnostní opatření nadále generuje silné marže pro lodní společnosti.",
-        "reason_en": "Persistent threats in the Red Sea and Strait of Hormuz force carriers to continue utilizing longer routes around Africa, keeping freight rates elevated. Rising insurance costs and security measures continue to generate strong margins for shipping companies."
+        "reason_cs": "Přetrvávající krize v Rudém moři a hrozby útoků na přístavy nutí lodní společnosti udržovat delší trasy, což podporuje vysoké sazby za přepravu.",
+        "reason_en": "The ongoing Red Sea crisis and port attack threats force shipping companies to maintain longer routes, supporting elevated freight rates."
       },
       {
         "sector_cs": "Obranný průmysl (např. RTX, Lockheed Martin, BAE Systems)",
         "sector_en": "Defense Industry (e.g. RTX, Lockheed Martin, BAE Systems)",
         "action": "BUY",
-        "reason_cs": "Escalace konfliktů na Blízkém východě a v oblasti Karibiku spolu s poptávkou Pentagonu po pokročilých systémech protivzdušné obrany a interceptech dronů zajišťují dlouhodobý příliv vládních zakázek. Tento sektor těží z trvalého růstu globálních výdajů na obranu.",
-        "reason_en": "The escalation of conflicts in the Middle East and the Caribbean, coupled with Pentagon demand for advanced air defense and drone interceptors, ensures a long-term influx of government contracts. The sector benefits from structural growth in global defense spending."
+        "reason_cs": "Intenzivní používání dronů a raket v regionu Blízkého východu spolu s poptávkou po specializovaných interceptech zajišťuje silnou poptávku po obranných systémech.",
+        "reason_en": "Intensive drone and missile use in the Middle East along with demand for specialized interceptors ensures strong demand for defense systems."
       },
       {
         "sector_cs": "Ropa a Plyn (např. Shell, BP, Chevron)",
         "sector_en": "Oil & Gas (e.g. Shell, BP, Chevron)",
         "action": "BUY",
-        "reason_cs": "Útoky na energetickou infrastrukturu, incidenty v Hormuzském průlivu a obavy o dodávky vedou k vyšší volatilitě a prémiím v cenách energií. Navzdory rostoucím zásobám v USA poskytuje geopolitické riziko silnou podporu pro marže energetických gigantů.",
-        "reason_en": "Attacks on energy infrastructure, incidents in the Strait of Hormuz, and supply concerns drive higher volatility and risk premiums in energy prices. Despite rising US inventories, geopolitical risk provides strong underlying support for major energy margins."
+        "reason_cs": "Útoky na saúdská energetická zařízení a exploze tankerů blízko Hormuzského průlivu zvyšují geopolitické prémie v cenách energií.",
+        "reason_en": "Attacks on Saudi energy facilities and tanker explosions near the Strait of Hormuz are driving up geopolitical risk premiums in energy prices."
       },
       {
         "sector_cs": "Evropský Spotřební sektor & Autoprůmysl (např. Volvo, BMW)",
         "sector_en": "European Consumer & Automotive (e.g. Volvo, BMW)",
         "action": "SELL",
-        "reason_cs": "Zpoždění dodávek způsobená vyhýbáním se Rudému moři a rostoucí ceny paliv zvyšují výrobní náklady a negativně ovlivňují marže. Spotřební a automobilový sektor čelí rostoucímu tlaku na ziskovost v důsledku inflačních tlaků a logistických třenic.",
-        "reason_en": "Supply delays caused by Red Sea avoidance and rising fuel costs increase manufacturing expenses and negatively impact margins. The consumer and automotive sectors face increasing profitability pressures from inflationary pressures and logistics friction."
+        "reason_cs": "Prodloužení dodavatelských řetězců kolem Afriky a rostoucí náklady na paliva a bunkrování zvyšují tlak na marže evropských výrobců.",
+        "reason_en": "Lengthened supply chains around Africa and rising fuel and bunkering costs are increasing margin pressure on European manufacturers."
       },
       {
         "sector_cs": "Pražská burza: ČEZ, Komerční banka, Erste Group",
         "sector_en": "Prague Stock Exchange: ČEZ, Komerční banka, Erste Group",
         "action": "HOLD",
-        "reason_cs": "České akcie zůstávají relativně izolovány od přímých geopolitických šoků v Rudém moři, nicméně širší evropský makroekonomický kontext a vývoj úrokových sazeb omezují prudší růstový potenciál. Bankovní sektor a energetika nabízejí stabilitu, ale bez silných nových katalyzátorů.",
-        "reason_en": "Czech equities remain relatively insulated from direct geopolitical shocks in the Red Sea, though the broader European macroeconomic context and interest rate trends limit explosive upside potential. The banking sector and energy offer stability but lack strong new catalysts."
+        "reason_cs": "Domácí tituly jsou vůči přímým dopadům blízko-východního konfliktu relativně izolované, sledují spíše širší evropský makroekonomický sentiment.",
+        "reason_en": "Domestic equities are relatively insulated from direct Middle East impacts, tracking broader European macroeconomic sentiment instead."
       },
       {
         "sector_cs": "Evropské blue-chips (např. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "sector_en": "European blue-chips (e.g. Airbus, TotalEnergies, Allianz, Rheinmetall)",
         "action": "HOLD",
-        "reason_cs": "Smíšený dopad geopolitických událostí podporuje obrannou a energetickou složku těchto indexů, zatímco průmyslové a exportně orientované firmy pociťují rostoucí nejistotu. Celkově stabilní portfolio blue-chips vyžaduje selektivní přístup namísto plošných nákupů.",
-        "reason_en": "The mixed impact of geopolitical events supports the defense and energy components of these indices, while industrial and export-oriented firms experience growing uncertainty. Overall, a stable blue-chip portfolio requires a selective approach rather than broad-based buying."
+        "reason_cs": "Energetické a obranné tituly těží z krize, zatímco širší evropský trh čelí zvýšené volatilitě a obavám z dodavatelských řetězců.",
+        "reason_en": "Energy and defense stocks benefit from the crisis, while the broader European market faces heightened volatility and supply chain concerns."
       }
     ],
-    "forecast_cs": "V následujících dnech lze očekávat přetrvávající volatilitu na energetických trzích a zvýšená bezpečnostní opatření v námořní dopravě kvůli pokračujícím hrozbám v Rudém moři a oblasti Perského zálivu.",
-    "forecast_en": "Over the coming days, continued volatility in energy markets and heightened security measures in maritime transport can be expected due to ongoing threats in the Red Sea and the Persian Gulf region.",
-    "forecast_review_cs": "Předchozí předpověď se plně potvrdila, neboť aktuální zprávy nadále poukazují na vysokou volatilitu energetických trhů a eskalující bezpečnostní incidenty na klíčových námořních trasách.",
-    "forecast_review_en": "The previous forecast was fully confirmed, as current news continues to point to high volatility in energy markets and escalating security incidents along key shipping lanes."
+    "forecast_cs": "V nejbližších dnech lze očekávat další volatilitu cen ropy a přetrvávající odklony námořní dopravy kvůli přímým hrozbám Houthiů vůči saúdským přístavům.",
+    "forecast_en": "Over the coming days, further oil price volatility and continued maritime traffic diversions can be expected due to direct Houthi threats against Saudi ports.",
+    "forecast_review_cs": "Předchozí předpověď o přetrvávající volatilitě a zvýšených bezpečnostních opatřeních se plně potvrdila na základě nových útoků v Rudém moři a Perském zálivu.",
+    "forecast_review_en": "The previous forecast of ongoing volatility and heightened security measures was fully confirmed based on new attacks in the Red Sea and Persian Gulf."
   },
   "articles": [
     {
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-      "published": "Wed, 30 Dec 2026 02:30:36 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Trump says weapons technology found in Cuba may have come from Iran: ‘They’re in bad shape’",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump looks on during the Shield of the Americas Leaders\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3667,w_5500/752922\" /><br />The president said at a summit of Western Hemisphere leaders that Washington was investigating the origins of the technology, as US and Israeli officials coordinate their next steps on Iran.<br />",
-      "link": "https://www.jpost.com/international/article-919760",
-      "published": "Wed, 30 Dec 2026 00:58:59 GMT",
+      "title": "Iran accuses Israel of assassinating scientist killed in truck explosion near Tehran",
+      "summary": "<img align=\"right\" alt=\"Iranian emergency services respond to the scene of a car explosion in Safadasht, Iran, on December 20, 2026. (photo credit: SECTION 27A COPYRIGHT ACT)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1066,w_1600/751563\" title=\"Iranian emergency services respond to the scene of a car explosion in Safadasht, Iran, on December 20, 2026. (photo credit: SECTION 27A COPYRIGHT ACT)\" /><br />Iranian Tasnim News Agency reported that Israel was behind the assassination of an Iranian scientist killed in a car bomb.<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-919816",
+      "published": "Wed, 30 Dec 2026 11:56:42 GMT",
       "source": "Jerusalem Post"
     },
     {
-      "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
-      "summary": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western officials that they were expecting up to six more months of fighting. With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the survival of the Yemeni government, Riyadh needs its Yemeni allies to reverse some of those territorial gains, and it will have to do so largely without the offensive…",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
-      "published": "Tue, 29 Dec 2026 18:00:00 -0600",
+      "title": "'Fake news': Netanyahu denies speaking to Trump about Cuba threat",
+      "summary": "<img align=\"right\" alt=\"US President Donald Trump points his finger towards Prime Minister Benjamin Netanyahu as they shake hands during a press conference after meeting at Trump’s Mar-a-Lago club in Palm Beach, Florida, US, December 29, 2025 (photo credit: REUTERS/JONATHAN ERNST)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/744754\" title=\"US President Donald Trump points his finger towards Prime Minister Benjamin Netanyahu as they shake hands during a press conference after meeting at Trump’s Mar-a-Lago club in Palm Beach, Florida, US, December 29, 2025 (photo credit: REUTERS/JONATHAN ERNST)\" /><br />Benjamin Netanyahu's office said Wednesday that he never spoke to Trump about any threat from Cuba, after Reuters reported that Israeli intelligence warned of Iranian drones on the island.<br />",
+      "link": "https://www.jpost.com/israel-news/article-919813",
+      "published": "Wed, 30 Dec 2026 11:48:42 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+      "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+      "published": "Wed, 30 Dec 2026 11:28:25 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/lebanon-braces-turbulent-new-year-hezbollah-standoff-collides-israeli-escalation\" rel=\"bookmark\">\n<span class=\"field field-title\">Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/mee-correspondent\" lang=\"lang\" title=\"View user profile.\">MEE correspondent</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-30T10:27:17+00:00\" title=\"30 December 2026 10:27 GMT\">Wed, 12/30/2026 - 10:27</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">A deepening confrontation between Hezbollah and the state and an Israeli strike on the group’s top military commander near Beirut have raised fears that Lebanon is sliding towards civil unrest</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"675\" type=\"image/webp\" width=\"1200\" />\n                  <img alt=\"A Lebanese army soldier watches as a bulldozer clears rubble to unblock the route leading to the airport in Beirut on 27 December 2026 (Anwar Amro/AFP)\" height=\"675\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261227__E3FU26B__v1__MidRes__LebanonPoliticsProtestHezbollah.jpg.jpg?itok=uHXj9JKu\" width=\"1200\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">A Lebanese army soldier watches as a bulldozer clears rubble to unblock the route leading to the airport in Beirut on 27 December 2026 (Anwar Amro/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p style=\"text-align: start;\"><a href=\"https://www.middleeasteye.net/countries/lebanon\">Lebanon </a>is heading into the new year caught between two fires: a political crisis at home that has pitted Hezbollah against the presidency and the government, and an <a href=\"https://www.middleeasteye.net/countries/israel\">Israeli </a>escalation that has reached the outskirts of the capital.</p>\n\n<p>On Saturday evening, an Israeli strike on the Dawhat al-Hoss area, south of Beirut, killed Mohammad Ali Sharaf - known as Abu Issa - whom Hezbollah mourned as its military chief of staff.</p>\n\n<p>The strike marked a widening of Israel’s target zone. Since the framework agreement signed in Washington in June, Israeli attacks had largely been confined to the occupied area in southern Lebanon.</p>\n\n<p>A senior Hezbollah official told Middle East Eye that a regional assessment had taken place between members of the so-called “axis of resistance”, which includes Hezbollah, Iran, Yemen’s Houthis and Iran-aligned Iraqi armed groups.</p>\n\n<p>“The decision was that the escalation will not go without a response,” the official said, declining to give further details.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>Asked whether a response would hand Israel the pretext it has been seeking since Washington moved to halt the war, the official said: “This was our stand back in 2024, that we don’t want to give excuses for an escalation, and we paid heavily for it. We will not repeat the mistake again.”</p>\n\n<h3>A boiling home front</h3>\n\n<p>The Israeli escalation comes as Lebanon’s internal situation is already at boiling point.</p>\n\n<p>Since 1 December, Hezbollah supporters have staged daily protests against the government’s decision to refer the case of a truck carrying the group’s explosives, seized at Dahr al-Baidar in October, to the Judicial Council, Lebanon’s highest court for crimes against state security.</p>\n\n<p>Earlier this month, Hezbollah called on its supporters to rally in central Beirut, in what was described as one of the largest demonstrations since the country split politically into the rival 8 March and 14 March camps in 2005.</p>\n\n<p>This time, Hezbollah mobilised alone, without its erstwhile ally Amal.</p>\n\n<blockquote>\n<p>'We have learned the lesson now. The authority cannot honour its commitments, even if it were asked to'</p>\n\n<p><em>- Hezbollah official</em></p>\n</blockquote>\n\n<p>Despite the show of strength, President Joseph Aoun and Prime Minister Nawaf Salam have refused to back down, standing by both the referral and the government’s decision in early March banning Hezbollah’s military and security activities.</p>\n\n<p>After pausing its protests for two days over Christmas, Hezbollah escalated further on Saturday, with supporters blocking all roads leading to Rafic Hariri International Airport, the country’s main gateway to the world.</p>\n\n<p>The closure forced the suspension of a number of flights, as crews and airport staff were unable to reach their posts, while travellers were seen dragging their luggage on foot to and from the terminal.</p>\n\n<p>The blockade was lifted on Sunday morning, after Hezbollah suspended the sit-in to allow its supporters to attend Sharaf’s funeral.</p>\n\n<p>Aoun and Salam condemned the closure as an attack on citizens’ right to free movement, saying it had caused serious harm to travellers, particularly expatriates, and to Lebanon’s image and economy, and holding those behind the escalation fully responsible.</p>\n\n<h3>‘Not a year of stability’</h3>\n\n<p>The airport blockade came days after the state put the Rene Mouawad airport in Qlayaat, in north Lebanon, back into commercial service for the first time in decades. Its first commercial flight took off for Cairo last Wednesday.</p>\n\n<p>With limited capacity and located more than 100km from the capital, the northern airport is no substitute for Beirut. But officials are now looking at how to reduce their reliance on a facility that Hezbollah has shown it can shut down.</p>\n\n<p>“Lebanon is starting to consider alternative plans, ranging from increasing the capacity of Qlayaat airport to using Damascus airport, to prevent the party from holding Lebanon’s vital entrance hostage,” a senior government official told MEE.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/waiting-death-lebanese-villagers-left-behind-un-peacekeepers-withdraw\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/unifil-soldiers-southern-lebanon-mee-14-dec-2026.jpg.webp?itok=GqvBOkiV\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">‘Waiting for death’: Life in southern Lebanon as UN peacekeepers prepare to leave</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/waiting-death-lebanese-villagers-left-behind-un-peacekeepers-withdraw\">Read More »</a>\n</div>\n\n<p>A senior Hezbollah official dismissed the idea.</p>\n\n<p>“Every plan B that will be thought of has already been thought of, and it will not succeed until the state reverses the decision to refer the Dahr al-Baidar case to the Judicial Council and cancels the 2 March government decision,” the official told MEE.</p>\n\n<p>Asked why a middle-ground solution could not be found to break the deadlock, the official said: “We have tried this slippery slope before, and all we received was one deceitful decision after another. We have learned the lesson now. The authority cannot honour its commitments, even if it were asked to.”</p>\n\n<p>Since the airport blockade, the protests have slowed, returning to intermittent road closures. But the lull is not expected to last.</p>\n\n<p>“The new year will not be a year of stability,” another senior Hezbollah official told MEE.</p>\n\n<p>With Hezbollah vowing to respond to Israel, refusing any compromise at home, and a government that insists it will not retreat, Lebanon appears to be entering 2027 with every front open at once.</p>\n\n<p>Winter is coming to Lebanon, and on every front.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/inside-lebanon\" hreflang=\"en\">Inside Lebanon</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/lebanon-braces-turbulent-new-year-hezbollah-standoff-collides-israeli-escalation",
+      "published": "Wed, 30 Dec 2026 11:26:18 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Crime cartel with Iran, Hezbollah ties suspected of bribing Nvidia insider for AI chips - report",
+      "summary": "<img align=\"right\" alt=\"Chip giant Nvidia. (photo credit: REUTERS)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_800,w_1200/747824\" title=\"Chip giant Nvidia. (photo credit: REUTERS)\" /><br />The revelation comes a week after Nvidia components were reportedly found in Iranian drones used against US troops, though no link between the two affairs has been established.<br />",
+      "link": "https://www.jpost.com/international/article-919801",
+      "published": "Wed, 30 Dec 2026 11:03:27 GMT",
+      "source": "Jerusalem Post"
+    },
+    {
+      "title": "Maritime Enforcement in 2027: The Gap Between Detection and Authority",
+      "summary": "Read across all six desks of Windward MIOC’s Global Maritime Risk Forecast 2027, and one pattern repeats in every region. Governments can see more of what happens at sea than at any point in the past decade. What they can lawfully do about what they see has not moved at the same rate. That gap ...",
+      "link": "https://www.hellenicshippingnews.com/maritime-enforcement-in-2027-the-gap-between-detection-and-authority/",
+      "published": "Wed, 30 Dec 2026 11:00:59 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "North Asian bunker market to see healthy demand amid supply concerns",
+      "summary": "North Asian bunkering hubs are expected to retain strong demand growth in 2027, although inconsistent fuel oil availability due to disruptions at the Strait of Hormuz is likely to weigh on downstream bunker fuel fundamentals. Zhoushan’s competitive pricing China’s largest bunkering port of Zhoushan has grown to become the world’s third-largest bunkering port, according to ...",
+      "link": "https://www.hellenicshippingnews.com/north-asian-bunker-market-to-see-healthy-demand-amid-supply-concerns/",
+      "published": "Wed, 30 Dec 2026 11:00:57 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "CMES takes delivery of wind-assisted methanol dual-fuel car carrier",
+      "summary": "Chinese shipowner China Merchants Energy Shipping (CMES) has taken delivery of CM Shang Hai, a wind-assisted vessel with a capacity of 7,800 car equivalent units (CEU). China Merchants Shipbuilding Industry Group built the ship at its Haimen base. CMES and China Classification Society, which surveyed it, described it as the world’s first wind-assisted methanol dual-fuel ...",
+      "link": "https://www.hellenicshippingnews.com/cmes-takes-delivery-of-wind-assisted-methanol-dual-fuel-car-carrier/",
+      "published": "Wed, 30 Dec 2026 11:00:55 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "Guangdong handles record 221,300 tons of bonded LNG bunkering",
+      "summary": "Guangdong has cemented its position as a critical green maritime fuel hub for the Guangdong-Hong Kong-Macao Greater Bay Area, overseeing a record 221,300 metric tons of bonded LNG bunkering in the first 11 months of this year. The volume represents 34.8 percent of China’s total bonded LNG bunkering, ranking the province second nationwide. The surge ...",
+      "link": "https://www.hellenicshippingnews.com/guangdong-handles-record-221300-tons-of-bonded-lng-bunkering/",
+      "published": "Wed, 30 Dec 2026 11:00:47 +0000",
+      "source": "Hellenic Shipping News"
+    },
+    {
+      "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+      "summary": "<p>Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died</p><p>A state prison in Indiana dubbed the <a href=\"https://www.theguardian.com/us-news/2025/aug/05/indiana-immigration-detainees-ice\">“Speedway Slammer”</a> by the Trump administration and used to detain immigrants in partnership with the state government is facing calls for federal court intervention amid allegations that it is plagued with chronically poor conditions.</p><p>The facility is accused of overseeing extreme medical neglect, severe understaffing, run-down accommodation and abuse by guards, according to hundreds of pages of court declarations from a recent lawsuit and interviews with five detained immigrants who spoke with the Guardian.</p><p>Since ICE began sending immigrants to MCF, two detained immigrants there have died. The first was a man named Lorth Sim from Cambodia. The second was Tuan Van Bui from Vietnam. Three detainees submitted declarations saying they witnessed Bui’s death, even after warning prison officials of his declining health.</p><p>The facility is severely understaffed when it comes to healthcare workers, leading to a backlog in medical requests, a shockingly slow response to emergency crises and a lack of medication for detainees with prior health problems, according to detainees’ testimony and a court declaration by a former nurse who worked there. The private company contracted by the state of Indiana, Centurion Health, has faced past allegations of mismanagement and neglect inside the MCF. “It hurt my heart to see the basic medical needs of those at Miami not be met,” Emily Brandt, a former nurse at the facility, wrote in a court declaration. In October, the state of Indiana <a href=\"https://www.indystar.com/story/news/investigations/2026/10/05/indiana-adds-3-5-million-medical-staff-ice-detainees-immigration-mike-braun-miami-correctional/92056459007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z11----p004050l004350c004050e1179xxv119430o11----d--54--b--54--&gca-ft=214&gca-ds=sophi\">agreed to provide $3.5m</a> for additional healthcare staff. Still, detained immigrants complained of long wait times for medical care in the recent lawsuit.</p><p>Cynthia Acevedo, a Guatemalan trans woman, said she was sexually assaulted by another detainee. According to her <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.4.3.pdf\">court declaration</a>, she says facility staff did not take her reports seriously, and that medical staff never gave her medication to prevent the possible spread of HIV nor have they given her any results about an HIV test she requested. She also claims she has not been given her proper epilepsy medication, leading to frequent seizures, including one instance during which she collapsed and smashed her teeth.</p><p>Detainees say MCF facility staff place immigrants in prolonged solitary confinement for random reasons and completely at their discretion, for indefinite amounts of time, according to interviews with detained men and multiple court declarations. “All I could do was talk to myself, talk to the walls, try to keep my mind busy,” a Russian immigrant named Sergei Vasenin said in a <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.4.1.pdf\">written declaration</a> about his time in solitary. “I could hear other people screaming and yelling all throughout the night.” Vasenin added that his mental health deteriorated while in solitary: “Even though I felt like I was falling down into a deep hole and starting to consider hanging myself, I never got to see anyone from mental health,” he said.</p><p>The section of MCF where ICE detainees are held is run-down and dirty, according to interviews with detained men and multiple court declarations. For three days, while locked away in his cell, a Jamaican man named Kemoye Muslar describes in a <a href=\"https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.4.10.pdf\">court declaration</a> he had to be careful not to slip and fall on sewage that had overflowed from the broken toilet.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+      "published": "Wed, 30 Dec 2026 11:00:19 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+      "published": "Wed, 30 Dec 2026 10:49:17 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "summary": "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and threats to the Middle East’s oil supply.  The Houthis have attacked two energy storage facilities at Jazan and Najran in southwestern Saudi Arabia, Houthi military spokesman Yahya Saree said, as carried by Al Jazeera. The Iran-aligned group also claimed responsibility for attacks on a Saudi Aramco pumping station…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+      "published": "Wed, 30 Dec 2026 04:45:00 -0600",
       "source": "OilPrice"
     },
     {
-      "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-      "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "published": "Wed, 30 Dec 2026 00:00:00 +0000",
-      "source": "Al Jazeera"
+      "title": "Iran rules out US talks until seven conditions on Strait of Hormuz met",
+      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran rules out US talks until seven conditions on Strait of Hormuz met</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iran will not enter negotiations with Washington until the US accepts Tehran’s seven conditions for reopening the Strait of Hormuz, says the deputy speaker of Iran’s parliament.</p>\n\n<p>Hamidreza Hajibabaei said repeated US attempts to bring Iran to the negotiating table had so far failed.</p>\n\n<p>“Only if they are implemented will we subsequently consider what steps to take. No matter how many messages they have sent us or how hard they have tried, so far no one has agreed to negotiate with the United States,” Hajibabaei said.</p>\n</div>\n      \n  </div>\n\n</article>",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met",
+      "published": "Wed, 30 Dec 2026 10:42:35 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "summary": "<p>China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu …</p>\n</p>",
+      "link": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+      "published": "Wed, 30 Dec 2026 10:30:00 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+      "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
+      "link": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+      "published": "Wed, 30 Dec 2026 10:06:55 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+      "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "link": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+      "published": "Wed, 30 Dec 2026 09:59:04 +0000",
+      "source": "gCaptain"
+    },
+    {
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "summary": "<p>Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become …</p>\n</p>",
+      "link": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+      "published": "Wed, 30 Dec 2026 09:44:25 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Palestinian citizen of Israel dies during police raid in Tayibe",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/palestinian-citizen-israel-dies-during-police-raid-tayibe\" rel=\"bookmark\">\n<span class=\"field field-title\">Palestinian citizen of Israel dies during police raid in Tayibe</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/nadav-rapaport\" lang=\"lang\" title=\"View user profile.\">Nadav Rapaport</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-30T09:16:05+00:00\" title=\"30 December 2026 09:16 GMT\">Wed, 12/30/2026 - 09:16</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">A 66-year-old man dies of a heart attack during a wave of arrests following a protest against a planned right-wing demonstration</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"800\" type=\"image/webp\" width=\"1200\" />\n                  <img alt=\"alt\" height=\"800\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Israel-Right-wing-activists-step-banner-Palestinian-Knesset-Mansour-Abbas-anti-government-protest-Tel-Aviv-19-December-2026-Guez-AFP.jpg.jpg?itok=M_odQp5e\" width=\"1200\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Right-wing activists step on a banner depicting Palestinian member of the Knesset Mansour Abbas alongside members of Israel's government during an anti-government protest in Tel Aviv on 19 December 2026 (Jack Guez/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p dir=\"LTR\" style=\"text-align: left; margin-bottom: 11px;\"><a href=\"https://www.middleeasteye.net/countries/israel\">Israeli</a> police carried out a series of raids in the predominantly <a href=\"https://www.middleeasteye.net/countries/palestine\">Palestinian</a> city of Tayibe in central Israel on Monday night, arresting at least 30 people over their alleged participation in a protest against a planned right-wing demonstration the previous Thursday, Haaretz <a href=\"https://www.haaretz.co.il/news/law/2026-12-29/ty-article/000001a2-c069-d02c-affb-ef6f8e8d0000\">reported</a>.</p>\n\n<p dir=\"LTR\">During one of the raids, a 66-year-old Palestinian man died of a heart attack as police arrested his son at their home. His family told the Israeli newspaper that police had prevented medical personnel from reaching him.</p>\n\n<p dir=\"LTR\">Footage from the scene, <a href=\"https://www.i24news.tv/he/news/news/local/man-dies-tayibe-protest-arrests-police-delayed-mda\">published</a> by the Israeli channel i24News, shows the chaos the police raid caused in Ziad Masarwa's apartment. His daughter told the broadcaster that officers shoved her father to the floor and then prevented him from receiving medical treatment.</p>\n\n<p dir=\"LTR\">Israeli police denied the accusations, saying that police medics provided initial treatment to Masarwa before an ambulance crew arrived and took over.</p>\n\n<p dir=\"LTR\">While lawyers representing some of those detained reported at least 30 arrests, police said only nine people had been arrested. All those detained were subsequently released, nine of them under restrictive conditions, according to Haaretz.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p dir=\"LTR\">Masarwa's son, who was arrested during the raid and later released, told the outlet that police questioned him about his participation in the protest and his views on the anti-government demonstrations in Tel Aviv.</p>\n\n<p dir=\"LTR\">Reacting to Masarwa's death on X on Tuesday, Ahmad Tibi, a veteran MP from the Palestinian-led Joint List alliance, <a href=\"https://x.com/Ahmad_tibi/status/2137898095937466656\">condemned</a> the \"barbaric behaviour by Ben Gvir's police officers, who still operate in his spirit\", referring to former National Security Minister Itamar Ben Gvir.</p>\n\n<p dir=\"LTR\">Tibi said the police's behaviour on Monday night “raises suspicions of criminal conduct” and called for an investigation into the circumstances surrounding Masarwa’s death.</p>\n\n<p dir=\"LTR\">“Ben Gvir has left office, but his spirit still hovers over the police,” he added, suggesting that the appointment of Yair Golan of the left-leaning Democrats party to replace the far-right minister has not changed police tactics.</p>\n\n<h3 dir=\"LTR\">'Hunting of Arabs'</h3>\n\n<p dir=\"LTR\">Last Thursday, hundreds of Palestinian residents of Tayibe gathered outside Tibi’s home and at entrances to the city, preparing to block right-wing protesters from entering after calls for a demonstration outside the MP’s home circulated online.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/israeli-press-review-palestinian-taxi-driver-arabs-avoid-violence\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/AFP__20261027__D4LY639__v1__MidRes__IsraelVote.jpg.webp?itok=xBVWna6M\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Israeli press review: Palestinian taxi drivers 'try not to look like Arabs' to avoid violence</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/israeli-press-review-palestinian-taxi-driver-arabs-avoid-violence\">Read More »</a>\n</div>\n\n<p dir=\"LTR\">According to Haaretz, no right-wing protesters showed up. Israel’s internal security agency, the Shin Bet, is investigating whether Iran or actors acting on its behalf helped amplify the calls for the demonstration.</p>\n\n<p dir=\"LTR\">Police described the Palestinian gathering as an illegal protest. Some residents reportedly burned tyres at the southern entrance to Tayibe, while others had prepared to block access to the city.</p>\n\n<p dir=\"LTR\">“Tayibe is a city open to everyone, but not to racists, not to rioters, not to pogromists who shout, ‘Death to Arabs’,” Tibi told Haaretz, adding that the newly elected government and the police “are responsible for preventing these chants in the streets, and above all for preventing the hunting of Arabs”.</p>\n\n<p dir=\"LTR\">Since Prime Minister Gadi Eisenkot formed his government in early December with the backing of the Palestinian-led Ra’am party and the Joint List, right-wing anti-government protests spearheaded by former Prime Minister Benjamin Netanyahu have erupted across Israel.</p>\n\n<p dir=\"LTR\">During the protests, right-wing rioters have attacked Palestinian drivers while shouting anti-Arab slogans. Several Palestinians and more than 125 police officers have reportedly been injured amid the unrest.</p>\n\n<p dir=\"LTR\">Palestinian citizens of Israel, who make up about 20 percent of the country’s population, say they are increasingly afraid to leave their homes and go to work as attacks by Jewish rioters intensify. Israeli media outlets have described Palestinians as “being hunted” in the streets.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/inside-israel\" hreflang=\"en\">Inside Israel</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/palestinian-citizen-israel-dies-during-police-raid-tayibe",
+      "published": "Wed, 30 Dec 2026 09:38:49 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+      "summary": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today. The tankers, which were “smuggling oil via unauthorized, fabricated routes south of the Strait of Hormuz,” caught fire following explosions,…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+      "published": "Wed, 30 Dec 2026 03:30:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Shipping Corp of India locks in five-year boxship charter",
+      "summary": "<p>State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027. The …</p>\n</p>",
+      "link": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
+      "published": "Wed, 30 Dec 2026 09:30:00 +0000",
+      "source": "Splash247"
+    },
+    {
+      "title": "Blair 'aggressively' lobbying Burnham to drop UK opposition to Lana Nusseibeh",
+      "summary": "<article class=\"story default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/news/blair-aggressively-lobbying-burnham-drop-uk-opposition-lana-nusseibeh\" rel=\"bookmark\">\n<span class=\"field field-title\">Blair 'aggressively' lobbying Burnham to drop UK opposition to Lana Nusseibeh</span>\n</a>\n    </h2>\n    \n\n          <footer>\n      \n      <div class=\"author\">\n        Submitted by \n<span class=\"field field-uid\"><a href=\"https://www.middleeasteye.net/users/imran-mulla\" lang=\"lang\" title=\"View user profile.\">Imran Mulla</a></span>\n on \n<span class=\"field field-created\"><time datetime=\"2026-12-29T16:35:36+00:00\" title=\"29 December 2026 16:35 GMT\">Tue, 12/29/2026 - 16:35</time>\n</span>\n        \n      </div>\n    </footer>\n      \n    <div class=\"content\">\n                <div class=\"field field-field-subhead\">The former prime minister's offensive puts him at odds with his own party's government, while raising fresh questions about his longstanding ties to Abu Dhabi</div>\n                  <div class=\"field field-field-main-image\">    \n                  <source height=\"576\" type=\"image/webp\" width=\"1024\" />\n                  <img alt=\"alt\" height=\"576\" src=\"https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/uk-blair-2023-charles-mcquillan-afp.jpg.jpg?itok=An5WMAgl\" width=\"1024\" />\n\n  \n\n</div>\n                  <div class=\"field field-field-cutline\">Former British Prime Minister Tony Blair, pictured in 2023, has been accused of lobbying British Prime Minister Andy Burnham to drop the UK's opposition to Lana Nusseibeh's bid to become the next United Nations secretary-general (Charles McQuillan/AFP)</div>\n                  <div class=\"field field-field-wide-photo-video\">Off</div>\n                  <div class=\"field field-body clearfix\"><p>Tony Blair has been lobbying <a href=\"https://www.middleeasteye.net/countries/uk\">British</a> Prime Minister Andy Burnham to persuade him to drop the UK's opposition to Lana Nusseibeh's bid to become the next United Nations secretary-general, Middle East Eye can reveal.</p>\n\n<p>Sources close to the government told MEE that the former Labour prime minister has been \"intervening aggressively\" on the issue, as Britain remains the only permanent member of the UN Security Council <a href=\"https://www.middleeasteye.net/news/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker\">opposing</a> Nusseibeh's candidacy.</p>\n\n<p>Blair has also been criticising Foreign Secretary Ed Miliband \"to anyone who will listen\", one source said.</p>\n\n<p>Blair, who sits on US President Donald Trump's faltering Board of Peace, is understood to oppose both the government's stance on Nusseibeh and Miliband's decision to impose comprehensive sanctions on individuals and entities involved in illegal Israeli settlement activity, including those responsible for violence against Palestinians in the occupied West Bank.</p>\n\n<p>His intervention comes as Britain maintains its opposition to the Emirati diplomat's candidacy.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>An informal straw poll at the Security Council earlier this month left the race deadlocked, prompting the General Assembly to <a href=\"https://www.middleeasteye.net/news/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker\">appoint</a> Catherine Pollard, a senior UN official originally from Guyana, as caretaker secretary-general.</p>\n\n<p>While the UAE government has not publicly commented on Pollard's appointment, several prominent Emirati activists have been outspoken in their support for Nusseibeh and criticism of Britain's opposition to her candidacy.</p>\n\n<p></p>\n\n<p>Sections of the Conservative Party have also rallied behind Nusseibeh. </p>\n\n<p>The party's shadow foreign secretary, Tom Tugendhat, has <a href=\"https://www.middleeasteye.net/news/tom-tugendhats-uae-ties-face-scrutiny-after-nusseibeh-endorsement\">described</a> the Labour government's position as a \"serious miscalculation\".</p>\n\n<p>Tugendhat's endorsement has itself faced intense <a href=\"https://www.middleeasteye.net/news/tom-tugendhats-uae-ties-face-scrutiny-after-nusseibeh-endorsement\">scrutiny</a> following revelations about his connections to the UAE and his dealings with figures linked to the Emirati state.</p>\n\n<p>Meanwhile, several UK news outlets have also championed Nusseibeh's bid.</p>\n\n<p>The Times <a href=\"https://www.thetimes.com/comment/the-times-view/article/britain-lana-nusseibeh-un-secretary-general-6jw2md066\">published</a> an editorial earlier this month urging Burnham and Miliband to back Nusseibeh, while The Spectator <a href=\"https://spectator.com/article/lana-nusseibeh-is-the-right-person-to-lead-the-un/\">published</a> an opinion piece by a former British ambassador to Yemen criticising the government's approach.</p>\n\n<p>However, support for the government's position extends beyond Labour. </p>\n\n<p>The Liberal Democrats and Greens have also backed its stance, while sections of the British media, including The Guardian, have voiced strong criticism of Nusseibeh's candidacy. </p>\n\n<div class=\"mee-readmore mee-readmore-article-opinion mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/opinion/nusseibeh-miliband-stand-firm-uae-attempted-coup-un\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/images-story/Foreign%20and%20Commonwealth%20Affairs%20Secretary%20Ed%20Miliband%20on%2020%20November%2C%202026%20afp.jpg.webp?itok=a6bWY3BP\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">Miliband must stand firm against the UAE's attempted UN power grab</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/opinion/nusseibeh-miliband-stand-firm-uae-attempted-coup-un\">Read More »</a>\n</div>\n\n<p>One well-placed Westminster source told MEE that the pressure from Blair and Conservative figures was unlikely to shift the government's position, adding that Blair's efforts to sway Burnham would not yield much.</p>\n\n<p>Miliband is understood to be the principal architect of Britain's opposition to Nusseibeh, with the UAE's role in the <a href=\"https://www.middleeasteye.net/topics/sudan-war\">Sudan war</a> a particular concern.</p>\n\n<p>The UAE has been accused of providing extensive military and logistical support to the paramilitary Rapid Support Forces (RSF), which has been implicated in widespread atrocities against civilians. </p>\n\n<p>UN investigators have said the RSF's mass killings bear the \"hallmarks of genocide\".</p>\n\n<p>The UAE has repeatedly denied providing military support to the group, while Nusseibeh has also rejected the allegations.</p>\n\n<p>Meanwhile, Downing Street is concerned about the damage the <a href=\"https://www.middleeasteye.net/big-story/how-abu-dhabi-shaped-modern-manchester\">Manchester City</a> Football Club controversy is doing to Burnham's reputation, multiple current and former British government sources have told MEE.</p>\n\n<p>In September, Manchester City, which is owned by Emirati royal and UAE Vice President Mansour bin Zayed Al Nahyan, was <a href=\"https://www.middleeasteye.net/big-story/how-abu-dhabi-shaped-modern-manchester\">found</a> to have breached 114 Premier League financial rules involving the alleged concealment of more than £830m ($1.1bn) in funding.</p>\n\n<h3>Blair's UAE connections</h3>\n\n<p>Blair's intervention in the Nusseibeh debate comes against the backdrop of his longstanding ties to the Emirati government, including during his time as the Middle East envoy for the Quartet - the United Nations, United States, European Union and Russia - between 2007 and 2015.</p>\n\n<p>In 2017, The Telegraph <a href=\"https://www.telegraph.co.uk/news/2017/08/13/exclusive-tony-blairs-middle-east-envoy-work-secretly-bankrolled/\">reported</a> that Blair had been working as a paid adviser to the UAE while serving as the Quartet's Middle East envoy.</p><div class=\"block-adsense block-adsense-managed-ad-block\"><div>\n  <div class=\"adsense responsive\">\n    \n<!-- responsive -->\n<ins class=\"adsbygoogle mee-auto-ad-wrapper \" style=\"display: block;\"></ins>\n\n  </div>\n</div>\n</div>\n\n<p>Blair <a href=\"https://www.telegraph.co.uk/news/2017/08/13/exclusive-tony-blairs-middle-east-envoy-work-secretly-bankrolled/\">acknowledged</a> at the time that the UAE had channelled money through its sovereign wealth fund into the same company to finance both his work as Middle East envoy, an unpaid role, and his private consultancy activities.</p>\n\n<div class=\"mee-readmore mee-readmore-article-story mee-readmore-type-image align-right\">\n  <a class=\"mee-readmore-img-link\" href=\"https://www.middleeasteye.net/news/uaes-nusseibeh-no-closer-secretary-general-role-un-security-council-divided\"><img alt=\"alt\" class=\"mee-readmore-image\" height=\"250\" src=\"https://www.middleeasteye.net/sites/default/files/styles/read_more/public/aue_lana_nusseibeh_reuters.JPG.jpg.webp?itok=iyKXH2RC\" width=\"400\" />\n\n</a>  <div class=\"mee-readmore-description\">UAE's Nusseibeh no closer to secretary general role with UN Security Council divided</div>\n    <a class=\"mee-readmore-link\" href=\"https://www.middleeasteye.net/news/uaes-nusseibeh-no-closer-secretary-general-role-un-security-council-divided\">Read More »</a>\n</div>\n\n<p>A spokesperson for Blair <a href=\"https://www.telegraph.co.uk/news/2017/08/13/exclusive-tony-blairs-middle-east-envoy-work-secretly-bankrolled/\">said</a> the UAE had \"contributed to the costs of Mr Blair and his London based staff for the work he and they did for the Quartet role\", but insisted he \"never used his Quartet role to pursue business interests.\"</p>\n\n<p>Blair also <a href=\"https://english.aawsat.com/home/article/2501851/blair-unveils-his-role-uae-israel-negotiations\">served</a> as a mediator between Israel and the UAE from 2015 until 2018, seeking to facilitate the normalisation of relations between the two countries.</p>\n\n<p>The former British prime minister <a href=\"https://www.middleeastmonitor.com/20200910-tony-blairs-role-in-normalising-relations-between-israel-uae/\">travelled</a> between London, Abu Dhabi and Nicosia for meetings with an Emirati minister and Yitzhak Molcho, a former special envoy of then-Israeli Prime Minister Benjamin Netanyahu.</p>\n\n<p>More recently, Blair's think tank, the Tony Blair Institute for Global Change, has undertaken <a href=\"https://www.thenational.scot/news/24022144.tony-blairs-think-tank-paid-advise-bahrain-uae/\">paid work</a> for several Gulf states, including Saudi Arabia, Bahrain and the UAE.</p>\n\n<p>In 2023, Blair <a href=\"https://www.thenational.scot/news/24022144.tony-blairs-think-tank-paid-advise-bahrain-uae/\">advised</a> the Cop28 leadership team, headed by Sultan Ahmed al-Jaber, chief executive of the Abu Dhabi National Oil Company.</p>\n\n<p>Blair has since continued to play an active role in Middle Eastern politics. </p>\n\n<p>In January, the Trump administration appointed him to the founding executive board of its \"Board of Peace\".</p>\n\n<p>The UAE is a prominent supporter of the initiative and <a href=\"https://www.middleeasteye.net/news/report-uae-sends-trumps-board-peace-100-million-training-new-gaza-police-force\">contributed</a> $100m earlier this year to finance the training of a Palestinian police unit intended for deployment in Gaza.</p>\n\n<p>MEE contacted the Tony Blair Institute for Global Change for comment but did not receive a response by the time of publication.</p>\n</div>\n                  <div class=\"field field-field-topic\"><a href=\"https://www.middleeasteye.net/topics/uk-politics\" hreflang=\"en\">UK Politics</a></div>\n                  <div class=\"field field-field-article-location\"> </div>\n                  <div class=\"field field-field-landing-title\">Exclusive: Blair 'aggressively' lobbying Burnham to drop UK opposition to Lana Nusseibeh</div>\n                  <div class=\"field field-field-section\"><a href=\"https://www.middleeasteye.net/news/all\" hreflang=\"en\">News</a></div>\n        <div class=\"field field-field-post-date-override\">\n    <div>Post Date Override</div>\n              <div>0</div>\n          </div>\n  <div class=\"field field-field-update-date-override\">\n    <div>Update Date</div>\n              <div><time datetime=\"2020-05-04T21:19:45+01:00\">Mon, 05/04/2020 - 21:19</time>\n</div>\n          </div>\n  <div class=\"field field-field-update-date-check\">\n    <div>Update Date Override</div>\n              <div>0</div>\n          </div>\n\n  </div>\n  \n</article>",
+      "link": "https://www.middleeasteye.net/news/blair-aggressively-lobbying-burnham-drop-uk-opposition-lana-nusseibeh",
+      "published": "Wed, 30 Dec 2026 09:00:41 +0000",
+      "source": "Middle East Eye"
+    },
+    {
+      "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+      "summary": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ attack on Cuba on Monday, with President Trump citing security concerns. Analysts have questioned the motive for the strikes, but the change of direction of the two LNG tankers suggests there may now be concern about the security of maritime traffic near Cuba. Still, even as those two tankers changed direction,…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+      "published": "Wed, 30 Dec 2026 02:15:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "summary": "<p>John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely</p><p>Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted.</p><p>The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026.</p> <a href=\"https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert\">Continue reading...</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "published": "Wed, 30 Dec 2026 08:00:13 GMT",
+      "source": "The Guardian"
+    },
+    {
+      "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "summary": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter. The move, according to the report, aims to reduce dollar draws from the central bank’s reserves, but it will spur more demand for the U.S. currency on the open market, challenging a recent recovery in the Indian rupee. India’s foreign exchange reserves are still at a comfortable level, however, at $700.9 billion, down…",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+      "published": "Wed, 30 Dec 2026 01:15:00 -0600",
+      "source": "OilPrice"
+    },
+    {
+      "title": "US, Thai authorities ground flights carrying Iranians vacationing in Phuket, Bessent says",
+      "summary": "<img align=\"right\" alt=\"US Treasury Secretary Scott Bessent speaks during a press conference to outline further sanctions against Iran, at the Treasury Department in Washington, DC, US, August 24, 2026.  (photo credit: REUTERS/EVELYN HOCKSTEIN)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_194,w_290/747355\" title=\"US Treasury Secretary Scott Bessent speaks during a press conference to outline further sanctions against Iran, at the Treasury Department in Washington, DC, US, August 24, 2026.  (photo credit: REUTERS/EVELYN HOCKSTEIN)\" /><br />He claimed that among the passengers left stranded in the country following the move were members of the Islamic Revolutionary Guard Corps<br />",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-919766",
+      "published": "Wed, 30 Dec 2026 07:06:35 GMT",
+      "source": "Jerusalem Post"
     },
     {
       "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
@@ -91,123 +238,11 @@
       "source": "gCaptain"
     },
     {
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "published": "Tue, 29 Dec 2026 23:42:03 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "US mission to Riyadh issues security alert to Americans in the Middle East",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east\" rel=\"bookmark\">\n<span class=\"field field-title\">US mission to Riyadh issues security alert to Americans in the Middle East</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The US embassy in Riyadh issued a warning on Tuesday urging Americans across the Middle East to exercise “heightened vigilance”, citing an increased threat of attacks by Yemen’s Houthis and Iranian efforts to target US government officials and facilities in the region.</p>\n\n<p>“The hostilities have the potential to escalate rapidly,” the US mission to Saudi Arabia said in a post on X.</p>\n\n<p>“Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions,” it added.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">Security Alert: U.S. Mission Saudi Arabia (December 29, 2026) Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions. Iran has launched attacks impacting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly. Read more: https://t.co/UXXYroDo8u</p>\n— U.S. Embassy Riyadh (@USAinKSA) <a href=\"https://x.com/USAinKSA/status/2138017333281006001?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east",
-      "published": "Tue, 29 Dec 2026 23:32:16 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "summary": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence. This, in turn, forms one part of his reimagining of the world into three blocs, as analysed in full in my brand-new book on the great oil market reset. The other two comprise Asia-Pacific (controlled by China) and Europe (operating under the primary influence…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
-      "published": "Tue, 29 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Iran warns South Korea over decision to expand naval mission near Hormuz",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz\" rel=\"bookmark\">\n<span class=\"field field-title\">Iran warns South Korea over decision to expand naval mission near Hormuz</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Iranian foriegn ministry spokesperson Esmaeil Baghaei condemned on Tuesday South Korea's move to expand its naval operations in the Strait of Hormuz, accusing it of violating international law and contributing to \"US belligerency\".</p>\n\n<p>\"Participation in a crisis caused by the US’s unlawful 'war of choice' cannot be disguised as 'neutral' under the banner of 'maritime security',\" Baghaei wrote in a post on X.</p>\n\n<p>\"The South Korean government will be held responsible for the consequences of this shortsighted decision,\" he added.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">South Korea’s decision to expand the Cheonghae Unit’s operational area toward the Strait of Hormuz is by no means responsible or justifiable. Changing the title of a deployment does not alter the reality of an act that violates international law and contributes to U.S. belligerency. Participation in a crisis caused by the U.S.’s unlawful 'war of choice' cannot be disguised as 'neutral' under the banner of \"maritime security.\" The South Korean government will be held responsible for the consequences of this shortsighted decision.</p>\n— Esmaeil Baqaei (@IRIMFA_SPOX) <a href=\"https://x.com/IRIMFA_SPOX/status/2138001082152354206?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
-      "published": "Tue, 29 Dec 2026 22:58:18 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports\" rel=\"bookmark\">\n<span class=\"field field-title\">Yemen's Houthis call for evacuation of all Saudi Red Sea ports</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>Yemen's Houthis have called for the immediate evacuation of all Saudi Arabian ports on the Red Sea, according to a notice issued by the Houthi-run Humanitarian Operations Coordination Centre on Tuesday.</p>\n\n<p>The warning covered seven Saudi ports: Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jizan and the Port of Neom.</p>\n\n<p>This comes after the Houthis reported that the death toll from Saudi strikes on Yemen's Red Sea port city of Mocha on Monday had risen to 37.</p>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports",
-      "published": "Tue, 29 Dec 2026 22:51:38 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-      "summary": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says\" rel=\"bookmark\">\n<span class=\"field field-title\">Tanker hit by projectile in Strait of Hormuz, UKMTO says</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The UK Maritime Trade Operations (UKMTO) agency said on Tuesday that it received a report of an incident in the Strait of Hormuz, where a tanker was struck by an \"unknown projectile\" while conducting an inbound transit.</p>\n\n<p>The crew were reported safe and there was no reported environmental impact, UKMTO added in a post on X.</p>\n\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">UKMTO WARNING 279-26 Click here to view the full product ⤵️ https://t.co/Qy1oIdhkBw #MaritimeSecurity #MarSec https://t.co/0jzdT6UDrD</p>\n— UKMTO Operations Centre (@UK_MTO) <a href=\"https://x.com/UK_MTO/status/2138034924515143850?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>\n</div>\n      \n  </div>\n\n</article>",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says",
-      "published": "Tue, 29 Dec 2026 22:47:23 +0000",
-      "source": "Middle East Eye"
-    },
-    {
-      "title": "API Sees US Crude Inventories Surging",
-      "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish this year, according to API data. For the week ending December 25, another 3.7 million barrels of crude oil left the SPR to aid commercial inventories, bringing…",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
-      "published": "Tue, 29 Dec 2026 16:19:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "US strikes on Cuba raise risks for Gulf Coast energy shipping",
-      "summary": "US military strikes on Cuba have raised the prospect of higher shipping and insurance costs for LNG, crude and refined products leaving the US Gulf Coast, as traders assess whether an escalation could threaten commercial vessels passing through waters near the island. The potential disruption extends well beyond Cuba’s own energy trade because of its ...",
-      "link": "https://www.hellenicshippingnews.com/us-strikes-on-cuba-raise-risks-for-gulf-coast-energy-shipping/",
-      "published": "Tue, 29 Dec 2026 22:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Cuba Tensions: Implications for Dry Bulk Shipping",
-      "summary": "Cuba’s direct dry bulk trade is negligible, but escalating US-Cuba tensions have raised concerns over sanctions exposure and the security of shipping routes linking the US Gulf with global markets. In its latest report, shipbroker Banchero Costa said that “ Cuba’s direct impact on dry bulk shipping is negligible. Arrivals fell to 0.99 million tonnes ...",
-      "link": "https://www.hellenicshippingnews.com/cuba-tensions-implications-for-dry-bulk-shipping/",
-      "published": "Tue, 29 Dec 2026 22:00:59 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Tankers: Historic Rally in Freight Rates and Asset Values Amid Strait of Hormuz Crisis",
-      "summary": "The Tanker market in 2026 has been defined by the Strait of Hormuz crisis, which reshaped conditions across the sales and purchase landscape, newbuilding orderbook, and demolition activity. The closure of the Strait in late February disrupted crude flows out of the Middle East Gulf and upended fleet positioning, tightening effective vessel supply and pushing ...",
-      "link": "https://www.hellenicshippingnews.com/tankers-historic-rally-in-freight-rates-and-asset-values-amid-strait-of-hormuz-crisis/",
-      "published": "Tue, 29 Dec 2026 22:00:58 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Diaplous: Florida Straits & Cuban Waters – Potential US–Cuba Escalation",
-      "summary": "Following the US military strikes against naval infrastructure in Havana on 28 December and Cuba’s subsequent warning of retaliation, the regional maritime security environment remains subject to increased uncertainty. Although the probability of further military escalation is assessed as LOW, any intensification of hostilities could expose commercial vessels transiting the Florida Straits and adjacent Cuban ...",
-      "link": "https://www.hellenicshippingnews.com/diaplous-florida-straits-cuban-waters-potential-us-cuba-escalation/",
-      "published": "Tue, 29 Dec 2026 22:00:57 +0000",
-      "source": "Hellenic Shipping News"
-    },
-    {
-      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-      "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export terminals. Energy analysts have doubts—and some see a motive in critical minerals. Shortly after the strikes, President Trump said that there would be no further strikes unless Cuba retaliated.…",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-      "published": "Tue, 29 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice"
-    },
-    {
-      "title": "Israeli intelligence told Trump that Cuba received drones from Iran which could be used against US",
-      "summary": "<img align=\"right\" alt=\"US President Donald Trump and Israeli Prime Minister Benjamin Netanyahu hold a press conference after meeting at Trump’s Mar-a-Lago club in Palm Beach, Florida, US, December 29, 2025. (photo credit: REUTERS/JONATHAN ERNST)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_448,w_632/699721\" title=\"US President Donald Trump and Israeli Prime Minister Benjamin Netanyahu hold a press conference after meeting at Trump’s Mar-a-Lago club in Palm Beach, Florida, US, December 29, 2025. (photo credit: REUTERS/JONATHAN ERNST)\" /><br />Reuters could not determine what role, if any, the Israeli intelligence played in Trump's decision to attack an alleged drone factory in Havana on Monday.<br />",
-      "link": "https://www.jpost.com/israel-news/article-919751",
-      "published": "Tue, 29 Dec 2026 21:58:00 GMT",
-      "source": "Jerusalem Post"
-    },
-    {
       "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
       "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
       "link": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
       "published": "Tue, 29 Dec 2026 20:36:10 +0000",
       "source": "gCaptain"
-    },
-    {
-      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-      "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
-      "link": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
-      "published": "Tue, 29 Dec 2026 20:23:25 +0000",
-      "source": "gCaptain"
-    },
-    {
-      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-      "summary": "<p>Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting\">US attack on Cuba – latest updates</a></p></li></ul><p>Prominent conservative media personalities, many of whom have broken with <a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> over his ongoing and <a href=\"https://www.theguardian.com/media/2026/mar/06/conservative-media-open-warfare-over-iran\">unpopular war against Iran</a>, reacted skeptically throughout Monday to the Trump administration’s limited strikes on military and naval targets in Cuba, with hosts such as Ben Shapiro questioning the rationale for the attacks.</p><p>The range of opinions and skepticism reflected the wider schism among Republicans over US foreign policy, in which the isolationalist ‘America First’ philosophy clashes with hawkish interventions abroad.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response\">Continue reading...</a>",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-      "published": "Tue, 29 Dec 2026 18:55:49 GMT",
-      "source": "The Guardian"
-    },
-    {
-      "title": "'The Iranians fold, Shalom never does': Meet the Jewish architect behind Trump's ballroom",
-      "summary": "<img align=\"right\" alt=\"Architect Shalom Baranes attends a National Capital Planning Commission (NCPC) meeting to vote on the proposal for a new $400 million ballroom at the White House, on April 2, 2026 in Washington, DC. (photo credit: Al Drago/Getty Images)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3215,w_4822/752896\" title=\"Architect Shalom Baranes attends a National Capital Planning Commission (NCPC) meeting to vote on the proposal for a new $400 million ballroom at the White House, on April 2, 2026 in Washington, DC. (photo credit: Al Drago/Getty Images)\" /><br />Baranes studied architecture at Yale and founded an independent firm in Washington in 1981. He has since been involved in the planning and restoration of several of the capital's gov't buildings.<br />",
-      "link": "https://www.jpost.com/international/article-919732",
-      "published": "Tue, 29 Dec 2026 18:12:44 GMT",
-      "source": "Jerusalem Post"
     },
     {
       "title": "Samudera extends newbuild push with Japanese boxship deal",
@@ -217,32 +252,11 @@
       "source": "Splash247"
     },
     {
-      "title": "TGS bags fresh West African seismic work",
-      "summary": "<p>Norwegian seismic specialist TGS has secured another contract offshore West Africa, adding nearly four months of deepwater survey work to its 2027 programme. The Oslo-listed company has been contracted by an unnamed independent oil and gas producer to carry out an ocean bottom node (OBN) survey starting in the first quarter of next year. The …</p>\n</p>",
-      "link": "https://splash247.com/tgs-bags-fresh-west-african-seismic-work/",
-      "published": "Tue, 29 Dec 2026 16:30:11 +0000",
-      "source": "Splash247"
-    },
-    {
-      "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
-      "summary": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
-      "link": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
-      "published": "Tue, 29 Dec 2026 16:19:50 +0000",
-      "source": "gCaptain"
-    },
-    {
       "title": "The South China Sea cauldron threatens to boil over",
       "summary": "Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.",
       "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
       "published": "Tue, 29 Dec 2026 14:08:08 +0000",
       "source": "Defense News"
-    },
-    {
-      "title": "Eisenkot's two-year budget gamble and Netanyahu's shrinking path back to power - analysis",
-      "summary": "<img align=\"right\" alt=\"Finance Minister Liran Avisar Ben-Horin.  (photo credit: REUVEN CASTRO)\" src=\"https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_673,w_1200/752012\" title=\"Finance Minister Liran Avisar Ben-Horin.  (photo credit: REUVEN CASTRO)\" /><br />Ostensibly, the matter had already been settled during coalition negotiations, in which coalition partners committed to approving the 2027 and 2028 budgets within 145 days of its formation.<br />",
-      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678",
-      "published": "Tue, 29 Dec 2026 11:25:58 GMT",
-      "source": "Jerusalem Post"
     },
     {
       "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
@@ -252,11 +266,11 @@
       "source": "Defense News"
     },
     {
-      "title": "Norway’s Eitzen hands shipping reins to next generation",
-      "summary": "<p>Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appointed chief executive of Oslo-based parent company Eitzen AS, tasked with developing the family’s investment activities, while Christopher Eitzen …</p>\n</p>",
-      "link": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/",
-      "published": "Mon, 28 Dec 2026 17:57:07 +0000",
-      "source": "Splash247"
+      "title": "Britons detained in Iran sign joint letter by Europeans appealing for help",
+      "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 18:24:06 GMT",
+      "source": "BBC News"
     },
     {
       "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
@@ -266,11 +280,18 @@
       "source": "The Guardian"
     },
     {
-      "title": "Top Ships cashes in on sole suezmax",
-      "summary": "<p>Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA. The Hyundai Samho-built tanker is scheduled to change …</p>\n</p>",
-      "link": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
-      "published": "Mon, 28 Dec 2026 17:15:12 +0000",
-      "source": "Splash247"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 12:01:12 GMT",
+      "source": "BBC News"
+    },
+    {
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 20:17:22 GMT",
+      "source": "BBC News"
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -280,44 +301,14 @@
       "source": "BBC News"
     },
     {
-      "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
-      "summary": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:54:28 GMT",
-      "source": "BBC News"
-    },
-    {
-      "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
-      "summary": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:44:37 GMT",
-      "source": "BBC News"
-    },
-    {
       "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
       "summary": "<p>An MQ-25A Stingray completed its first ferry flight to its primary test base on December 20, 2026, landing at Naval Air Station Patuxent River, Maryland. The arrival marks the first MQ-25A to reach the facility where the type is expected to complete core testing, underscoring the U.S. Navy’s push to field an unmanned carrier-based tanker ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/\">First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
       "link": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
       "published": "Wed, 23 Dec 2026 12:13:00 +0000",
       "source": "Naval News"
-    },
-    {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:11:51 GMT",
-      "source": "BBC News"
     }
   ],
   "history": [
-    {
-      "date": "2026-12-16 01:47",
-      "threat_level": "CRITICAL",
-      "value": 4,
-      "sentiment_score": 92,
-      "incidents": 36,
-      "brent": 82.2,
-      "usd_czk": 22.821
-    },
     {
       "date": "2026-12-16 06:00",
       "threat_level": "CRITICAL",
@@ -578,6 +569,15 @@
       "incidents": 36,
       "brent": 86.31,
       "usd_czk": 23.02
+    },
+    {
+      "date": "2026-12-30 13:29",
+      "threat_level": "CRITICAL",
+      "value": 4,
+      "sentiment_score": 92,
+      "incidents": 36,
+      "brent": 85.22,
+      "usd_czk": 23.02
     }
   ],
   "locations": [
@@ -603,13 +603,6 @@
       "name_en": "Strait of Hormuz"
     },
     {
-      "key": "Suez",
-      "lat": 30.5852,
-      "lon": 32.2654,
-      "name_cs": "Suezský průplav",
-      "name_en": "Suez Canal"
-    },
-    {
       "key": "Saudi Arabia",
       "lat": 23.8859,
       "lon": 45.0792,
@@ -624,11 +617,18 @@
       "name_en": "Oman"
     },
     {
-      "key": "Jeddah",
-      "lat": 21.4858,
-      "lon": 39.1925,
-      "name_cs": "Džidda",
-      "name_en": "Jeddah"
+      "key": "Iraq",
+      "lat": 33.2232,
+      "lon": 43.6793,
+      "name_cs": "Irák",
+      "name_en": "Iraq"
+    },
+    {
+      "key": "Port Sudan",
+      "lat": 19.6158,
+      "lon": 37.2164,
+      "name_cs": "Port Sudán",
+      "name_en": "Port Sudan"
     },
     {
       "key": "Iran",
@@ -645,27 +645,18 @@
       "name_en": "Eilat"
     },
     {
+      "key": "Egypt",
+      "lat": 26.8206,
+      "lon": 30.8025,
+      "name_cs": "Egypt",
+      "name_en": "Egypt"
+    },
+    {
       "key": "Washington",
       "lat": 38.9,
       "lon": -77.04,
       "name_cs": "Washington, D.C.",
       "name_en": "Washington",
-      "auto": true
-    },
-    {
-      "key": "Los Angeles",
-      "lat": 34.05,
-      "lon": -118.24,
-      "name_cs": "Los Angeles",
-      "name_en": "Los Angeles",
-      "auto": true
-    },
-    {
-      "key": "California",
-      "lat": 36.8,
-      "lon": -119.4,
-      "name_cs": "Kalifornie",
-      "name_en": "California",
       "auto": true
     },
     {
@@ -701,11 +692,19 @@
       "auto": true
     },
     {
-      "key": "Egypt",
-      "lat": 26.8,
-      "lon": 30.8,
-      "name_cs": "Egypt",
-      "name_en": "Egypt",
+      "key": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "name_cs": "Sýrie",
+      "name_en": "Syria",
+      "auto": true
+    },
+    {
+      "key": "Lebanon",
+      "lat": 33.9,
+      "lon": 35.9,
+      "name_cs": "Libanon",
+      "name_en": "Lebanon",
       "auto": true
     },
     {
@@ -714,6 +713,14 @@
       "lon": 104.2,
       "name_cs": "Čína",
       "name_en": "China",
+      "auto": true
+    },
+    {
+      "key": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2,
+      "name_cs": "Hongkong",
+      "name_en": "Hong Kong",
       "auto": true
     },
     {
@@ -765,11 +772,27 @@
       "auto": true
     },
     {
-      "key": "Colombia",
-      "lat": 4.57,
-      "lon": -74.3,
-      "name_cs": "Kolumbie",
-      "name_en": "Colombia",
+      "key": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35,
+      "name_cs": "Brusel",
+      "name_en": "Brussels",
+      "auto": true
+    },
+    {
+      "key": "Sudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "name_cs": "Súdán",
+      "name_en": "Sudan",
+      "auto": true
+    },
+    {
+      "key": "Guyana",
+      "lat": 4.9,
+      "lon": -58.9,
+      "name_cs": "Guyana",
+      "name_en": "Guyana",
       "auto": true
     }
   ],
@@ -783,47 +806,47 @@
     "Irák": 5,
     "Bab-el-Mandeb": 45,
     "Suezský průplav": 2,
-    "Yemen": 203,
-    "Red Sea": 118,
-    "Hormuz": 199,
+    "Yemen": 204,
+    "Red Sea": 119,
+    "Hormuz": 200,
     "Mecca": 48,
-    "Saudi Arabia": 202,
-    "Oman": 105,
-    "Iraq": 88,
+    "Saudi Arabia": 203,
+    "Oman": 106,
+    "Iraq": 89,
     "Suez": 67,
     "Mokha": 18,
     "Los Angeles": 1,
     "Kalifornie": 1,
     "Ukrajina": 1,
-    "Rusko": 1,
+    "Rusko": 4,
     "Írán": 4,
     "Katar": 1,
-    "Jižní Korea": 2,
+    "Jižní Korea": 1,
     "Pákistán": 1,
     "Indonésie": 1,
     "Singapur": 1,
     "Etiopie": 1,
     "Kolumbie": 1,
-    "Washington, D.C.": 5,
+    "Washington, D.C.": 4,
     "Brazílie": 1,
     "Argentina": 1,
     "Izrael": 1,
-    "Egypt": 1,
+    "Egypt": 2,
     "Londýn": 2,
     "Paříž": 1,
     "Súdán": 1,
     "Somálsko": 1,
     "Eritrea": 24,
-    "Iran": 168,
-    "Eilat": 160,
+    "Iran": 169,
+    "Eilat": 161,
     "Maine": 1,
     "Kanada": 1,
     "Venezuela": 1,
-    "Čína": 3,
+    "Čína": 6,
     "Indie": 2,
     "Djibouti": 22,
     "Jeddah": 35,
-    "Port Sudan": 24,
+    "Port Sudan": 25,
     "New York": 1,
     "Chicago": 1,
     "Mexiko": 1,
@@ -832,16 +855,16 @@
     "Gulf of Aden": 53,
     "Texas": 1,
     "Boston": 1,
-    "Libanon": 2,
+    "Libanon": 3,
     "Japonsko": 1,
     "Berlín": 1,
     "Madrid": 2,
     "Chile": 2,
-    "Florida": 2,
+    "Florida": 3,
     "Michigan": 1,
-    "Brusel": 1,
+    "Brusel": 2,
     "Georgie (USA)": 1,
-    "Sýrie": 4,
+    "Sýrie": 2,
     "Afghánistán": 1,
     "Ohio": 1,
     "Hongkong": 1,
@@ -857,7 +880,7 @@
     "Severní Karolína": 1,
     "Louisiana": 1,
     "San Francisco": 1,
-    "Kuba": 10,
+    "Kuba": 6,
     "Peru": 1,
     "Bolívie": 1,
     "Uruguay": 1,
@@ -877,17 +900,9 @@
     "key": "Yemen",
     "name_cs": "Jemen",
     "name_en": "Yemen",
-    "count": 203
+    "count": 204
   },
   "archive": [
-    {
-      "date": "2026-12-23 12:57",
-      "threat_level": "HIGH",
-      "security_status_cs": "Bezpečnostní situace v oblasti Blízkého východu a námořních tras zůstává vysoce napjatá po sérii útoků na ropné tankery a tankery na LNG v blízkosti Hormuzského průlivu. Húsijové nadále ohrožují regionální stabilitu, zatímco USA a Izrael koordinují strategické kroky včetně posilování protivzdušné obrany Saúdské Arábie.",
-      "security_status_en": "The security situation in the Middle East and maritime chokepoints remains highly tense following a series of attacks on oil and LNG tankers near the Strait of Hormuz. The Houthis continue to threaten regional stability, while the US and Israel coordinate strategic moves including bolstering Saudi Arabia's air defense.",
-      "forecast_cs": "V nejbližších dnech lze očekávat vysokou volatilitu cen energetických komodit a další tlak na růst sazeb tankerové dopravy kvůli přetrvávajícím incidentům v oblasti Perského zálivu.",
-      "forecast_en": "High volatility in energy commodity prices and continued upward pressure on tanker shipping rates are expected over the coming days due to ongoing incidents in the Persian Gulf."
-    },
     {
       "date": "2026-12-24 05:59",
       "threat_level": "HIGH",
@@ -991,18 +1006,26 @@
       "security_status_en": "The situation in the Red Sea and surrounding strategic corridors remains highly volatile following a series of Houthi attacks on energy facilities and evacuation warnings. Furthermore, geopolitical tensions are spilling over into the Strait of Hormuz and the Caribbean, dramatically increasing risks for global maritime logistics and oil markets.",
       "forecast_cs": "V následujících dnech lze očekávat přetrvávající volatilitu na energetických trzích a zvýšená bezpečnostní opatření v námořní dopravě kvůli pokračujícím hrozbám v Rudém moři a oblasti Perského zálivu.",
       "forecast_en": "Over the coming days, continued volatility in energy markets and heightened security measures in maritime transport can be expected due to ongoing threats in the Red Sea and the Persian Gulf region."
+    },
+    {
+      "date": "2026-12-30 13:29",
+      "threat_level": "CRITICAL",
+      "security_status_cs": "Bezpečnostní situace v Rudém moři a oblasti Perského zálivu se dále vyostřuje po útocích Houthiů na saúdská energetická zařízení a výbuších tankerů poblíž Hormuzského průlivu. Hrozby vůči námořní dopravě na západním pobřeží Saúdské Arábie nutí loďaře k dalším obchvatům a eskalaci napětí.",
+      "security_status_en": "The security situation in the Red Sea and Persian Gulf is escalating further following Houthi attacks on Saudi energy facilities and tanker explosions near the Strait of Hormuz. Threats against maritime traffic on Saudi Arabia's western seaboard are forcing shipowners into further detours and escalating tensions.",
+      "forecast_cs": "V nejbližších dnech lze očekávat další volatilitu cen ropy a přetrvávající odklony námořní dopravy kvůli přímým hrozbám Houthiů vůči saúdským přístavům.",
+      "forecast_en": "Over the coming days, further oil price volatility and continued maritime traffic diversions can be expected due to direct Houthi threats against Saudi ports."
     }
   ],
-  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 6× HIGH, 1× CRITICAL.",
-  "weekly_summary_en": "Over the last 7 recorded analyses: 6× HIGH, 1× CRITICAL.",
+  "weekly_summary_cs": "Za posledních 7 zaznamenaných analýz: 5× HIGH, 2× CRITICAL.",
+  "weekly_summary_en": "Over the last 7 recorded analyses: 5× HIGH, 2× CRITICAL.",
   "oil_prices": {
     "brent": {
-      "value": 86.31,
+      "value": 85.22,
       "date": "2026-12-30",
       "cached": false
     },
     "wti": {
-      "value": 78.21,
+      "value": 76.95,
       "date": "2026-12-30",
       "cached": false
     }
