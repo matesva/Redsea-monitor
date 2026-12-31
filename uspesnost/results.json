@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T02:39",
+ "updated": "2026-12-31T02:34",
  "band": {
   "7": 2.0,
   "30": 5.0
  },
- "signals_total": 630,
+ "signals_total": 635,
  "summary": {
   "7": {
    "ALL": {
@@ -30,24 +30,24 @@
   },
   "30": {
    "ALL": {
-    "n": 408,
-    "ok": 181,
-    "avg": -3.95
+    "n": 409,
+    "ok": 182,
+    "avg": -3.93
    },
    "BUY": {
-    "n": 142,
-    "ok": 54,
-    "avg": -3.83
+    "n": 143,
+    "ok": 55,
+    "avg": -3.76
    },
    "SELL": {
     "n": 60,
     "ok": 44,
-    "avg": -4.3
+    "avg": -4.31
    },
    "HOLD": {
     "n": 206,
     "ok": 83,
-    "avg": -3.92
+    "avg": -3.94
    }
   }
  },
@@ -59,9 +59,9 @@
     "avg": 0.95
    },
    "30": {
-    "n": 57,
-    "ok": 32,
-    "avg": 2.69
+    "n": 58,
+    "ok": 33,
+    "avg": 2.68
    }
   },
   "USA": {
@@ -116,12 +116,12 @@
    "7": {
     "n": 61,
     "ok": 32,
-    "avg": -0.27
+    "avg": -0.28
    },
    "30": {
     "n": 41,
     "ok": 16,
-    "avg": -1.09
+    "avg": -1.1
    }
   },
   "Jižní Amerika": {
@@ -138,6 +138,77 @@
   }
  },
  "signals": [
+  {
+   "monitor": "Evropa",
+   "sector": "Energetika (TotalEnergies, Shell, RWE)",
+   "action": "BUY",
+   "date": "2026-12-30",
+   "tickers": [
+    "SHEL",
+    "TTE.PA"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Automobilový průmysl (Toyota, Honda)",
+   "action": "HOLD",
+   "date": "2026-12-30",
+   "tickers": [
+    "7203.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Japonsko",
+   "sector": "Technologie (Sony, SoftBank)",
+   "action": "SELL",
+   "date": "2026-12-30",
+   "tickers": [
+    "6758.T",
+    "9984.T"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Ropa a energetika (Petrobras, Ecopetrol, Chevron)",
+   "action": "HOLD",
+   "date": "2026-12-30",
+   "tickers": [
+    "CVX",
+    "PBR",
+    "EC"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
+  {
+   "monitor": "Jižní Amerika",
+   "sector": "Zemědělství a potraviny (JBS, Bunge, Cosan)",
+   "action": "BUY",
+   "date": "2026-12-30",
+   "tickers": [
+    "JBS",
+    "BG",
+    "CSAN"
+   ],
+   "ret7": null,
+   "ok7": null,
+   "ret30": null,
+   "ok30": null
+  },
   {
    "monitor": "USA",
    "sector": "Technologický sektor (Apple, Microsoft, Nvidia)",
@@ -852,7 +923,7 @@
     "6758.T",
     "9984.T"
    ],
-   "ret7": 0.28,
+   "ret7": -0.22,
    "ok7": true,
    "ret30": null,
    "ok30": null
@@ -866,7 +937,7 @@
     "SHEL",
     "TTE.PA"
    ],
-   "ret7": 1.78,
+   "ret7": 1.95,
    "ok7": true,
    "ret30": null,
    "ok30": null
@@ -1196,78 +1267,6 @@
     "CVX"
    ],
    "ret7": 6.3,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Čína a Asie",
-   "sector": "Japonské akcie (Nikkei 225 ETF)",
-   "action": "SELL",
-   "date": "2026-12-18",
-   "tickers": [
-    "^N225"
-   ],
-   "ret7": -0.39,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Japonsko",
-   "sector": "Technologie (Sony, SoftBank)",
-   "action": "SELL",
-   "date": "2026-12-18",
-   "tickers": [
-    "6758.T",
-    "9984.T"
-   ],
-   "ret7": 4.65,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Námořní doprava (např. Maersk, Hapag-Lloyd, ZIM)",
-   "action": "HOLD",
-   "date": "2026-12-17",
-   "tickers": [
-    "MAERSK-B.CO",
-    "HLAG.DE",
-    "ZIM"
-   ],
-   "ret7": 3.19,
-   "ok7": false,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "Rudé moře",
-   "sector": "Ropa a Plyn (např. Shell, BP, Chevron)",
-   "action": "BUY",
-   "date": "2026-12-17",
-   "tickers": [
-    "SHEL",
-    "BP",
-    "CVX"
-   ],
-   "ret7": 5.92,
-   "ok7": true,
-   "ret30": null,
-   "ok30": null
-  },
-  {
-   "monitor": "USA",
-   "sector": "Obranný průmysl (RTX, Lockheed Martin, Northrop Grumman)",
-   "action": "HOLD",
-   "date": "2026-12-17",
-   "tickers": [
-    "LMT",
-    "RTX",
-    "NOC"
-   ],
-   "ret7": 7.08,
    "ok7": false,
    "ret30": null,
    "ok30": null
